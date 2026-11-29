@@ -1,7 +1,70 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T20:01:28.300Z",
+  "updated": "2026-11-29T07:27:26.364Z",
   "items": [
+    {
+      "id": "4kwd82",
+      "title": "Deutsche Bank warns 8th pay commission could cost ₹2.4-3L cr",
+      "source": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/business/deutsche-bank-warns-8th-pay-commission-could-cost-rs24-3l-cr/tldr",
+      "date": "2026-11-29T06:46:33.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "a3ror9",
+      "title": "8th Pay Commission: ₹2.4-3 lakh crore expenditure — Here's how much 8th CPC could cost the Indian government",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/8th-pay-commission-rs-2-4-trillion-3-lakh-crore-additional-expenditure-how-much-8th-cpc-could-cost-the-indian-government-11795925019719.html",
+      "date": "2026-11-29T06:29:30.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1hqzbo3",
+      "title": "8th Pay Commission: Pensioners seek higher annual increment, better career progression and fairer retirement benefits",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-pensioners-seek-higher-annual-increment-better-career-progression-and-fairer-retirement-benefits-11795931827575.html",
+      "date": "2026-11-29T06:13:20.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "187qc70",
+      "title": "8th Pay Commission deadline: What happens to salary arrears if the panel fails to submit its report by May 2027?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-deadline-what-happens-to-salary-arrears-if-the-panel-fails-to-submit-its-report-by-may-2027-11795919495630.html",
+      "date": "2026-11-29T03:08:29.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "175dc5z",
+      "title": "Deutsche Bank Warns 8th Pay Commission Could Add $36 Billion to India's FY28 Spending",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/4406a16c-1c82-48d0-8d75-7141f85ad509",
+      "date": "2026-11-28T22:05:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "19f0oyu",
       "title": "8th Pay Commission May Cost Centre ₹3 Lakh Crore: Will Fiscal Deficit Target Take A Hit?",
@@ -32,6 +95,18 @@
       "source": "Livemint",
       "url": "https://www.livemint.com/news/india/8th-pay-commission-centres-expenditure-in-fy28-may-rise-by-3-lakh-crore-warns-a-report-what-did-it-reveal-11795879825707.html",
       "date": "2026-11-28T16:10:22.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "135lri3",
+      "title": "8th Pay Commission Could Add at Least Rs 3 Lakh Crore to Spending. Why Deutsche Bank Fears FY28",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/markets/8th-pay-commission/",
+      "date": "2026-11-28T12:49:48.000Z",
       "official": false,
       "tags": [
         "8th CPC"
@@ -200,18 +275,6 @@
       "speculative": true
     },
     {
-      "id": "1y76dj9",
-      "title": "8th Pay Commission implementation: Why a delay until 2028 could prove costly for the Centre's finances",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-implementation-why-a-delay-until-2028-could-prove-costly-for-the-centres-finances-11795827461855.html",
-      "date": "2026-11-28T01:08:53.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
       "id": "6zfiie",
       "title": "8th Pay Commission May Add Rs 3 Lakh Cr To Centre's Expenditure: Deutsche Bank",
       "source": "TradingView",
@@ -220,20 +283,6 @@
       "official": false,
       "tags": [
         "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "acmq0d",
-      "title": "8th Pay Commission: Pensioners Seek Equal Benefits, DA Merger and 20% Interim Relief | 11 Demands",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/videos/8th-pay-commission-pensioners-seek-equal-benefits-da-merger-and-20-interim-relief-11-demands-11795788181251.html",
-      "date": "2026-11-27T14:04:49.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC",
-        "Pension"
       ],
       "speculative": true
     },
@@ -547,19 +596,6 @@
       "speculative": true
     },
     {
-      "id": "yl4a6u",
-      "title": "8th Pay Commission: How much could pension rise if proposed 67% of last-drawn pay formula is accepted?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-much-could-pension-rise-if-proposed-67-of-last-drawn-pay-formula-is-accepted-11795753665745.html",
-      "date": "2026-11-27T05:42:51.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
       "id": "f4roqd",
       "title": "JPMorgan estimates ₹3.4 lakh average 8th Pay Commission arrears",
       "source": "Inshorts",
@@ -722,45 +758,6 @@
         "8th CPC"
       ],
       "speculative": false
-    },
-    {
-      "id": "1mspvbd",
-      "title": "Retired Employees Of Autonomous Bodies Have No Automatic Right To CGHS Coverage: Delhi High Court",
-      "source": "Live Law",
-      "url": "https://www.livelaw.in/amp/high-court/delhi-high-court/retired-employees-of-autonomous-bodies-have-no-automatic-right-to-cghs-coverage-delhi-high-court-560025",
-      "date": "2026-11-26T05:30:10.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "60lul1",
-      "title": "Dearness Relief to Railway Pensioners/Family Pensioners – Revised Rate Effective from 01.07.2026: RBE No. 103/2026",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/11/dearness-relief-to-railway-pensioners-family-pensioners-01-07-2026.html",
-      "date": "2026-11-26T02:53:12.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1va1tlw",
-      "title": "Railway employees protest for restoration of Old Pension Scheme, other demands",
-      "source": "Daily Excelsior",
-      "url": "https://www.dailyexcelsior.com/railway-employees-protest-for-restoration-of-old-pension-scheme-other-demands/amp",
-      "date": "2026-11-25T22:54:57.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": true
     }
   ]
 }
