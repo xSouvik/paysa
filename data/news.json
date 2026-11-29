@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T07:27:26.364Z",
+  "updated": "2026-11-29T20:30:38.548Z",
   "items": [
+    {
+      "id": "1tndbsl",
+      "title": "How much could 8th Pay Commission add to government's spending?",
+      "source": "Inshorts",
+      "url": "https://inshorts.com/en/news/how-much-could-8th-pay-commission-add-to-government-s-spending--1795943314175",
+      "date": "2026-11-29T09:08:34.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "4kwd82",
       "title": "Deutsche Bank warns 8th pay commission could cost ₹2.4-3L cr",
@@ -745,19 +757,6 @@
         "Pay"
       ],
       "speculative": true
-    },
-    {
-      "id": "k4yycj",
-      "title": "8th Pay Commission Update: Basic Pay, DA Merger And Fitment Factor Explained With Examples",
-      "source": "Asianet Newsable",
-      "url": "https://newsable.asianetnews.com/gallery/india/8th-pay-commission-basic-salary-hike-and-da-merger-calculation-explained-yg7vavz",
-      "date": "2026-11-26T07:33:54.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC"
-      ],
-      "speculative": false
     }
   ]
 }
