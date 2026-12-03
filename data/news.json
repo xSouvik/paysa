@@ -1,7 +1,282 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T02:28:17.786Z",
+  "updated": "2026-12-03T07:19:42.528Z",
   "items": [
+    {
+      "id": "1km8y03",
+      "title": "Restore Old Pension Scheme, drop privatisation: AIRF",
+      "source": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/cities/vijayawada/2026/Dec/03/restore-old-pension-scheme-drop-privatisation-airf",
+      "date": "2026-12-03T04:43:56.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "18225mh",
+      "title": "5% DA hike likely in January 2027: How much extra salary could central govt employees get ahead of 8th Pay Commission?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/5-da-hike-likely-in-january-2027-how-much-extra-salary-could-central-govt-employees-get-ahead-of-8th-pay-commission-11796234228128.html",
+      "date": "2026-12-02T18:04:49.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1v2qmn6",
+      "title": "Pension will continue for railway employees retiring after December 2026, say AIRF leaders",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/pension-will-continue-for-railway-employees-retiring-after-december-2026-say-airf-leaders/article71770174.ece/amp/",
+      "date": "2026-12-02T15:40:42.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "13cbjr0",
+      "title": "8th Pay Commission: Rs 3.9 Lakh In One Year? Why Employees' Biggest Payday May Come In FY29",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-rs-3-9-lakh-in-one-year-why-employees-biggest-payday-may-come-in-fy29-12408005",
+      "date": "2026-12-02T13:46:04.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1srp1xu",
+      "title": "5% DA hike before 8th Pay Commission? How much extra salary can govt employees get?",
+      "source": "The Financial Express",
+      "url": "https://www.financialexpress.com/money/5-da-hike-before-8th-pay-commission-how-much-extra-salary-can-govt-employees-get-4400063/lite/",
+      "date": "2026-12-02T13:37:26.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1t35kdj",
+      "title": "8th Pay Commission News: Rs 4 Lakh Crore at Stake! Arrears May Be Split Into Two Instalments – Check When Government Employees Could Get Paid",
+      "source": "The Sunday Guardian",
+      "url": "https://sundayguardianlive.com/india/8th-pay-commission-news-rs-4-lakh-crore-at-stake-arrears-may-be-split-into-two-instalments-check-when-government-employees-could-get-paid-330805/",
+      "date": "2026-12-02T13:01:18.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "fydw5x",
+      "title": "8th Pay Commission: 10 Terms You Must Know To Understand Your Salary Hike Math",
+      "source": "Dynamite News",
+      "url": "https://www.dynamitenews.com/national/8th-pay-commission-10-terms-you-must-know-to-understand-your-salary-hike-math",
+      "date": "2026-12-02T11:56:46.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1t95xnr",
+      "title": "8th Pay Commission: Government Employees Could Get Rs 6 Lakh Extra Over 17 Months",
+      "source": "Goemkarponn",
+      "url": "https://goemkarponn.com/8th-pay-commission-government-employees-could-get-rs-6-lakh-extra-over-17-months/",
+      "date": "2026-12-02T10:41:49.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "nn3fp3",
+      "title": "8th Pay Commission: 1.83 Fitment Factor May Bring Rs 6 Lakh In Salary Hike & Arrears Over 17 Months; Calculate",
+      "source": "Goodreturns",
+      "url": "https://www.goodreturns.in/personal-finance/8th-pay-commission-1-83-fitment-factor-may-rs-6-lakh-in-salary-hike-arrears-over-17-months-calculate-1550981.html",
+      "date": "2026-12-02T10:25:16.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1xf0xiz",
+      "title": "8th Pay Commission: Govt panel proposes biggest CPI-IW overhaul since 2016; what it means for DA and salaries",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-govt-panel-proposes-biggest-cpi-iw-overhaul-since-2016-what-it-means-for-da-and-salaries/article-204336/",
+      "date": "2026-12-02T10:12:01.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1av485r",
+      "title": "8th Pay Commission: Govt Employees May Get Rs 6 Lakh Extra in 17 Months",
+      "source": "Lokmat Times",
+      "url": "https://www.lokmattimes.com/national/8th-pay-commission-govt-employees-may-get-rs-6-lakh-extra-in-17-months-a517/",
+      "date": "2026-12-02T09:00:38.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1pf0zbu",
+      "title": "Delhi Jal Board Rolls Out Cashless Medical Facility for 50,000 Pensioners",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/delhi-jal-board-rolls-out-cashless-medical-facility-for-50000-pensioners/",
+      "date": "2026-12-02T08:55:00.000Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "nrhop0",
+      "title": "NPS for Government vs Private Sector Employees: Here's how contribution and withdrawal rules differ",
+      "source": "Zee Business",
+      "url": "https://www.zeebiz.com/personal-finance/news-retirement-planning-with-national-pension-system-nps-for-government-vs-private-sector-employees-check-contribution-and-withdrawal-rules-406311",
+      "date": "2026-12-02T08:19:47.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "7z6neb",
+      "title": "8th Pay Commission Arrears: Why Government May Split Rs 4 Lakh Crore Payout Over Two Years",
+      "source": "ABP Live English",
+      "url": "https://news.abplive.com/business/8th-pay-commission-arrears-government-to-split-4-lakh-crore-payout-over-two-years-1878478",
+      "date": "2026-12-02T08:04:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "7ie5zg",
+      "title": "8th Pay Commission dictionary: From fitment factor to arrears, 15 key terms explained in simple language",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-dictionary-from-fitment-factor-to-arrears-15-key-terms-explained-in-simple-language-11796190774932.html",
+      "date": "2026-12-02T06:45:38.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "83j6mk",
+      "title": "8th Pay Commission Arrears: JPMorgan Estimates 40:60 Payment Plan Over Two Years",
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/business-economy/economy/8th-pay-commission-arrears-jpmorgan-estimates-4060-payment-plan-over-two-years-article-156598095",
+      "date": "2026-12-02T06:29:17.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "ghukhr",
+      "title": "8th Pay Commission: Arrears Estimated At ₹4 Lakh Crore, Will Employees And Pensioners Be Paid In",
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/business/8th-pay-commission-arrears-estimated-at-4-lakh-crore-will-employees-and-pensioners-be-paid-in-instalments",
+      "date": "2026-12-02T06:27:47.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "vfnqsm",
+      "title": "8th Pay Commission: Centre may pay arrears in instalments, says report",
+      "source": "Telangana Today",
+      "url": "https://telanganatoday.com/8th-pay-commission-centre-may-pay-arrears-in-instalments-says-report",
+      "date": "2026-12-02T06:13:36.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "twp7m4",
+      "title": "8th Pay Commission: Centre May Pay Arrears In Instalments, Says Report | Nation",
+      "source": "Ommcom News",
+      "url": "https://ommcomnews.com/india-news/8th-pay-commission-centre-may-pay-arrears-in-instalments-says-report/",
+      "date": "2026-12-02T06:10:54.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "c6lmac",
+      "title": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/8th-pay-commission-government-employees-may-get-rs-6-lakh-extra-in-17-months-heres-the-calculation-12405437",
+      "date": "2026-12-02T05:29:01.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "4y3p5f",
+      "title": "8th Pay Commission | Fitment factor, DA, DR, arrears and pension: Key terms explained",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-fitment-factor-da-dr-arrears-pension-terms-explained-20046095.htm/amp",
+      "date": "2026-12-02T04:42:13.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1r8yebv",
+      "title": "8th Pay Commission: JPMorgan sees arrears payments in two instalments; employees may get 40% in FY28 and 60% next year",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-arrears-payments-in-two-instalments-employees-may-get-40-in-fy28-and-60-next-year-11796176990050.html",
+      "date": "2026-12-02T03:22:47.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "oop1ek",
       "title": "8th Pay Commission may boost consumption by up to Rs 1.9 lakh crore in 2027: Motilal Oswal report",
@@ -15,6 +290,18 @@
       "speculative": true
     },
     {
+      "id": "bnfa9j",
+      "title": "Processing of cases for authorization of pension/family pension in cases of bodily or mental infirmity - Rules 57(3), 59(2) and 80(5) of the CCS (Pension) Rules, 2021",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/processing-of-cases-for-authorization-of-pension-family-pension.html",
+      "date": "2026-12-01T17:29:24.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
       "id": "l36naz",
       "title": "Pension Disbursement",
       "source": "DD News",
@@ -23,6 +310,18 @@
       "official": true,
       "tags": [
         "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "vt9xh5",
+      "title": "8th Pay Commission: Rs 6 lakh payout explained",
+      "source": "News Karnataka",
+      "url": "https://newskarnataka.com/finance/8th-pay-commission-rs-6-lakh-payout-explained/01122026/",
+      "date": "2026-12-01T13:06:39.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
       ],
       "speculative": false
     },
@@ -73,6 +372,19 @@
       "official": false,
       "tags": [
         "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1inxkrj",
+      "title": "8th Pay Commission: How much extra money could employees and pensioners get? - Latest news on 8th Pay Commission: JP Morgan sees 1.83 fitment factor, Rs 7.2 lakh crore payout and Rs 4 lakh crore arrears",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/latest-news-on-8th-pay-commission-jp-morgan-sees-1-83-fitment-factor-rs-7-2-lakh-crore-payout-and-rs-4-lakh-crore-arrears/8th-pay-commission-how-much-extra-money-could-employees-and-pensioners-get/slideshow/136314910.cms",
+      "date": "2026-12-01T09:18:14.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
       ],
       "speculative": true
     },
@@ -253,11 +565,11 @@
       "speculative": true
     },
     {
-      "id": "hwz7h0",
-      "title": "8th Pay Commission could trigger ₹1.9 lakh crore consumption boost in 2027; cost may touch ₹2.8 lakh crore",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-could-trigger-1-9-lakh-crore-consumption-boost-in-2027-cost-may-touch-2-8-lakh-crore-11796037731625.html",
-      "date": "2026-11-30T11:29:15.000Z",
+      "id": "qc1ukj",
+      "title": "8th Pay Commission: Could Employees Lose 55% Of Expected Arrears? How Much Will They Get?",
+      "source": "The Daily Jagran",
+      "url": "https://www.thedailyjagran.com/business/news/8th-pay-commission-could-employees-lose-55-of-expected-arrears-how-much-will-they-get-10338201",
+      "date": "2026-11-30T11:45:00.000Z",
       "official": false,
       "tags": [
         "8th CPC"
@@ -327,37 +639,11 @@
       "speculative": true
     },
     {
-      "id": "n93xt7",
-      "title": "8th Pay Commission: AIRF seeks wider railway allowances; how the 7th CPC streamlined risk, hardship and other payments",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-airf-seeks-wider-railway-allowances-how-the-7th-cpc-streamlined-risk-hardship-and-other-payments-11796022131142.html",
-      "date": "2026-11-30T07:23:45.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Railways",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
       "id": "1yibjmb",
       "title": "8th Pay Commission: Motilal Oswal estimates how much revised salaries could cost the government - CNBC TV18",
       "source": "LinkedIn",
       "url": "https://www.linkedin.com/posts/cnbc-tv18_8th-pay-commission-motilal-oswal-estimates-activity-7533053169732468736-WnKu",
       "date": "2026-11-30T06:23:53.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1599uwn",
-      "title": "8th Pay Commission: ₹44,900 basic pay could fetch ₹1.16 lakh in arrears at 1.83 fitment factor",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-much-arrears-could-you-get-for-12-months-at-a-1-83-fitment-factor-check-out-the-calculations-11796003210857.html",
-      "date": "2026-11-30T02:10:46.000Z",
       "official": false,
       "tags": [
         "8th CPC"
@@ -460,294 +746,6 @@
         "Pay"
       ],
       "speculative": true
-    },
-    {
-      "id": "v3641s",
-      "title": "8th Pay Commission: What Happens If New Salary Structure Is Implemented in 2028?",
-      "source": "Dynamite News",
-      "url": "https://www.dynamitenews.com/national/8th-pay-commission-what-happens-if-new-salary-structure-is-implemented-in-2028",
-      "date": "2026-11-28T09:30:54.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "w4p5o8",
-      "title": "8th Pay Commission: Impact of Delay Until 2028",
-      "source": "News Karnataka",
-      "url": "https://newskarnataka.com/finance/8th-pay-commission-impact-of-delay-until-2028/28112026/",
-      "date": "2026-11-28T08:51:16.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1luvg6m",
-      "title": "8th Pay Commission revision may cost Centre ₹3 lakh crore",
-      "source": "Inshorts",
-      "url": "https://inshorts.com/en/news/8th-pay-commission-revision-may-cost-centre--3-lakh-crore-1795855529829",
-      "date": "2026-11-28T08:45:29.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "kzk862",
-      "title": "8th Pay Commission Latest Update: From Pension Hike To Interim Relief, Check 11 Demands Of Pensioners",
-      "source": "Asianet Newsable",
-      "url": "https://newsable.asianetnews.com/gallery/india/8th-pay-commission-pension-hike-11-major-demands-interim-relief-details-tmgisug",
-      "date": "2026-11-28T08:34:23.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1mya4nq",
-      "title": "8th Pay Commission Salary Hike: JPMorgan Estimates 1.83 Fitment Factor, 14-15% Pay Increase",
-      "source": "Times Now",
-      "url": "https://www.timesnownews.com/business-economy/economy/8th-pay-commission-salary-hike-jpmorgan-estimates-1-83-fitment-factor-14-15-pay-increase-article-156578251",
-      "date": "2026-11-28T06:56:12.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "i93f37",
-      "title": "8th Pay Commission Delay Could Raise Centre's Arrears Bill, Warns Deutsche Bank",
-      "source": "Industry Odisha",
-      "url": "https://www.industryodisha.com/india/8th-pay-commission-delay-could-raise-centre-s-arrears-bill-warns-deutsche-bank",
-      "date": "2026-11-28T04:45:55.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1anztn",
-      "title": "8th Pay Commission: Pensioners make 11 demands to PM Modi, ask to restore Old Pension Scheme in focus",
-      "source": "India.com",
-      "url": "https://www.india.com/business/8th-pay-commission-pensioners-make-these-11-demands-to-pm-modi-ask-to-restore-old-pension-scheme-in-focus-8548688/",
-      "date": "2026-11-28T04:33:03.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "f72a8a",
-      "title": "8th Pay Commission: What Happens If The Implementation Is Delayed Until 2028?",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-what-happens-if-the-implementation-is-delayed-until-2028-12387632",
-      "date": "2026-11-28T04:31:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "sfdseg",
-      "title": "8th Pay Commission may pump Rs 190000 crore into India's economy in 2027, cars, FMCG and consumer sectors to benefit",
-      "source": "News24Online",
-      "url": "https://news24online.com/business/8th-pay-commission-may-pump-rs-190000-crore-into-indias-economy-in-2027-cars-fmcg-and-consumer-sectors-to-benefit/957474/",
-      "date": "2026-11-28T01:30:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "6zfiie",
-      "title": "8th Pay Commission May Add Rs 3 Lakh Cr To Centre's Expenditure: Deutsche Bank",
-      "source": "TradingView",
-      "url": "https://www.tradingview.com/news/moodys:263ca2f4f03cb:0-8th-pay-commission-may-add-rs-3-lakh-cr-to-centre-s-expenditure-deutsche-bank/",
-      "date": "2026-11-27T17:57:41.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "iz0kkv",
-      "title": "8th Pay Commission could add at least ₹3 lakh crore to government expenditure, says report - CNBC TV18",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/posts/cnbc-tv18_8th-pay-commission-could-add-at-least-3-activity-7532078911283707904-ZoER",
-      "date": "2026-11-27T13:52:31.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "14abgub",
-      "title": "8th Pay Commission: Pensioners make 11 demands to PM Modi, seek pension revision for pre-2026 retirees",
-      "source": "DNA India",
-      "url": "https://www.dnaindia.com/india/report-8th-pay-commission-pensioners-make-11-demands-to-pm-modi-seek-pension-revision-for-pre-2026-retirees-3224724",
-      "date": "2026-11-27T13:32:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "kfhowt",
-      "title": "8th Pay Commission Latest News: Will Salaries Rise by 14%? JPMorgan Predicts 1.83 Fitment Factor, Rs 15,000 Monthly Hike & Rs 4 Lakh Crore Arrears; Check Full Details",
-      "source": "The Sunday Guardian",
-      "url": "https://sundayguardianlive.com/trending/8th-pay-commission-latest-news-will-salaries-rise-by-14-jpmorgan-predicts-183-fitment-factor-rs-15000-monthly-hike-rs-4-lakh-crore-arrears-check-full-details-328646/",
-      "date": "2026-11-27T12:44:32.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1em4p4u",
-      "title": "School Assembly News Headlines November 28, 2026: Mitchell Marsh, 8th Pay Commission, AP Police Constable, WBCHSE and Other News",
-      "source": "Jagran Josh",
-      "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-november-28-2026-mitchell-marsh-8th-pay-commission-ap-police-constable-wbchse-and-other-news-1800019815-1",
-      "date": "2026-11-27T12:35:32.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1a73zc3",
-      "title": "Pensioners Seek Equal Benefits for Pre-2026 Retirees",
-      "source": "The CSR Journal",
-      "url": "https://thecsrjournal.in/pm-modi-receives-pensioners-plea-equal-8th-pay-commission-benefits",
-      "date": "2026-11-27T12:25:34.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "10fe232",
-      "title": "8th Pay Commission Explained, Who Gets Dearness Allowance & Dearness Relief?",
-      "source": "Free Press Journal",
-      "url": "https://www.freepressjournal.in/business/8th-pay-commission-explained-who-gets-dearness-allowance-dearness-relief",
-      "date": "2026-11-27T12:06:19.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "9r9d0k",
-      "title": "8th Pay Commission: JPMorgan Predicts 1.83 Fitment Factor; Check Salary Hike, Pension, Arrears Calculation",
-      "source": "Goodreturns",
-      "url": "https://www.goodreturns.in/personal-finance/8th-pay-commission-jpmorgan-1-83-fitment-check-factor-salary-hike-pension-hike-arrears-calculation-1550123.html",
-      "date": "2026-11-27T11:37:57.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "944yvd",
-      "title": "8th Pay Commission: Pensioners Seek Equal Benefits For Pre-2026 Retirees, 20% Interim Hike",
-      "source": "Odisha Bytes",
-      "url": "https://odishabytes.com/8th-pay-commission-pensioners-seek-equal-benefits-for-pre-2026-retirees-20-interim-hike/",
-      "date": "2026-11-27T11:27:13.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "mi5hye",
-      "title": "8th Pay Commission Could Add Rs 3 Lakh Crore To Govt Spend, Keep FY28 Deficit Stuck At 4.3%: Report",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/personal-finance/8th-pay-commission-could-add-rs-3-lakh-crore-to-govt-spend-keep-fy28-deficit-stuck-at-4-3-report-12384943",
-      "date": "2026-11-27T11:20:51.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "18fbwea",
-      "title": "8th Pay Commission: Dearness Allowance vs Dearness Relief – Key differences and eligibility explained",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-dearness-allowance-vs-dearness-relief-key-differences-and-eligibility-explained-20043152.htm",
-      "date": "2026-11-27T11:04:17.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "6x5277",
-      "title": "8th Pay Commission implementation may cost Centre at least Rs 3 lakh crore: Report",
-      "source": "Zee Business",
-      "url": "https://www.zeebiz.com/economy-infra/news-8th-pay-commission-implementation-may-cost-centre-at-least-rs-3-lakh-crore-deutsche-bank-world-outlook-reportresearch-great-expectations-but-risky-business-406099",
-      "date": "2026-11-27T10:46:14.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "10kudfn",
-      "title": "8th Pay Commission could pump up to ₹1.9 lakh crore into consumption in 2027: Report",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/latest/economy/story/8th-pay-commission-could-pump-up-to-rs-1-9-lakh-crore-into-consumption-in-2027-report-569969-2026-11-27",
-      "date": "2026-11-27T10:42:29.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "casjxx",
-      "title": "8th Pay Commission: JPMorgan Projects ₹15,400 Average Monthly Gain and ₹3.4 Lakh Arrears",
-      "source": "Oherald",
-      "url": "https://www.heraldgoa.in/goa/8th-pay-commission-jpmorgan-projects-%E2%82%B915400-average-monthly-gain-and-%E2%82%B93-4-lakh-arrears/497088/",
-      "date": "2026-11-27T10:28:29.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
     }
   ]
 }
