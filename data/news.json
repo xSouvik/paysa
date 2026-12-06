@@ -1,7 +1,58 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T07:32:11.927Z",
+  "updated": "2026-12-06T20:30:56.616Z",
   "items": [
+    {
+      "id": "1ssqeqt",
+      "title": "8th Pay Commission: Real pay hike falls to 8.9% at 1.83 fitment factor and 68% DA; why estimates can mislead",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-real-pay-hike-falls-to-8-9-at-1-83-fitment-factor-and-68-da-why-estimates-can-mislead/article-204540/",
+      "date": "2026-12-06T13:58:52.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1sunwqf",
+      "title": "8th Pay Commission Latest Update: Pensioners Seek 20% Interim Relief and 50% DR Merger",
+      "source": "Asianet Newsable",
+      "url": "https://newsable.asianetnews.com/gallery/india/central-government-pensioners-demand-interim-relief-ahead-of-8th-pay-commission-report-agqy807",
+      "date": "2026-12-06T10:06:23.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "npb8fr",
+      "title": "8th Pay Commission: Central Employees May Get Revised Salaries From This Date",
+      "source": "Outlook Money",
+      "url": "https://www.outlookmoney.com/news/8th-pay-commission-central-employees-may-get-revised-salaries-from-this-date",
+      "date": "2026-12-06T08:18:47.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "2tq8qw",
+      "title": "8th Pay Commission: Should Investors Worry About Government Capex? HSBC MF CIO Explains",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-should-investors-worry-about-government-capex-hsbc-mf-cio-explains-12424041",
+      "date": "2026-12-06T04:55:30.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "i2izce",
       "title": "8th Pay Commission: Axis Bank Research estimates October 2027 rollout and ₹3.8 lakh crore payout in FY28-FY29",
@@ -700,57 +751,6 @@
       "source": "NDTV",
       "url": "https://www.ndtv.com/india-news/8th-pay-commission-government-employees-may-get-rs-6-lakh-extra-in-17-months-heres-the-calculation-12405437",
       "date": "2026-12-02T05:29:01.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "4y3p5f",
-      "title": "8th Pay Commission | Fitment factor, DA, DR, arrears and pension: Key terms explained",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-fitment-factor-da-dr-arrears-pension-terms-explained-20046095.htm/amp",
-      "date": "2026-12-02T04:42:13.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "apomvm",
-      "title": "DA hike: What the latest inflation data indicates for the January 2027 revision",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/da-hike-what-inflation-data-indicates-for-january-2027-revision-dearness-allowance-20045989.htm",
-      "date": "2026-12-02T02:56:10.000Z",
-      "official": false,
-      "tags": [
-        "DA"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1v0h1pw",
-      "title": "Govt increased DA by 3%, now how much will your salary increase, details of each level are here",
-      "source": "Speaks Media",
-      "url": "https://speaks.co.in/business/govt-increased-da-by-3-now-how-much-will-your-salary-increase-details-of-each-level-are-here/",
-      "date": "2026-12-02T02:30:33.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "oop1ek",
-      "title": "8th Pay Commission may boost consumption by up to Rs 1.9 lakh crore in 2027: Motilal Oswal report",
-      "source": "ET Now",
-      "url": "https://www.etnownews.com/personal-finance/8th-pay-commission-may-boost-consumption-by-up-to-rs-1-9-lakh-crore-in-2027-motilal-oswal-report-article-156596206",
-      "date": "2026-12-01T17:58:32.000Z",
       "official": false,
       "tags": [
         "8th CPC"
