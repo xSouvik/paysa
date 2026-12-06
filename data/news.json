@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T20:29:25.904Z",
+  "updated": "2026-12-06T07:32:11.927Z",
   "items": [
+    {
+      "id": "i2izce",
+      "title": "8th Pay Commission: Axis Bank Research estimates October 2027 rollout and ₹3.8 lakh crore payout in FY28-FY29",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-research-estimates-october-2027-rollout-and-3-8-lakh-crore-payout-in-fy28fy29-11796523657222.html",
+      "date": "2026-12-06T02:46:49.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "qek8g1",
       "title": "Renewal of Empanelment of Private Day Care Therapy Centres/IPD Hospitals for Ayurveda under CGHS in Delhi/NCR",
@@ -459,14 +471,13 @@
       "speculative": false
     },
     {
-      "id": "18225mh",
-      "title": "5% DA hike likely in January 2027: How much extra salary could central govt employees get ahead of 8th Pay Commission?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/5-da-hike-likely-in-january-2027-how-much-extra-salary-could-central-govt-employees-get-ahead-of-8th-pay-commission-11796234228128.html",
-      "date": "2026-12-02T18:04:49.000Z",
+      "id": "1hk3g1w",
+      "title": "8th Pay Commission, Salary Hike, Calculator, Fitment Factor",
+      "source": "Vajiram & Ravi",
+      "url": "https://vajiramandravi.com/upsc-exam/8th-pay-commission/",
+      "date": "2026-12-03T04:30:46.000Z",
       "official": false,
       "tags": [
-        "DA",
         "8th CPC",
         "Pay"
       ],
@@ -745,18 +756,6 @@
         "8th CPC"
       ],
       "speculative": true
-    },
-    {
-      "id": "1qz7je4",
-      "title": "Supreme Court Dismisses Appeal Regarding Increment for Deputationist Employees — Upholds High Court's Order. The court found that the respondents were entitled to the same benefits as Central Government employees under the Food Corporation…",
-      "source": "Lawtext",
-      "url": "https://lawtext.in/judgement.php?bid=20130",
-      "date": "2026-12-01T15:35:36.000Z",
-      "official": false,
-      "tags": [
-        "Pay"
-      ],
-      "speculative": false
     }
   ]
 }
