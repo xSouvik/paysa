@@ -1,7 +1,344 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T22:42:41.790Z",
+  "updated": "2026-12-13T04:25:46.517Z",
   "items": [
+    {
+      "id": "1ydljlu",
+      "title": "8th Pay Commission Salary Hike: Latest Update",
+      "source": "CAclubindia",
+      "url": "https://www.caclubindia.com/articles/8th-pay-commission-salary-hike-latest-update-56882.asp",
+      "date": "2026-12-13T02:10:21.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "akhah7",
+      "title": "8th Pay Commission: From fitment factor to arrears, 7 key decisions employees and pensioners are waiting for",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-from-fitment-factor-to-arrears-7-key-decisions-employees-and-pensioners-are-waiting-for-11797091837762.html",
+      "date": "2026-12-13T01:43:36.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "6qe611",
+      "title": "CoSAAP Joins Karmachari Aakrosh Rally in Delhi, Demands Restoration of Old Pension Scheme",
+      "source": "Arunachal24",
+      "url": "https://arunachal24.in/cosaap-joins-karmachari-aakrosh-rally-in-delhi-demands-restoration-of-old-pension-scheme/",
+      "date": "2026-12-12T15:32:17.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "bd1zd0",
+      "title": "8th Pay Commission salary and pension hikes could cost Centre 0.4-0.6% of GDP in FY28; Icra estimates imp",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-salary-and-pension-hikes-could-cost-centre-0-4-0-6-of-gdp-in-fy28-icra-estimates-impact-assuming-30-40-hike-in-salaries-and-pensions-with-18-months-of-arrears-adding-to-the-bill/articleshow/136629547.cms",
+      "date": "2026-12-12T08:27:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1qc5ut8",
+      "title": "8th Pay Commission: Will Salary Hikes Lead To Rise In Inflation? ICRA Has An Answer",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/india/8th-pay-commission-will-salary-hikes-lead-to-rise-in-inflation-icra-has-an-answer-12453057",
+      "date": "2026-12-12T04:24:51.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "19nijfl",
+      "title": "8th Pay Commission: Why it was set up, which employees it covers and timeline of salary revisions since 1st CPC in 1947",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-it-was-set-up-which-employees-it-covers-and-timeline-of-salary-revisions-since-1st-cpc-in-1947-11797041000390.html",
+      "date": "2026-12-12T02:59:45.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "132py2f",
+      "title": "8th Pay Commission May Add 0.6% Of GDP To Centre's Bill",
+      "source": "BW People",
+      "url": "https://www.bwpeople.in/article/8th-pay-commission-may-add-0-6-of-gdp-to-centre-s-bill-637922",
+      "date": "2026-12-11T18:03:58.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1ohfxou",
+      "title": "Union Minister Jitendra Singh assures review of NPS and UPS implementation issues raised by government staff",
+      "source": "EdexLive",
+      "url": "https://www.edexlive.com/news/union-minister-jitendra-singh-assures-review-of-nps-and-ups-implementation-issues-raised-by-government-staff",
+      "date": "2026-12-11T16:20:00.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "17cj53u",
+      "title": "IVF Treatment Reimbursement: CGHS Revised Rates up to ₹1 Lakh",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/ivf-treatment-reimbursement-cghs-revised-rates.html",
+      "date": "2026-12-11T15:13:17.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "145ab7c",
+      "title": "8th Pay Commission flags employee data gaps; offices told to correct OPS, NPS, UPS figures",
+      "source": "The Financial Express",
+      "url": "https://www.financialexpress.com/money/8th-pay-commission-flags-employee-data-gaps-offices-told-to-correct-ops-nps-ups-figures-4407569/",
+      "date": "2026-12-11T13:55:20.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "16xm52m",
+      "title": "Dr Jitendra Singh Assures NPS Employees Federation of Taking Up Pension-Related Concerns",
+      "source": "The Earth News",
+      "url": "https://earthnews.in/dr-jitendra-singh-assures-nps-employees-federation-of-taking-up-pension-related-concerns/",
+      "date": "2026-12-11T12:40:19.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1pqipcc",
+      "title": "Employees Delegation Meets Dr Jitendra, Discusses UPS, NPS Pension Related Issues",
+      "source": "Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/employees-delegation-meets-dr-jitendra-discusses-ups-nps-pension-related-issues/",
+      "date": "2026-12-11T12:10:52.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "8hk6ap",
+      "title": "8th Pay Commission: Centre may spend up to ₹2.8 trillion more on salaries and pensions in FY28, ICRA estimates",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-centre-may-spend-up-to-2-8-trillion-more-on-salaries-and-pensions-in-fy28-icra-estimates-11796987514912.html",
+      "date": "2026-12-11T11:44:31.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "r82wnl",
+      "title": "8th Pay Commission: Can Level 9 employees get up to Rs 33,000 HRA under 8th CPC? See how HRA may change fo",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-salary-calculator-latest-news-can-level-7-10-employees-get-up-to-rs-34000-hra-under-8th-cpc/articleshow/136651506.cms",
+      "date": "2026-12-11T11:05:23.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "13465hz",
+      "title": "Union Minister Dr. Jitendra Singh Assures All India NPS Employees Federation of Taking Up Its Representation on NPS and UPS with Concerned Authorities",
+      "source": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348362",
+      "date": "2026-12-11T10:41:00.000Z",
+      "official": true,
+      "tags": [
+        "DA",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "18zcr6l",
+      "title": "8th Pay Commission: Arrears to be much larger than 7th CPC, says ICRA; here's why",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-arrears-to-be-much-larger-than-7th-cpc-says-icra-here-s-why/article-204919/",
+      "date": "2026-12-11T10:39:10.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1y518ry",
+      "title": "How could the 8th Pay Commission impact India's inflation?",
+      "source": "Inshorts",
+      "url": "https://inshorts.com/en/amp_news/how-could-the-8th-pay-commission-impact-india-s-inflation--1796984547414",
+      "date": "2026-12-11T10:22:27.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1r9gu62",
+      "title": "8th Pay Commission: Rs 2.8 lakh crore burden on Centre, what does it mean for your paycheck?",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/personal-finance/story/8th-pay-commission-rs-2-8-lakh-crore-burden-on-centre-what-does-it-mean-for-your-paycheck-572635-2026-12-11",
+      "date": "2026-12-11T10:06:39.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "128uxn9",
+      "title": "8th Pay Commission may lift fiscal burden by 0.6% of GDP in FY28: Icra",
+      "source": "Rediff.com",
+      "url": "https://m.rediff.com/amp/business/report/8th-pay-commission-fiscal-impact-icra-estimates-06-percent-gdp-burden-in-fy28/20261211.htm",
+      "date": "2026-12-11T09:59:44.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "duhxfz",
+      "title": "Supreme Court Allows Appeal in Gratuity Dispute — Clarifies Applicability of Payment of Gratuity Act, 1972.",
+      "source": "Lawtext",
+      "url": "https://lawtext.in/judgement.php?bid=27919&ref=LT000011",
+      "date": "2026-12-11T09:15:57.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1d37g9u",
+      "title": "CGHS not mandatory for all central govt staff: Who can opt out and why",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/cghs-not-mandatory-for-all-central-govt-staff-who-can-opt-out-and-why-126121100588_1.html",
+      "date": "2026-12-11T08:52:17.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "85md3j",
+      "title": "8th Pay Commission: 13 FAQs on salary, fitment factor, arrears and timeline to know in December",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-13-fa-qs-on-salary-fitment-factor-arrears-and-timeline-to-know-in-december/article-204902/",
+      "date": "2026-12-11T08:51:17.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1wui0v0",
+      "title": "8th Pay Commission: 50 Lakh Employees To Benefit, But Will Higher Salaries Raise Prices?",
+      "source": "ABP Live English",
+      "url": "https://news.abplive.com/business/personal-finance/8th-pay-commission-salary-hike-inflation-impact-icra-fy28-1879839/amp",
+      "date": "2026-12-11T07:06:05.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "rrjo9v",
+      "title": "8th Pay Commission: ICRA estimates how much it could cost the Centre in FY28 - CNBC TV18",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/cnbc-tv18_8th-pay-commission-icra-estimates-how-much-activity-7537047609090265088-8Jef",
+      "date": "2026-12-11T06:56:21.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1h953y0",
+      "title": "8th Pay Commission: ICRA estimates how much it could cost the Centre in FY28",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-icra-estimates-how-much-it-will-cost-centre-in-fy28-20052816.htm",
+      "date": "2026-12-11T06:52:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "10600x5",
+      "title": "Will 8th Pay Commission salary hikes worsen inflation in India? Here's what ICRA says about the impact from FY28",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/will-8th-pay-commission-salary-hikes-worsen-inflation-in-india-heres-what-icra-says-about-the-impact-from-fy28-11796963082825.html",
+      "date": "2026-12-11T06:08:48.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "14jqrhb",
+      "title": "CGHS coverage: India clarifies enrolment rules for employees living outside covered areas",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/cghs-coverage-india-clarifies-enrolment-rules-employees-living-outside-20052615.htm",
+      "date": "2026-12-11T02:19:57.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
     {
       "id": "oi4njm",
       "title": "PNM Meeting Minutes 2026: Important Railway Staff Issues",
@@ -56,6 +393,18 @@
       "source": "urbanacres.in",
       "url": "https://urbanacres.in/cghs-enrolment-clarified-for-uac7f7b23e88e00d85/",
       "date": "2026-12-10T12:55:40.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "136urky",
+      "title": "CGHS mandatory enrolment not compulsory for all employees; Govt clarifies exemption for those living outsi",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/cghs-mandatory-enrolment-rule-clarified-government-gives-relief-to-employees-living-outside-notified-cghs-areas/articleshow/136613194.cms",
+      "date": "2026-12-10T12:31:28.000Z",
       "official": false,
       "tags": [
         "CGHS"
@@ -176,20 +525,6 @@
       "speculative": true
     },
     {
-      "id": "uunvgw",
-      "title": "8th Pay Commission: How 1.83, 2.20 and 2.57 fitment factors could change salary, HRA and pension across Pay Levels 1–18",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-1-83-2-20-and-2-57-fitment-factors-could-change-salary-hra-and-pension-across-pay-levels-118-11796873178536.html",
-      "date": "2026-12-10T04:28:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
       "id": "14svq68",
       "title": "Income Tax Cuts, GST 2.0 and 8th Pay Commission May Inject ₹10.1 Lakh Crore into Consumption; Six Sectors Likely to Benefit",
       "source": "Juris Hour",
@@ -199,19 +534,6 @@
       "tags": [
         "8th CPC",
         "Tax"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1ixjpsw",
-      "title": "8th Pay Commission pay hike: How a 3.833 fitment factor compares with MOFSL, Axis Bank and JPMorgan salary estimates now",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-pay-hike-how-a-3-833-fitment-factor-compares-with-mofsl-axis-bank-and-jpmorgan-salary-estimates-now-11796808641935.html",
-      "date": "2026-12-09T09:55:42.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
       ],
       "speculative": true
     },
@@ -229,19 +551,6 @@
       "speculative": true
     },
     {
-      "id": "16cblra",
-      "title": "8th Pay Commission: How 5% or 6% annual increments could raise central government salaries during a 20-year career ahead",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-5-or-6-annual-increments-could-raise-central-government-salaries-during-a-20-year-career-ahead-11796803299049.html",
-      "date": "2026-12-09T08:24:08.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
       "id": "bmlwi8",
       "title": "8th Pay Commission: Revised pay and fiscal impact under key fitment factors",
       "source": "FlipItMoney",
@@ -250,19 +559,6 @@
       "official": false,
       "tags": [
         "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "i7ldx4",
-      "title": "Income tax cuts, GST 2.0, 8th Pay Commission: Kotak Mutual Fund lists 6 sectors set for ₹10 lakh crore consumption boost",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/income-tax-cuts-gst-2-0-8th-pay-commission-kotak-mutual-fund-lists-6-sectors-set-for-10-lakh-crore-consumption-boost-11796791894010.html",
-      "date": "2026-12-09T07:18:06.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Tax"
       ],
       "speculative": false
     },
@@ -306,6 +602,20 @@
       "speculative": true
     },
     {
+      "id": "mn60sf",
+      "title": "An increase in salary following the 8th Pay Commission will also lead to higher contributions towards CGHS and NPS..",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/fashionnewsera-epaper-fasnewra/an+increase+in+salary+following+the+8th+pay+commission+will+also+lead+to+higher+contributions+towards+cghs+and+nps-newsid-n736258891",
+      "date": "2026-12-09T03:45:53.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
       "id": "f20had",
       "title": "NPS Exit and Withdrawal: Important Address Change 2026",
       "source": "Staff News",
@@ -316,6 +626,31 @@
         "Pension"
       ],
       "speculative": false
+    },
+    {
+      "id": "qnltaa",
+      "title": "Working Hours, Duty Rosters and Rest Provisions for Railway Staff – Strict Implementation: Railway Board Order",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/compliance-with-working-hours-duty-rosters-and-rest-provisions.html",
+      "date": "2026-12-08T17:25:31.000Z",
+      "official": false,
+      "tags": [
+        "Railways"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1ax77w2",
+      "title": "8th Pay Commission: Annual increment at 3%, 5% or 6%? What each rate would mean for a 20-year career",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-annual-increment-at-3-5-or-6-what-each-rate-would-mean-for-a-20-year-career/article-204688/",
+      "date": "2026-12-08T14:16:30.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
     },
     {
       "id": "1hdeqdv",
@@ -417,348 +752,6 @@
         "Pension"
       ],
       "speculative": false
-    },
-    {
-      "id": "5wxy9y",
-      "title": "DA calculation may get a makeover: What Labour Bureau wants to change for govt employees",
-      "source": "The Financial Express",
-      "url": "https://www.financialexpress.com/money/da-calculation-may-get-a-makeover-what-labour-bureau-wants-to-change-for-govt-employees-4403468/",
-      "date": "2026-12-07T10:52:08.000Z",
-      "official": false,
-      "tags": [
-        "DA"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1bi8e97",
-      "title": "8th Pay Commission Fitment Factor: How Is It Decided? Check The Role Of DA, Inflation And Minimum Wage",
-      "source": "Jagran Josh",
-      "url": "https://www.jagranjosh.com/general-knowledge/8th-pay-commission-fitment-factor-latest-updates-how-is-it-decided-check-the-role-of-da-inflation-and-minimum-wage-1820014531-1",
-      "date": "2026-12-07T10:24:36.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1px9dhv",
-      "title": "8th Pay Commission: If DA Is Hiked By 3% Or 5% In Jan 2027, Salary Hike May Translate To 9% In 8th CPC; How?",
-      "source": "Goodreturns",
-      "url": "https://www.goodreturns.in/personal-finance/8th-pay-commission-if-da-is-hiked-to-68-in-january-2027-salary-hike-up-to-9-in-8cpc-fitment-factor-1551931.html",
-      "date": "2026-12-07T10:12:23.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "sz9cj2",
-      "title": "CGHS empanels 207 multi-speciality, super-speciality hospitals across Delhi-NCR for beneficiaries",
-      "source": "DD News",
-      "url": "https://ddnews.gov.in/en/cghs-empanels-207-multi-speciality-super-speciality-hospitals-across-delhi-ncr-for-beneficiaries/",
-      "date": "2026-12-07T09:09:22.000Z",
-      "official": true,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "a7lzgd",
-      "title": "8th Pay Commission: Big Salary Hike Still Awaited! When Will Employees Get Revised Pay, Fitment Factor And January 2026 Arrears? Check Latest Update",
-      "source": "The Sunday Guardian",
-      "url": "https://sundayguardianlive.com/india/8th-pay-commission-big-salary-hike-still-awaited-when-will-employees-get-revised-pay-fitment-factor-and-january-2026-arrears-check-latest-update-332591/amp/",
-      "date": "2026-12-07T08:42:26.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "f7h8lt",
-      "title": "8th Pay Commission: Rs 53,436 or Rs 1.11 lakh? How fitment factor could change basic pay",
-      "source": "The Financial Express",
-      "url": "https://www.financialexpress.com/money/8th-pay-commission-rs-53436-or-rs-1-11-lakh-how-fitment-factor-could-change-basic-pay-4403272/",
-      "date": "2026-12-07T08:21:16.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1ojqw0a",
-      "title": "5% or 8% DA hike before 8th Pay Commission? How much extra salary Level 3-10 government employees may get",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/5-or-8-da-hike-before-8th-pay-commission-how-much-extra-salary-can-level-3-10-government-employees-get-before-report-implementation/articleshow/136518612.cms",
-      "date": "2026-12-07T07:59:23.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1ydi3ey",
-      "title": "8th Pay Commission Latest Update: Biggest DA Hike Since 2019 Likely Ahead Of New Pay Commission",
-      "source": "Asianet Newsable",
-      "url": "https://newsable.asianetnews.com/gallery/india/central-government-staff-may-see-record-da-jump-before-8th-pay-commission-ykt950f",
-      "date": "2026-12-07T07:53:09.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1d08ttn",
-      "title": "8th Pay Commission: New Year Gift for Employees? DA May Jump From 63% to 68% in January 2027",
-      "source": "Dynamite News",
-      "url": "https://www.dynamitenews.com/national/8th-pay-commission-new-year-gift-for-employees-da-may-jump-from-63-to-68-in-january-2027",
-      "date": "2026-12-07T06:43:31.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "hj7a5n",
-      "title": "Capex in Union Budget likely to go up moderately on Pay Commission pressure",
-      "source": "Magzter",
-      "url": "https://www.magzter.com/stories/newspaper/The-Morning-Standard/CAPEX-IN-UNION-BUDGET-LIKELY-TO-GO-UP-MODERATELY-ON-PAY-COMMISSION-PRESSURE",
-      "date": "2026-12-07T05:21:35.000Z",
-      "official": false,
-      "tags": [
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "gtlh4p",
-      "title": "8th Pay Commission employees' salary hike: What JP Morgan, MOFSL and Axis Bank estimate for fitment factor and pay rise",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-employees-salary-hike-what-jp-morgan-mofsl-and-axis-bank-estimate-for-fitment-factor-and-pay-rise/8th-pay-commission-latest-news-what-fitment-factor-and-salary-hike-do-experts-expect/slideshow/136514456.cms",
-      "date": "2026-12-07T04:25:42.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "nfjipa",
-      "title": "Capital expenditure in Union Budget likely to go up moderately on Pay Commission pressure",
-      "source": "The New Indian Express",
-      "url": "https://www.newindianexpress.com/business/2026/Dec/07/capital-expenditure-in-union-budget-likely-to-go-up-moderately-on-pay-commission-pressure",
-      "date": "2026-12-07T04:07:07.000Z",
-      "official": false,
-      "tags": [
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1999mpe",
-      "title": "8th Pay Commission: When will revised salaries be paid? What we know so far on implementation, arrears",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-when-will-revised-salaries-come-details-implementation-arrears-20049325.htm",
-      "date": "2026-12-07T03:43:01.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1ssqeqt",
-      "title": "8th Pay Commission: Real pay hike falls to 8.9% at 1.83 fitment factor and 68% DA; why estimates can mislead",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-real-pay-hike-falls-to-8-9-at-1-83-fitment-factor-and-68-da-why-estimates-can-mislead/article-204540/",
-      "date": "2026-12-06T13:58:52.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1sunwqf",
-      "title": "8th Pay Commission Latest Update: Pensioners Seek 20% Interim Relief and 50% DR Merger",
-      "source": "Asianet Newsable",
-      "url": "https://newsable.asianetnews.com/gallery/india/central-government-pensioners-demand-interim-relief-ahead-of-8th-pay-commission-report-agqy807",
-      "date": "2026-12-06T10:06:23.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "npb8fr",
-      "title": "8th Pay Commission: Central Employees May Get Revised Salaries From This Date",
-      "source": "Outlook Money",
-      "url": "https://www.outlookmoney.com/news/8th-pay-commission-central-employees-may-get-revised-salaries-from-this-date",
-      "date": "2026-12-06T08:18:47.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1a25rzx",
-      "title": "Supreme Court Allows Writ Petition for Overtime Allowance for Railway Employees — Discrimination Found Unjustified. Court directed payment of overtime allowances to Northern Railway employees on par with other railways under Articles 14 an…",
-      "source": "Lawtext",
-      "url": "https://lawtext.in/judgement.php?bid=31484&ref=LT000013",
-      "date": "2026-12-06T07:00:35.000Z",
-      "official": false,
-      "tags": [
-        "Railways",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "2tq8qw",
-      "title": "8th Pay Commission: Should Investors Worry About Government Capex? HSBC MF CIO Explains",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-should-investors-worry-about-government-capex-hsbc-mf-cio-explains-12424041",
-      "date": "2026-12-06T04:55:30.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1u4qnej",
-      "title": "CGHS Empanelled Hospitals in Rohtak 2026: What's Available",
-      "source": "SEBI Committee Latest PACL Refund Status News 2021",
-      "url": "https://www.pacllatestnews.com/cghs-empanelled-hospitals-in-rohtak/",
-      "date": "2026-12-05T17:18:07.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "qek8g1",
-      "title": "Renewal of Empanelment of Private Day Care Therapy Centres/IPD Hospitals for Ayurveda under CGHS in Delhi/NCR",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/renewal-of-empanelment-of-private-day-care-therapy-centres.html",
-      "date": "2026-12-05T16:02:16.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "29fgkt",
-      "title": "8th Pay Commission Latest Update December 2026: When Will the Report Come and Salary Hike Begin?",
-      "source": "PSU Connect",
-      "url": "https://www.psuconnect.in/news/8th-pay-commission-latest-update-december-2026-when-will-the-report-come-and-salary-hike-begin/68928",
-      "date": "2026-12-05T14:05:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1n8tl3a",
-      "title": "Defence Minister Rajnath Singh honours 92-year-old Padma Shri Ophthalmic Surgeon Dr M M Joshi",
-      "source": "News On AIR",
-      "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-honours-92-year-old-padma-shri-ophthalmic-surgeon-dr-m-m-joshi/",
-      "date": "2026-12-05T13:54:48.000Z",
-      "official": true,
-      "tags": [
-        "DA"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "d2fru5",
-      "title": "8th Pay Commission: Govt employees may get 14.3% salary hike",
-      "source": "India Business Trade",
-      "url": "https://indiabusinesstrade.in/8th-pay-commission-govt-employees-may-get-14-3-salary-hike.htm",
-      "date": "2026-12-05T11:20:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "r65aai",
-      "title": "8th Pay Commission: What Could Trigger India’s Next Consumption Boom?",
-      "source": "شبكة تواصل الإخبارية",
-      "url": "https://twaslnews1.twaslnews.com/8873678/",
-      "date": "2026-12-05T05:40:37.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1lgiirq",
-      "title": "8th Pay Commission: What Salary Hike Can Central Employees Expect? What Top Brokerages Have To Say",
-      "source": "شبكة تواصل الإخبارية",
-      "url": "https://twaslnews1.twaslnews.com/8873041/",
-      "date": "2026-12-05T05:22:51.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "108yy7d",
-      "title": "Supreme Court Considers Whether Dearness Allowance is a Fundamental Right, Hears Appeals Against High Court Mandate to Pay Central Rates. High Court's declaration of Dearness Allowance under Article 21 and direction for parity with Central…",
-      "source": "Lawtext",
-      "url": "https://lawtext.in/judgement.php?bid=70582&ref=LT000013",
-      "date": "2026-12-04T19:46:05.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1oou4af",
-      "title": "8th CPC MACP and Promotion Data Collection: Hope for 5 Promotions in 30 Years?",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/8th-cpc-macp-annexure-r.html",
-      "date": "2026-12-04T16:31:07.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
     }
   ]
 }
