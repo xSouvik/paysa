@@ -1,7 +1,133 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T14:04:15.859Z",
+  "updated": "2026-12-15T13:56:33.772Z",
   "items": [
+    {
+      "id": "40m4tj",
+      "title": "Bhopal Railway Division Holds Pension Adalat; Action Taken in 113 of 122 Cases",
+      "source": "Dainik Jagran MP CG",
+      "url": "https://english.dainikjagranmpcg.com/states/madhya-pradesh/bhopal-railway-pension-adalat-action-on-113-cases/article-51557",
+      "date": "2026-12-15T12:42:45.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "8mirx4",
+      "title": "Irregularities in NPS Trust alleged by employees seeking PM Modi's intervention; Minister assures of raisi",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/employees-flag-alleged-irregularities-in-nps-trust-seek-pm-modis-intervention-minister-assures-of-raising-issue-with-finance-ministry/articleshow/136757053.cms",
+      "date": "2026-12-15T12:00:52.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "17rrezx",
+      "title": "Thane Gets New CGHS Wellness Centre After 23 Years",
+      "source": "MUMBAI VIRAL",
+      "url": "https://mumbaiviral.com/article/thane-gets-new-cghs-wellness-centre-after-23-years",
+      "date": "2026-12-15T11:31:10.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "o59ep2",
+      "title": "8th Pay Commission news: 5 salary and pension components that may change at 2.1, 2.25 and 2.57 fitment factors",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-news-5-salary-and-pension-components-that-may-change-at-2-1-2-25-and-2-57-fitment-factors/8th-pay-commission-5-key-payouts-that-could-change-under-pay-revision/slideshow/136749360.cms",
+      "date": "2026-12-15T07:22:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "16p7ami",
+      "title": "8th Pay Commission: Will employees get 18 months of arrears and up to 40% salary hike? 6 things ICRA estimates",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-will-employees-get-18-months-of-arrears-and-up-to-40-salary-hike-6-things-icra-estimates/slideshow/136747801.cms",
+      "date": "2026-12-15T06:08:14.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "8gcfqn",
+      "title": "8th Pay Commission: Fitment factors under previous CPCs; what ICRA's 30–40% estimated hike means for your salary in 2027",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factors-under-previous-cpcs-what-icras-30-40-estimated-hike-means-for-your-salary-in-2027-11797294715442.html",
+      "date": "2026-12-15T04:16:42.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "6pg83n",
+      "title": "Look beyond military pension savings",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/comment/look-beyond-military-pension-savings/",
+      "date": "2026-12-14T19:32:49.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1vip9zk",
+      "title": "8th Pay Commission: Will Budget 2027 Finally Give One Crore Employees And Pensioners A Date?",
+      "source": "شبكة تواصل الإخبارية",
+      "url": "https://twaslnews1.twaslnews.com/9541542/",
+      "date": "2026-12-14T15:19:48.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "59sa26",
+      "title": "Thane Gets New CGHS Wellness Centre In Charai After 23-Year Wait, Nearly 1 Lakh Central Government Employees &",
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/mumbai/thane-gets-new-cghs-wellness-centre-in-charai-after-23-year-wait-nearly-1-lakh-central-government-employees-dependents-to-benefit",
+      "date": "2026-12-14T14:38:05.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "pn5gzp",
+      "title": "MoS for Health Prataprao Jadhav inaugurates CGHS Wellness Centre in Thane",
+      "source": "News On AIR",
+      "url": "https://newsonair.gov.in/mos-for-health-prataprao-jadhav-inaugurates-cghs-wellness-centre-in-thane/",
+      "date": "2026-12-14T14:10:54.000Z",
+      "official": true,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
     {
       "id": "8cx52q",
       "title": "8th Pay Commission: Why it was formed, who will benefit and how salaries have changed since 1947 - CNBC TV18",
@@ -23,6 +149,18 @@
       "official": false,
       "tags": [
         "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "9v0k6o",
+      "title": "DA vs DR: A Quick Look at the Key Differences",
+      "source": "Upstox",
+      "url": "https://upstox.com/learning-center/personal-finance/da-vs-dr-a-quick-look-at-the-key-differences/article-2011/",
+      "date": "2026-12-14T11:27:11.000Z",
+      "official": false,
+      "tags": [
+        "DA"
       ],
       "speculative": false
     },
@@ -53,6 +191,18 @@
       "speculative": true
     },
     {
+      "id": "113g0h6",
+      "title": "CGHS Empanelment in Varanasi: Amritasha Hospital and Trauma Center Empanelled for 3 Years under CGHS Prayagraj",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/cghs-varanasi-amritasha-hospital.html",
+      "date": "2026-12-14T08:36:02.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
       "id": "gtot31",
       "title": "8th Pay Commission: 18 months of arrears and up to 40% rise in payouts, rating agency ICRA says in its est",
       "source": "The Economic Times",
@@ -63,6 +213,20 @@
         "8th CPC"
       ],
       "speculative": false
+    },
+    {
+      "id": "debtr8",
+      "title": "8th Pay Commission may raise government salary, pension bill by up to ₹2.8 lakh crore in FY28: Icra",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/india/story/8th-pay-commission-may-raise-government-salary-pension-bill-by-up-to-rs2-8-lakh-crore-in-fy28-icra-573055-2026-12-14",
+      "date": "2026-12-14T06:48:21.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
     },
     {
       "id": "192ojyt",
@@ -574,19 +738,6 @@
       "speculative": false
     },
     {
-      "id": "1widbur",
-      "title": "8th CPC Data Collection: Crucial Pay & Pension Data Correction",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/8th-cpc-data-collection-pay-pension-data-correction.html",
-      "date": "2026-12-10T16:57:23.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
       "id": "1ji197z",
       "title": "ICRA estimates 8th Pay Commission could add costs of 0.4-0.6% of GDP in FY2028",
       "source": "Traders Union",
@@ -597,151 +748,6 @@
         "8th CPC"
       ],
       "speculative": true
-    },
-    {
-      "id": "ntzs0g",
-      "title": "CGHS eligibility rules clarified: Can central govt employees living outside notified areas avoid mandatory enrolment?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/cghs-eligibility-rules-clarified-can-central-govt-employees-living-outside-notified-areas-avoid-mandatory-enrolment-11796914066367.html",
-      "date": "2026-12-10T14:54:35.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1bhr2hz",
-      "title": "8th Pay Commission may cost Centre up to 0.6% of GDP in FY28: ICRA report",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/8th-pay-commission-may-cost-centre-up-to-0-6-of-gdp-in-fy28-icra-report-126121001176_1.html",
-      "date": "2026-12-10T13:43:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "k3amsq",
-      "title": "Icra: 8th Pay Commission to Impact GDP by 0.4-0.6% in FY28",
-      "source": "Rediff MoneyWiz",
-      "url": "https://money.rediff.com/amp/news/market/icra-8th-pay-commission-to-impact-gdp-by-0-4-0-6-in-fy28/59763120261210",
-      "date": "2026-12-10T13:22:29.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1sdiu34",
-      "title": "CGHS enrolment rule clarified for government employees",
-      "source": "urbanacres.in",
-      "url": "https://urbanacres.in/cghs-enrolment-clarified-for-uac7f7b23e88e00d85/",
-      "date": "2026-12-10T12:55:40.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "136urky",
-      "title": "CGHS mandatory enrolment not compulsory for all employees; Govt clarifies exemption for those living outsi",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/cghs-mandatory-enrolment-rule-clarified-government-gives-relief-to-employees-living-outside-notified-cghs-areas/articleshow/136613194.cms",
-      "date": "2026-12-10T12:31:28.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "tlkat7",
-      "title": "CGHS mandatory enrolment rule clarified: Government gives relief to employees living outside notified CGHS",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/cghs-mandatory-enrolment-rule-clarified-government-gives-relief-to-employees-living-outside-notified-cghs-areas/articleshow/136613194.cms",
-      "date": "2026-12-10T12:31:28.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1mcg351",
-      "title": "Thanes 10-Year Wait Ends: CGHS Wellness Centre At Charai To Be Inaugurated On December 14",
-      "source": "Free Press Journal",
-      "url": "https://www.freepressjournal.in/mumbai/thanes-10-year-wait-ends-cghs-wellness-centre-at-charai-to-be-inaugurated-on-december-14",
-      "date": "2026-12-10T12:11:01.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "ezy93y",
-      "title": "8th Pay Commission may add 0.4-0.6% of GDP to Centre’s fiscal burden in FY28: Icra",
-      "source": "Fortune India",
-      "url": "https://www.fortuneindia.com/economy/8th-pay-commission-may-add-04-06-of-gdp-to-centres-fiscal-burden-in-fy28-icra/175023",
-      "date": "2026-12-10T10:51:30.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "koyqjv",
-      "title": "Rs 75 lakh gratuity, full pension in 11 years: What govt employees are demanding",
-      "source": "The Financial Express",
-      "url": "https://www.financialexpress.com/money/rs-75-lakh-gratuity-pension-in-11-years-what-govt-employees-are-demanding-4406461/",
-      "date": "2026-12-10T10:46:58.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "13hqau",
-      "title": "8th Pay Commission Completes 13 Months, Staff Eye Arrears From January 1, 2026",
-      "source": "Dailyhunt",
-      "url": "https://m.dailyhunt.in/news/india/english/bharat+news+24x7-epaper-bhnewsen/8th+pay+commission+completes+13+months+staff+eye+arrears+from+january+1+2026-newsid-n2000574457",
-      "date": "2026-12-10T10:41:46.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1pf0zbu",
-      "title": "Delhi Jal Board Rolls Out Cashless Medical Facility for 50,000 Pensioners",
-      "source": "DD News",
-      "url": "https://ddnews.gov.in/en/delhi-jal-board-rolls-out-cashless-medical-facility-for-50000-pensioners/",
-      "date": "2026-12-10T10:14:00.000Z",
-      "official": true,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "bq7k8x",
-      "title": "Cabinet Approves 78 Days’ Productivity Linked Bonus for Railway Employees",
-      "source": "DD News",
-      "url": "https://ddnews.gov.in/en/cabinet-approves-78-days-productivity-linked-bonus-for-railway-employees/",
-      "date": "2026-12-10T09:55:01.000Z",
-      "official": true,
-      "tags": [
-        "Railways",
-        "Pay"
-      ],
-      "speculative": false
     }
   ]
 }
