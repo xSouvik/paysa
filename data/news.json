@@ -1,7 +1,82 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T13:56:33.772Z",
+  "updated": "2026-12-16T08:33:27.282Z",
   "items": [
+    {
+      "id": "1v5jz5y",
+      "title": "8th Pay Commission: Salary Review May Stall Fiscal Repair, Says Morgan Stanley",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-salary-review-may-stall-fiscal-repair-says-morgan-stanley-12471373",
+      "date": "2026-12-16T07:05:23.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "rzpua3",
+      "title": "8th Pay Commission: Will Employees Get Higher Salaries And Arrears? Morgan Stanley Weighs In",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-0-5-of-gdp-in-extra-costs-morgan-stanley-flags-a-fiscal-test-for-govts-4-3-deficit-target-indian-economy-12470445",
+      "date": "2026-12-16T06:17:53.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "n9grhs",
+      "title": "8th Pay Commission: Pay Hike Delay Could Bring A Surprise Salary Boost",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/8th-pay-commission-pay-hike-delay-could-bring-a-surprise-salary-boost-12470649",
+      "date": "2026-12-16T04:22:08.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "h8nq0n",
+      "title": "8th Pay Commission: How big could arrears be? Clues from 6th, 7th CPC",
+      "source": "Moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/8th-pay-commission-how-big-could-arrears-be-clues-from-6th-7th-cpc-14104756.html/amp",
+      "date": "2026-12-15T16:38:24.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "143j5db",
+      "title": "Budget 2027: Why The 8th Pay Commission Fitment Factor Matters More Than Anything Else",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-why-the-8th-pay-commission-fitment-factor-matters-more-than-anything-else-12467552",
+      "date": "2026-12-15T14:28:07.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "186lqtx",
+      "title": "8th Pay Commission: How Could a Salary Revision Affect Employees' Take-Home Pay?",
+      "source": "BizzBuzz",
+      "url": "https://www.bizzbuzz.news/national/8th-pay-commission-how-could-a-salary-revision-affect-employees-take-home-pay-1420835",
+      "date": "2026-12-15T14:09:43.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "40m4tj",
       "title": "Bhopal Railway Division Holds Pension Adalat; Action Taken in 113 of 122 Cases",
@@ -78,6 +153,19 @@
         "Pay"
       ],
       "speculative": true
+    },
+    {
+      "id": "190g5wb",
+      "title": "Central Govt Employees All Agog To See If Basic Pay, Gross Salary Would Substantially Enhance Under ‘8th CPC’ Or Not: Reports",
+      "source": "Industry Odisha",
+      "url": "https://www.industryodisha.com/india/central-govt-employees-all-agog-to-see-if-basic-pay-gross-salary-would-substantially-enhance-under-8th-cpc-or-not-reports",
+      "date": "2026-12-15T00:00:05.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
     },
     {
       "id": "6pg83n",
@@ -234,6 +322,18 @@
       "source": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-could-level-9-employees-get-over-rs-30k-hra-check-estimates-for-levels-7-10/slideshow/136715943.cms",
       "date": "2026-12-14T04:54:01.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "jaru1s",
+      "title": "8th Pay Commission: Could Employees Get 18 Months of Arrear…",
+      "source": "theopenpress.in",
+      "url": "https://theopenpress.in/article/8th-pay-commission-18-months-arrears-fitment-factor-salary-update",
+      "date": "2026-12-14T04:20:00.000Z",
       "official": false,
       "tags": [
         "8th CPC"
@@ -650,104 +750,6 @@
         "Pension"
       ],
       "speculative": false
-    },
-    {
-      "id": "1d37g9u",
-      "title": "CGHS not mandatory for all central govt staff: Who can opt out and why",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/personal-finance/cghs-not-mandatory-for-all-central-govt-staff-who-can-opt-out-and-why-126121100588_1.html",
-      "date": "2026-12-11T08:52:17.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "85md3j",
-      "title": "8th Pay Commission: 13 FAQs on salary, fitment factor, arrears and timeline to know in December",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-13-fa-qs-on-salary-fitment-factor-arrears-and-timeline-to-know-in-december/article-204902/",
-      "date": "2026-12-11T08:51:17.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1wui0v0",
-      "title": "8th Pay Commission: 50 Lakh Employees To Benefit, But Will Higher Salaries Raise Prices?",
-      "source": "ABP Live English",
-      "url": "https://news.abplive.com/business/personal-finance/8th-pay-commission-salary-hike-inflation-impact-icra-fy28-1879839/amp",
-      "date": "2026-12-11T07:06:05.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "rrjo9v",
-      "title": "8th Pay Commission: ICRA estimates how much it could cost the Centre in FY28 - CNBC TV18",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/posts/cnbc-tv18_8th-pay-commission-icra-estimates-how-much-activity-7537047609090265088-8Jef",
-      "date": "2026-12-11T06:56:21.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1h953y0",
-      "title": "8th Pay Commission: ICRA estimates how much it could cost the Centre in FY28",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-icra-estimates-how-much-it-will-cost-centre-in-fy28-20052816.htm",
-      "date": "2026-12-11T06:52:11.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "10600x5",
-      "title": "Will 8th Pay Commission salary hikes worsen inflation in India? Here's what ICRA says about the impact from FY28",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/will-8th-pay-commission-salary-hikes-worsen-inflation-in-india-heres-what-icra-says-about-the-impact-from-fy28-11796963082825.html",
-      "date": "2026-12-11T06:08:48.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "14jqrhb",
-      "title": "CGHS coverage: India clarifies enrolment rules for employees living outside covered areas",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/cghs-coverage-india-clarifies-enrolment-rules-employees-living-outside-20052615.htm",
-      "date": "2026-12-11T02:19:57.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1ji197z",
-      "title": "ICRA estimates 8th Pay Commission could add costs of 0.4-0.6% of GDP in FY2028",
-      "source": "Traders Union",
-      "url": "https://tradersunion.com/news/economic-data/show/4652772-8th-pay-commission-fy2028-gdp-cost/",
-      "date": "2026-12-10T16:32:23.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
     }
   ]
 }
