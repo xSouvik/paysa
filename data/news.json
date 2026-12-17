@@ -1,7 +1,72 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T21:03:52.444Z",
+  "updated": "2026-12-17T05:51:54.143Z",
   "items": [
+    {
+      "id": "2qt88l",
+      "title": "Hyundai Motor Stock: 8th Pay Commission, New Models, Exports Could Fuel Growth, Says Motilal Oswal; Check Target Price",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/markets/hyundai-motor-stock-8th-pay-commission-new-models-exports-could-support-growth-says-motilal-oswal-check-target-price-12476019",
+      "date": "2026-12-17T04:25:38.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "op9kvj",
+      "title": "8th Pay Commission Update, December 2026: How Much Could Minimum Salary Increase? Check Salary Hike, Fitment Factor, DA and Arrears",
+      "source": "Jagran Josh",
+      "url": "https://www.jagranjosh.com/general-knowledge/8th-pay-commission-update-december-2026-how-much-could-minimum-salary-increase-check-salary-hike-fitment-factor-da-and-arrears-1820014928-1",
+      "date": "2026-12-17T04:21:04.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "10q4uui",
+      "title": "8th Pay Commission: How employees can plan savings and expenses amid salary uncertainty",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-how-employees-can-plan-savings-expenses-salary-20056087.htm",
+      "date": "2026-12-17T03:13:39.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1k1tqb5",
+      "title": "8th Pay Commission: JPMorgan sees 23.55% pay hike, Morgan Stanley projects 10-20%; what employees can expect in arrears",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan-stanley-projects-10-20-what-employees-can-expect-in-arrears-11797470305080.html",
+      "date": "2026-12-17T02:24:37.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "kv39bx",
+      "title": "8th Pay Commission: Five salary and pension components that could change under the new pay structure",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/personal-finance/story/8th-pay-commission-five-salary-and-pension-components-that-could-change-under-the-new-pay-structure-573741-2026-12-17",
+      "date": "2026-12-16T22:40:05.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "lr0fm1",
       "title": "How large could 8th Pay Commission arrears be? Insights from past commissions",
@@ -640,32 +705,6 @@
       "speculative": false
     },
     {
-      "id": "1qc5ut8",
-      "title": "8th Pay Commission: Will Salary Hikes Lead To Rise In Inflation? ICRA Has An Answer",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/india/8th-pay-commission-will-salary-hikes-lead-to-rise-in-inflation-icra-has-an-answer-12453057",
-      "date": "2026-12-12T04:24:51.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "19nijfl",
-      "title": "8th Pay Commission: Why it was set up, which employees it covers and timeline of salary revisions since 1st CPC in 1947",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-it-was-set-up-which-employees-it-covers-and-timeline-of-salary-revisions-since-1st-cpc-in-1947-11797041000390.html",
-      "date": "2026-12-12T02:59:45.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
       "id": "qfp6ky",
       "title": "8th Pay Commission puts public investment at risk | Policy Circle",
       "source": "Policy Circle",
@@ -710,44 +749,6 @@
       "official": false,
       "tags": [
         "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "16xm52m",
-      "title": "Dr Jitendra Singh Assures NPS Employees Federation of Taking Up Pension-Related Concerns",
-      "source": "The Earth News",
-      "url": "https://earthnews.in/dr-jitendra-singh-assures-nps-employees-federation-of-taking-up-pension-related-concerns/",
-      "date": "2026-12-11T12:40:19.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1pqipcc",
-      "title": "Employees Delegation Meets Dr Jitendra, Discusses UPS, NPS Pension Related Issues",
-      "source": "Daily Excelsior",
-      "url": "https://www.dailyexcelsior.com/employees-delegation-meets-dr-jitendra-discusses-ups-nps-pension-related-issues/",
-      "date": "2026-12-11T12:10:52.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "4w5fqm",
-      "title": "Minister agrees to look into issues related to NPS, UPS",
-      "source": "IANS LIVE",
-      "url": "https://ianslive.in/minister-agrees-to-look-into-issues-related-to-nps-ups--20261211164803",
-      "date": "2026-12-11T11:30:00.000Z",
-      "official": false,
-      "tags": [
         "Pension"
       ],
       "speculative": false
