@@ -1,7 +1,84 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T13:04:07.915Z",
+  "updated": "2026-12-17T22:04:32.325Z",
   "items": [
+    {
+      "id": "uuygs6",
+      "title": "NPS to OPS for Railway Employees: Final Extension",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/nps-to-ops-for-railway-employees-extention.html",
+      "date": "2026-12-17T18:39:09.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1xa8i9n",
+      "title": "8th CPC could lift salary, pension bill by up to 1% of GDP, boost auto and durables demand: Morgan Stanley",
+      "source": "Moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/8th-cpc-could-lift-salary-pension-bill-by-up-to-1-of-gdp-boost-auto-and-durables-demand-morgan-stanley-14106525.html",
+      "date": "2026-12-17T18:17:28.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1c4bxio",
+      "title": "‘MLAs, MPs get rising pensions, why not us?’: Dhubri retirees demand 8th pay commission benefits",
+      "source": "India Today NE",
+      "url": "https://www.indiatodayne.in/assam/story/mlas-mps-get-rising-pensions-why-not-us-dhubri-retirees-demand-8th-pay-commission-benefits-1489024-2026-12-17",
+      "date": "2026-12-17T15:20:02.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "dva8lc",
+      "title": "8th Pay Commission: What happened to India's consumption after the 7th Pay Commission?",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/latest/economy/story/8th-pay-commission-what-happened-to-indias-consumption-after-the-7th-pay-commission-574134-2026-12-17",
+      "date": "2026-12-17T14:30:15.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1yxd29f",
+      "title": "8th Pay Commission HRA: Can Level 7 Employees Get Rs 28,000 Monthly? Check Fitment Factor-Wise Calculation",
+      "source": "Goodreturns",
+      "url": "https://www.goodreturns.in/personal-finance/8th-pay-commission-hra-can-level-7-employees-get-rs-28-000-monthly-check-fitment-factor-wise-calcu-1554841.html",
+      "date": "2026-12-17T13:41:52.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "xdi8ps",
+      "title": "Rajkot Railway Pension Court Resolves 30 Cases, 8 Pensioners Receive PPOs",
+      "source": "Gujarat Samachar",
+      "url": "https://english.gujaratsamachar.com/news/rajkot/rajkot-railway-pension-court-resolves-30-cases-8-pensioners-receive-ppos-10080942318",
+      "date": "2026-12-17T13:14:56.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": false
+    },
     {
       "id": "182ta72",
       "title": "Budget 2027: Pensioners Want 20% Interim Relief Before The 8th Pay Commission. Will They Get It?",
@@ -276,6 +353,20 @@
       "speculative": true
     },
     {
+      "id": "152o2f3",
+      "title": "8th Pay Commission: Morgan Stanley sees 10-20% higher salary, pension bill; arrears from January 2026",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-morgan-stanley-sees-10-20-higher-salary-pension-bill-arrears-from-january-2026/article-205158/",
+      "date": "2026-12-16T10:58:08.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
       "id": "3qixeu",
       "title": "8th Pay Commission: How Much Will It Cost The Government?",
       "source": "NDTV",
@@ -447,6 +538,32 @@
       "official": false,
       "tags": [
         "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1ydljlu",
+      "title": "8th Pay Commission Salary Hike: Latest Update",
+      "source": "CAclubindia",
+      "url": "https://www.caclubindia.com/articles/8th-pay-commission-salary-hike-latest-update-56882.asp",
+      "date": "2026-12-15T08:00:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1tmoehs",
+      "title": "Dussehra Bonus for Railway employees: Union Cabinet approves 78-day Productivity Linked Bonus (PLB)",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/dussehra-bonus-for-railway-employees-union-cabinet-approves-78-day-productivity-linked-bonus-plb/article-201849/",
+      "date": "2026-12-15T08:00:00.000Z",
+      "official": false,
+      "tags": [
+        "Railways",
+        "Pay"
       ],
       "speculative": false
     },
@@ -627,128 +744,16 @@
       "speculative": false
     },
     {
-      "id": "gtot31",
-      "title": "8th Pay Commission: 18 months of arrears and up to 40% rise in payouts, rating agency ICRA says in its est",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/icra-8th-pay-commission-estimate-lates-salary-news-18-months-of-arrears-and-up-to-40-rise-in-payouts-rating-agency-says/articleshow/136718700.cms",
-      "date": "2026-12-14T07:26:08.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "debtr8",
-      "title": "8th Pay Commission may raise government salary, pension bill by up to ₹2.8 lakh crore in FY28: Icra",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/india/story/8th-pay-commission-may-raise-government-salary-pension-bill-by-up-to-rs2-8-lakh-crore-in-fy28-icra-573055-2026-12-14",
-      "date": "2026-12-14T06:48:21.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "192ojyt",
-      "title": "8th Pay Commission latest news: Could Level 9 employees get over Rs 30k HRA? Check estimates for Levels 7-10",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-could-level-9-employees-get-over-rs-30k-hra-check-estimates-for-levels-7-10/slideshow/136715943.cms",
-      "date": "2026-12-14T04:54:01.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "jaru1s",
-      "title": "8th Pay Commission: Could Employees Get 18 Months of Arrear…",
-      "source": "theopenpress.in",
-      "url": "https://theopenpress.in/article/8th-pay-commission-18-months-arrears-fitment-factor-salary-update",
-      "date": "2026-12-14T04:20:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "156rwy",
-      "title": "CGHS Prayagraj Empanelment of Dental Zone for 3 Years – New Dental Treatment Facility from 25.11.2026",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/cghs-prayagraj-empanelment-of-dental-zone.html",
-      "date": "2026-12-14T03:33:26.000Z",
+      "id": "1mcg351",
+      "title": "Thanes 10-Year Wait Ends: CGHS Wellness Centre At Charai To Be Inaugurated On December 14",
+      "source": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/mumbai/thanes-10-year-wait-ends-cghs-wellness-centre-at-charai-to-be-inaugurated-on-december-14",
+      "date": "2026-12-14T08:00:00.000Z",
       "official": false,
       "tags": [
         "CGHS"
       ],
       "speculative": false
-    },
-    {
-      "id": "1nok1is",
-      "title": "CGHS Prayagraj Empanelment of Brijrani Memorial Hospital for 3 Years – Office Memorandum dated 07.12.2026",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/cghs-prayagraj-empanelment-of-brijrani.html",
-      "date": "2026-12-14T03:27:46.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1ix2nj0",
-      "title": "8th Pay Commission FAQ: 10 key questions on expected salary hike, pension and arrears answered",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-faq-10-questions-expected-salary-hike-pension-arrears-answered-20053767.htm",
-      "date": "2026-12-14T02:32:47.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "l1v3iw",
-      "title": "Pensioner Court to Address Grievances in Bhopal Division on December 15",
-      "source": "The Cliff News",
-      "url": "https://www.thecliffnews.in/en/article/pensioner-court-to-address-grievances-in-bhopal-division-on-december-15",
-      "date": "2026-12-13T17:46:38.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "pzphqa",
-      "title": "8th CPC Arrears: 18-Month Estimate and Essential Risks",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/8th-cpc-arrears-18-months-icra.html",
-      "date": "2026-12-13T07:28:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "16hpi68",
-      "title": "8th Pay Commission: Arrears in one go or instalments? Here's what the 6th and 7th CPCs did",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-arrears-in-one-go-or-instalments-here-s-what-the-6th-and-7th-cp-cs-did/article-204945/",
-      "date": "2026-12-13T07:09:25.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
     }
   ]
 }
