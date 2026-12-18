@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T12:44:50.052Z",
+  "updated": "2026-12-18T21:58:57.136Z",
   "items": [
+    {
+      "id": "1myicny",
+      "title": "8th Pay Commission: How much more could central government employees earn? JPMorgan and Morgan Stanley estimate",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-much-more-could-central-government-employees-earn-jpmorgan-and-morgan-stanley-estimate-11797614136968.html",
+      "date": "2026-12-18T18:12:53.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "dfycf",
+      "title": "8th Pay Commission arrears: Will employees get 18 months' dues?",
+      "source": "Mathrubhumi English",
+      "url": "https://english.mathrubhumi.com/news/money/8th-pay-commission-will-central-government-employees-get-18-months-arrears-in-one-go-lgd6gjx1",
+      "date": "2026-12-18T13:56:31.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "9ufu81",
+      "title": "Railway employees' NPS to OPS switch: Government gives 15-day deadline to decide pending applications",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/railway-employees-nps-to-ops-pension-switch-government-gives-15-day-deadline-to-decide-pending-applications/articleshow/136842123.cms",
+      "date": "2026-12-18T12:46:45.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": false
+    },
     {
       "id": "oh1vg0",
       "title": "8th Pay Commission Morgan Stanley Report: What happened to salary hike when 7th CPC introduced a 2.57 fitment factor?",
@@ -24,6 +61,19 @@
       "official": true,
       "tags": [
         "DA"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "v44rph",
+      "title": "NPS To OPS: Railway Board Grants Final 15-Day Extension For Deciding Pending Old Pension Scheme Applications",
+      "source": "Outlook Money",
+      "url": "https://www.outlookmoney.com/retirement/nps-to-ops-railway-board-grants-final-15-day-extension-for-deciding-pending-old-pension-scheme-applications",
+      "date": "2026-12-18T09:36:38.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
       ],
       "speculative": false
     },
@@ -231,18 +281,6 @@
         "Pay"
       ],
       "speculative": true
-    },
-    {
-      "id": "1pikxab",
-      "title": "8th Pay Commission: Why employees should plan finances around existing salaries amid implementation uncertainty",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-employees-should-plan-finances-around-existing-salaries-amid-implementation-uncertainty-11797505979394.html",
-      "date": "2026-12-17T12:05:52.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
     },
     {
       "id": "1vrk156",
@@ -720,43 +758,6 @@
       "tags": [
         "8th CPC",
         "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "6pg83n",
-      "title": "Look beyond military pension savings",
-      "source": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/comment/look-beyond-military-pension-savings/",
-      "date": "2026-12-14T19:32:49.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1vip9zk",
-      "title": "8th Pay Commission: Will Budget 2027 Finally Give One Crore Employees And Pensioners A Date?",
-      "source": "شبكة تواصل الإخبارية",
-      "url": "https://twaslnews1.twaslnews.com/9541542/",
-      "date": "2026-12-14T15:19:48.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "59sa26",
-      "title": "Thane Gets New CGHS Wellness Centre In Charai After 23-Year Wait, Nearly 1 Lakh Central Government Employees &",
-      "source": "Free Press Journal",
-      "url": "https://www.freepressjournal.in/mumbai/thane-gets-new-cghs-wellness-centre-in-charai-after-23-year-wait-nearly-1-lakh-central-government-employees-dependents-to-benefit",
-      "date": "2026-12-14T14:38:05.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
       ],
       "speculative": false
     }
