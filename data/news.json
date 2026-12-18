@@ -1,7 +1,70 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T05:22:19.683Z",
+  "updated": "2026-12-18T12:44:50.052Z",
   "items": [
+    {
+      "id": "oh1vg0",
+      "title": "8th Pay Commission Morgan Stanley Report: What happened to salary hike when 7th CPC introduced a 2.57 fitment factor?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-morgan-stanley-report-what-happened-to-salary-hike-when-7th-cpc-introduced-a-2-57-fitment-factor-11797590580242.html",
+      "date": "2026-12-18T10:51:34.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "mzzynh",
+      "title": "Union Minister Dr Jitendra Singh calls for making governance more citizen-centric",
+      "source": "News On AIR",
+      "url": "https://newsonair.gov.in/union-minister-dr-jitendra-singh-calls-for-making-governance-more-citizen-centric/",
+      "date": "2026-12-18T09:59:02.000Z",
+      "official": true,
+      "tags": [
+        "DA"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "ygw84a",
+      "title": "8th Pay Commission salary hike impact: Will housing inflation rise? What ICRA, Morgan Stanley, MOFSL predict",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-salary-hike-impact-will-housing-inflation-rise-what-icra-morgan-stanley-mofsl-predict/article-205278/",
+      "date": "2026-12-18T07:29:56.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1dyau2w",
+      "title": "8th Pay Commission arrears: How the 6th and 7th CPC handled payments, and what central employees can expect next year",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-arrears-how-the-6th-and-7th-cpc-handled-payments-and-what-central-employees-can-expect-next-year-11797576333615.html",
+      "date": "2026-12-18T07:05:07.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1qsovur",
+      "title": "8th Pay Commission: Will Employees Get The Salary Hike They Expect? Check Axis Bank's Fitment Factor Estimate",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-may-come-with-a-fitment-factor-of-1-83-axis-bank-research-estimates-12481500",
+      "date": "2026-12-18T06:11:56.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "1w6nj3h",
       "title": "Opted for Old Pension Scheme in 2023 but still under NPS? Railway Board sets final 15-day deadline for pending cases",
@@ -268,18 +331,6 @@
       "speculative": false
     },
     {
-      "id": "qyfbyh",
-      "title": "8th Pay Commission: How is minimum basic pay determined? What previous panels did | Explained",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-is-minimum-basic-pay-determined-what-previous-panels-did-explained-11797494378031.html",
-      "date": "2026-12-17T08:14:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
       "id": "1swvgp3",
       "title": "8th Pay Commission: 10–20% wage hike may boost spending but Morgan Stanley flags key risk",
       "source": "The Financial Express",
@@ -353,18 +404,6 @@
         "Pay"
       ],
       "speculative": false
-    },
-    {
-      "id": "1k1tqb5",
-      "title": "8th Pay Commission: JPMorgan sees 23.55% pay hike, Morgan Stanley projects 10-20%; what employees can expect in arrears",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan-stanley-projects-10-20-what-employees-can-expect-in-arrears-11797470305080.html",
-      "date": "2026-12-17T02:24:37.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
     },
     {
       "id": "kv39bx",
@@ -470,6 +509,18 @@
       "speculative": false
     },
     {
+      "id": "3ad9wa",
+      "title": "RRB NTPC Salary 2026: Post-Wise In-Hand Salary Per Month, Pay Scale & Allowances (Graduate & 12th Pass)",
+      "source": "PW",
+      "url": "https://www.pw.live/railway/exams/rrb-ntpc-salary",
+      "date": "2026-12-16T08:00:00.000Z",
+      "official": false,
+      "tags": [
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
       "id": "1v5jz5y",
       "title": "8th Pay Commission: Salary Review May Stall Fiscal Repair, Says Morgan Stanley",
       "source": "NDTV Profit",
@@ -530,18 +581,6 @@
         "8th CPC"
       ],
       "speculative": true
-    },
-    {
-      "id": "143j5db",
-      "title": "Budget 2027: Why The 8th Pay Commission Fitment Factor Matters More Than Anything Else",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-why-the-8th-pay-commission-fitment-factor-matters-more-than-anything-else-12467552",
-      "date": "2026-12-15T14:28:07.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
     },
     {
       "id": "186lqtx",
@@ -715,42 +754,6 @@
       "source": "Free Press Journal",
       "url": "https://www.freepressjournal.in/mumbai/thane-gets-new-cghs-wellness-centre-in-charai-after-23-year-wait-nearly-1-lakh-central-government-employees-dependents-to-benefit",
       "date": "2026-12-14T14:38:05.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "pn5gzp",
-      "title": "MoS for Health Prataprao Jadhav inaugurates CGHS Wellness Centre in Thane",
-      "source": "News On AIR",
-      "url": "https://newsonair.gov.in/mos-for-health-prataprao-jadhav-inaugurates-cghs-wellness-centre-in-thane/",
-      "date": "2026-12-14T14:10:54.000Z",
-      "official": true,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "8cx52q",
-      "title": "8th Pay Commission: Why it was formed, who will benefit and how salaries have changed since 1947 - CNBC TV18",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/posts/cnbc-tv18_8th-pay-commission-why-it-was-formed-who-activity-7538230597392056320-O1rx",
-      "date": "2026-12-14T13:17:07.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1xmtsns",
-      "title": "Thane gets CGHS wellness centre; Govt committed to provide quality healthcare, says Union minister",
-      "source": "ThePrint",
-      "url": "https://theprint.in/india/thane-gets-cghs-wellness-centre-govt-committed-to-provide-quality-healthcare-says-union-minister/3126230/",
-      "date": "2026-12-14T11:47:44.000Z",
       "official": false,
       "tags": [
         "CGHS"
