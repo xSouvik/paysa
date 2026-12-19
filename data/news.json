@@ -1,7 +1,85 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T05:11:38.394Z",
+  "updated": "2026-12-19T12:06:22.568Z",
   "items": [
+    {
+      "id": "1lfjwwu",
+      "title": "8th Pay Commission: 10% vs 20% salary and pension hike — how much could it cost the Centre?",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/personal-finance/story/8th-pay-commission-10-vs-20-salary-and-pension-hike-how-much-could-it-cost-the-centre-574509-2026-12-19",
+      "date": "2026-12-19T09:02:10.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "zxh53x",
+      "title": "8th Pay Commission: Why Repeating 2.57 Fitment Factor Could Lift Salaries More Than In 2016",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-why-repeating-2-57-fitment-factor-could-lift-salaries-more-than-in-2016-12486498",
+      "date": "2026-12-19T08:03:36.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1tsiff7",
+      "title": "Railway employees may get good news on OPS in 15 days, Railway Board gives last extension",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/news+crab-epaper-newcrb/railway+employees+may+get+good+news+on+ops+in+15+days+railway+board+gives+last+extension-newsid-n2000753507",
+      "date": "2026-12-19T06:37:30.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1abzfsm",
+      "title": "8th Pay Commission could raise wage, pension costs by 1% of GDP",
+      "source": "Awaz The Voice",
+      "url": "https://www.awazthevoice.in/business-news/th-pay-commission-could-raise-wage-pension-costs-by-of-gdp-72832.html",
+      "date": "2026-12-19T06:14:22.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "18pzd3z",
+      "title": "8th Pay Commission: Will salaries be revised from 1 January 2026? What should employees know about salary arrears now?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-salaries-be-revised-from-1-january-2026-what-should-employees-know-about-salary-arrears-now-11797656297708.html",
+      "date": "2026-12-19T05:39:39.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "60t6i3",
+      "title": "Dearness Allowance (DA) Explained | 2026",
+      "source": "SunCrypto",
+      "url": "https://suncrypto.in/blog/money-market/dearness-allowance/",
+      "date": "2026-12-19T05:19:15.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pay"
+      ],
+      "speculative": false
+    },
     {
       "id": "1ymmo39",
       "title": "Army Cadre restructuring proposal to be placed before 8th Pay Commission",
@@ -163,19 +241,6 @@
       "tags": [
         "8th CPC",
         "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1w6nj3h",
-      "title": "Opted for Old Pension Scheme in 2023 but still under NPS? Railway Board sets final 15-day deadline for pending cases",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/opted-for-old-pension-scheme-in-2023-but-still-under-nps-railway-board-sets-final-15-day-deadline-for-pending-cases-11797566246491.html",
-      "date": "2026-12-18T05:16:42.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
       ],
       "speculative": true
     },
@@ -406,6 +471,18 @@
       "speculative": true
     },
     {
+      "id": "bv2uul",
+      "title": "CGHS Ahmedabad: Empanelment of ASG Eye Hospitals Pvt. Ltd., Surat, from 08.12.2026",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/cghs-ahmedabad-asg-eye-hospitals-surat.html",
+      "date": "2026-12-17T07:49:25.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
       "id": "agvo8d",
       "title": "CGHS Ahmedabad: Empanelment of Omega JMX Hospitals, Surat, from 09.12.2026",
       "source": "Staff News",
@@ -533,18 +610,6 @@
       "speculative": true
     },
     {
-      "id": "dwdudr",
-      "title": "8th Pay Commission may raise govt pay, but put India’s deficit reduction plans on hold: Report",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/latest/economy/story/8th-pay-commission-may-raise-govt-pay-but-put-indias-deficit-reduction-plans-on-hold-report-573740-2026-12-16",
-      "date": "2026-12-16T10:42:40.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
       "id": "qfibhr",
       "title": "8th Pay Commission: Morgan Stanley explains how salary, pension revisions could impact govt finances",
       "source": "CNBC TV18",
@@ -593,18 +658,6 @@
       "tags": [
         "8th CPC",
         "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "rzpua3",
-      "title": "8th Pay Commission: Will Employees Get Higher Salaries And Arrears? Morgan Stanley Weighs In",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-0-5-of-gdp-in-extra-costs-morgan-stanley-flags-a-fiscal-test-for-govts-4-3-deficit-target-indian-economy-12470445",
-      "date": "2026-12-16T06:17:53.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
       ],
       "speculative": true
     },
@@ -707,59 +760,6 @@
         "Railways"
       ],
       "speculative": false
-    },
-    {
-      "id": "1ydljlu",
-      "title": "8th Pay Commission Salary Hike: Latest Update",
-      "source": "CAclubindia",
-      "url": "https://www.caclubindia.com/articles/8th-pay-commission-salary-hike-latest-update-56882.asp",
-      "date": "2026-12-15T08:00:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1tmoehs",
-      "title": "Dussehra Bonus for Railway employees: Union Cabinet approves 78-day Productivity Linked Bonus (PLB)",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/dussehra-bonus-for-railway-employees-union-cabinet-approves-78-day-productivity-linked-bonus-plb/article-201849/",
-      "date": "2026-12-15T08:00:00.000Z",
-      "official": false,
-      "tags": [
-        "Railways",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "o59ep2",
-      "title": "8th Pay Commission news: 5 salary and pension components that may change at 2.1, 2.25 and 2.57 fitment factors",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-news-5-salary-and-pension-components-that-may-change-at-2-1-2-25-and-2-57-fitment-factors/8th-pay-commission-5-key-payouts-that-could-change-under-pay-revision/slideshow/136749360.cms",
-      "date": "2026-12-15T07:22:11.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "16p7ami",
-      "title": "8th Pay Commission: Will employees get 18 months of arrears and up to 40% salary hike? 6 things ICRA estimates",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-will-employees-get-18-months-of-arrears-and-up-to-40-salary-hike-6-things-icra-estimates/slideshow/136747801.cms",
-      "date": "2026-12-15T06:08:14.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
     }
   ]
 }
