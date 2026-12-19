@@ -1,7 +1,58 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T21:58:57.136Z",
+  "updated": "2026-12-19T05:11:38.394Z",
   "items": [
+    {
+      "id": "1ymmo39",
+      "title": "Army Cadre restructuring proposal to be placed before 8th Pay Commission",
+      "source": "Whispers in the Corridors",
+      "url": "https://whispersinthecorridors.com/news/army-cadre-restructuring-proposal-to-be-placed-before-8th-pay-commission",
+      "date": "2026-12-19T04:30:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1pmodrc",
+      "title": "8th Pay Commission: Pensioners group seeks changes to terms of reference; pension parity, unfunded cost — Check demands",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/8th-pay-commission-pensioners-association-seek-changes-cpc-terms-of-reference-pension-parity-unfunded-cost-check-demands-11797646260673.html",
+      "date": "2026-12-19T03:57:33.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "pjooff",
+      "title": "8th Pay Commission salary: 10%-20% gross pay hike estimated by Morgan Stanley, but what does such a raise",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/jpmorgan-8th-pay-commission-salary-estimate-what-does-10-20-gross-salary-hike-mean-for-central-government-employees/articleshow/136819886.cms",
+      "date": "2026-12-19T02:12:57.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "8zj8s4",
+      "title": "8th Pay Commission ripple effect: Which sectoral mutual funds could benefit from higher salaries and pension payouts?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-ripple-effect-which-sectoral-mutual-funds-could-benefit-from-higher-salaries-and-pension-payouts-11797641080734.html",
+      "date": "2026-12-19T02:09:52.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
     {
       "id": "1myicny",
       "title": "8th Pay Commission: How much more could central government employees earn? JPMorgan and Morgan Stanley estimate",
@@ -134,32 +185,6 @@
       "source": "CNBC TV18",
       "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-what-axis-bank-estimates-fitment-factor-salary-hikes-arrears-20056811.htm",
       "date": "2026-12-18T03:14:24.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1jfh2xp",
-      "title": "8th Pay Commission: Why CAPF veterans want pension parity, higher gratuity and relief for pre-2026 retirees",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-capf-veterans-want-pension-parity-higher-gratuity-and-relief-for-pre-2026-retirees-11797560541219.html",
-      "date": "2026-12-18T02:47:42.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "yj0ozk",
-      "title": "8th Pay Commission: A win-win for India – Can salary hikes boost economic growth without derailing fiscal consolidation?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-a-win-win-for-india-can-salary-hikes-boost-economic-growth-without-derailing-fiscal-consolidation-11797554421170.html",
-      "date": "2026-12-18T02:16:11.000Z",
       "official": false,
       "tags": [
         "8th CPC",
@@ -735,31 +760,6 @@
         "Pay"
       ],
       "speculative": true
-    },
-    {
-      "id": "nx4giv",
-      "title": "‘8th Central Pay Commission’ Steps Up Stakeholder Consultations Across India, Completes Nine Months Since Constitution: Reports",
-      "source": "Industry Odisha",
-      "url": "https://www.industryodisha.com/india/8th-central-pay-commission-steps-up-stakeholder-consultations-across-india-completes-nine-months-since-constitution-reports",
-      "date": "2026-12-15T00:00:05.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "190g5wb",
-      "title": "Central Govt Employees All Agog To See If Basic Pay, Gross Salary Would Substantially Enhance Under ‘8th CPC’ Or Not: Reports",
-      "source": "Industry Odisha",
-      "url": "https://www.industryodisha.com/india/central-govt-employees-all-agog-to-see-if-basic-pay-gross-salary-would-substantially-enhance-under-8th-cpc-or-not-reports",
-      "date": "2026-12-15T00:00:05.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
     }
   ]
 }
