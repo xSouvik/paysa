@@ -1,7 +1,32 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T12:16:07.402Z",
+  "updated": "2026-12-20T21:36:35.134Z",
   "items": [
+    {
+      "id": "1k6914",
+      "title": "8th Pay Commission Salary Hike: When Will New Pay Begin and How Much Arrears Could Employees Receive?",
+      "source": "Dynamite News",
+      "url": "https://www.dynamitenews.com/national/8th-pay-commission-salary-hike-when-will-new-pay-begin-and-how-much-arrears-could-employees-receive",
+      "date": "2026-12-20T13:42:14.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "16b6yqg",
+      "title": "8th Pay Commission: Fitment factor projections range from 1.83 to 3.83; how much could govt employees' salaries rise?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factor-projections-range-from-1-83-to-3-83-how-much-could-govt-employees-salaries-rise-11797769775084.html",
+      "date": "2026-12-20T12:53:01.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "1c2nsxc",
       "title": "8th Pay Commission: How repeating the 7th Pay Commission's 2.57 fitment factor could boost salaries further",
@@ -194,19 +219,6 @@
       "speculative": false
     },
     {
-      "id": "oh1vg0",
-      "title": "8th Pay Commission Morgan Stanley Report: What happened to salary hike when 7th CPC introduced a 2.57 fitment factor?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-morgan-stanley-report-what-happened-to-salary-hike-when-7th-cpc-introduced-a-2-57-fitment-factor-11797590580242.html",
-      "date": "2026-12-18T10:51:34.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
       "id": "mzzynh",
       "title": "Union Minister Dr Jitendra Singh calls for making governance more citizen-centric",
       "source": "News On AIR",
@@ -228,6 +240,20 @@
       "tags": [
         "Pension",
         "Railways"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "14t3zrg",
+      "title": "Supreme Court Allows Transfer Case on Pension Calculation for Railway Employees — Clarifies Treatment of Running Allowance. The court upheld the Railway Board's clarification that running allowance should not be included in the notional pa…",
+      "source": "Lawtext",
+      "url": "https://lawtext.in/judgement.php?bid=24381",
+      "date": "2026-12-18T08:00:00.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways",
+        "Pay"
       ],
       "speculative": false
     },
@@ -472,6 +498,18 @@
       "speculative": true
     },
     {
+      "id": "tewag7",
+      "title": "CGHS Pune: New Empanelment of Health Care Organizations (HCOs) – Order dated 14.12.2026",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/cghs-pune-hospital-empanelment-14-12-2026.html",
+      "date": "2026-12-17T08:44:15.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
       "id": "1f2hp7",
       "title": "CGHS Patna: Empanelment of Satkriti Hospital for Three Years from 03.12.2026",
       "source": "Staff News",
@@ -700,6 +738,18 @@
       "speculative": true
     },
     {
+      "id": "al6jlv",
+      "title": "8th Pay Commission: 18 months of arrears projected by ICRA, but the wait could be longer. Here's why",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-18-months-arrears-projected-by-icra-but-the-wait-could-be-longer-here-is-why/article-205019/",
+      "date": "2026-12-16T01:53:58.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
       "id": "1026sq3",
       "title": "76 pension grievances resolved at Pension Adalat",
       "source": "The Hans India",
@@ -710,56 +760,6 @@
         "Pension"
       ],
       "speculative": false
-    },
-    {
-      "id": "h8nq0n",
-      "title": "8th Pay Commission: How big could arrears be? Clues from 6th, 7th CPC",
-      "source": "Moneycontrol.com",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/8th-pay-commission-how-big-could-arrears-be-clues-from-6th-7th-cpc-14104756.html/amp",
-      "date": "2026-12-15T16:38:24.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "186lqtx",
-      "title": "8th Pay Commission: How Could a Salary Revision Affect Employees' Take-Home Pay?",
-      "source": "BizzBuzz",
-      "url": "https://www.bizzbuzz.news/national/8th-pay-commission-how-could-a-salary-revision-affect-employees-take-home-pay-1420835",
-      "date": "2026-12-15T14:09:43.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "40m4tj",
-      "title": "Bhopal Railway Division Holds Pension Adalat; Action Taken in 113 of 122 Cases",
-      "source": "Dainik Jagran MP CG",
-      "url": "https://english.dainikjagranmpcg.com/states/madhya-pradesh/bhopal-railway-pension-adalat-action-on-113-cases/article-51557",
-      "date": "2026-12-15T12:42:45.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "8mirx4",
-      "title": "Irregularities in NPS Trust alleged by employees seeking PM Modi's intervention; Minister assures of raisi",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/employees-flag-alleged-irregularities-in-nps-trust-seek-pm-modis-intervention-minister-assures-of-raising-issue-with-finance-ministry/articleshow/136757053.cms",
-      "date": "2026-12-15T12:00:52.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
     }
   ]
 }
