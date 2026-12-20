@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T21:17:33.373Z",
+  "updated": "2026-12-20T04:59:31.027Z",
   "items": [
     {
       "id": "1lfjwwu",
@@ -154,6 +154,19 @@
         "8th CPC"
       ],
       "speculative": true
+    },
+    {
+      "id": "18sf5a5",
+      "title": "Railway pension update: Govt sets 15-day deadline for pending NPS-to-OPS switch requests",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/railway-employees-nps-to-ops-pension-switch-government-gives-15-day-deadline-to-decide-pending-applications/articleshow/136842123.cms",
+      "date": "2026-12-18T12:46:45.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": false
     },
     {
       "id": "9ufu81",
@@ -745,19 +758,6 @@
       "official": false,
       "tags": [
         "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1f1113s",
-      "title": "Madras High Court Dismisses Employer's Writ Petition in Pension Case, Upholding Tribunal's Inclusion of Past Commission Bearer Service. Consistent with Supreme Court's Munshi Ram, All Railway Employees Must Receive Equal Pension Benefits W…",
-      "source": "Lawtext",
-      "url": "https://lawtext.in/judgement.php?bid=87213&ref=LT000009",
-      "date": "2026-12-15T08:00:00.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
       ],
       "speculative": false
     }
