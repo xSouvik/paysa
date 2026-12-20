@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T04:59:31.027Z",
+  "updated": "2026-12-20T12:16:07.402Z",
   "items": [
+    {
+      "id": "1c2nsxc",
+      "title": "8th Pay Commission: How repeating the 7th Pay Commission's 2.57 fitment factor could boost salaries further",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-repeating-the-7th-pay-commissions-2-57-fitment-factor-could-boost-salaries-further-11797756486701.html",
+      "date": "2026-12-20T09:17:23.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "1lfjwwu",
       "title": "8th Pay Commission: 10% vs 20% salary and pension hike — how much could it cost the Centre?",
@@ -233,16 +245,16 @@
       "speculative": true
     },
     {
-      "id": "1dyau2w",
-      "title": "8th Pay Commission arrears: How the 6th and 7th CPC handled payments, and what central employees can expect next year",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-arrears-how-the-6th-and-7th-cpc-handled-payments-and-what-central-employees-can-expect-next-year-11797576333615.html",
-      "date": "2026-12-18T07:05:07.000Z",
+      "id": "93w7r9",
+      "title": "Supreme Court Allows Appeal in Gratuity Dispute — Clarifies Applicability of Payment of Gratuity Act, 1972.",
+      "source": "Lawtext",
+      "url": "https://lawtext.in/judgement.php?bid=27919&ref=LT000005",
+      "date": "2026-12-18T07:24:06.000Z",
       "official": false,
       "tags": [
-        "8th CPC"
+        "Pension"
       ],
-      "speculative": true
+      "speculative": false
     },
     {
       "id": "1qsovur",
@@ -748,18 +760,6 @@
         "Pension"
       ],
       "speculative": true
-    },
-    {
-      "id": "17rrezx",
-      "title": "Thane Gets New CGHS Wellness Centre After 23 Years",
-      "source": "MUMBAI VIRAL",
-      "url": "https://mumbaiviral.com/article/thane-gets-new-cghs-wellness-centre-after-23-years",
-      "date": "2026-12-15T11:31:10.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
     }
   ]
 }
