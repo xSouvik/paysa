@@ -1,7 +1,132 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T21:36:35.134Z",
+  "updated": "2026-12-21T15:19:57.225Z",
   "items": [
+    {
+      "id": "1jvgsn9",
+      "title": "पेंशन और पेंशनभोगी कल्याण विभाग की 2026 की वर्षांत उपलब्धियाँ",
+      "summary": "पेंशन और पेंशनभोगी कल्याण विभाग ने 2026 में कई पहलें लागू की हैं, जिनका उद्देश्य पेंशनभोगियों के कल्याण को बेहतर बनाना, शिकायतों के निवारण की प्रक्रिया को सुव्यवस्थित करना और पेंशन प्रक्रियाओं में डिजिटलीकरण को बढ़ावा द…",
+      "source": "PIB",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352671",
+      "date": "2026-12-21T15:19:54.289Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "a11agg",
+      "title": "Notional Increment: Six-Month Increment and VRS Cases Not Covered Under Existing Instructions, Clarifies DoPT",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/notional-increment-eligibility-six-months-increment.html",
+      "date": "2026-12-21T14:03:32.000Z",
+      "official": false,
+      "tags": [
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1fi4cda",
+      "title": "Notional Increment: Important DoPT Clarification Dec 2026",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/notional-increment-dopt-clarification-7-december-2026.html",
+      "date": "2026-12-21T13:27:52.000Z",
+      "official": false,
+      "tags": [
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "16gmpb5",
+      "title": "8th Pay Commission: Axis Bank Sees Fitment Factor Of 1.83, Payout Not Before Oct 2027",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670",
+      "date": "2026-12-21T12:20:51.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "p7n0eu",
+      "title": "Budget 2027: 8th Pay Commission Pension Calculator — What Could Rs 30,000 Pension Become?",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-8th-pay-commission-pension-calculator-what-could-a-rs-30-000-pension-become-12493746",
+      "date": "2026-12-21T11:11:20.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "13gcrsw",
+      "title": "Will the 8th Pay Commission have a major impact on CGHS? Essential information for central government employees..",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/fashionnewsera-epaper-fasnewra/will+the+8th+pay+commission+have+a+major+impact+on+cghs+essential+information+for+central+government+employees-newsid-n737354101",
+      "date": "2026-12-21T07:39:49.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "CGHS"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1mdvykz",
+      "title": "8th Pay Commission: Report due in May, but past timelines show how long implementing CPC recommendations could take…",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/8th-pay-commission-report-due-in-may-but-past-timelines-show-how-long-implementing-cpc-recommendations-could-take-11797830550997.html",
+      "date": "2026-12-21T06:43:59.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "kmis9g",
+      "title": "8th Pay Commission news: Level 8 employees may get ₹30,000 HRA; check 4 fitment factor calculations",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-news-level-8-employees-may-get-30000-hra-check-4-fitment-factor-calculations/8th-pay-commission-can-level-8-employees-get-up-to-30000-in-hra/slideshow/136912434.cms",
+      "date": "2026-12-21T06:34:17.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "xxvp4g",
+      "title": "8th Pay Commission: 30-40% salary hike for central govt employees? What estimates say",
+      "source": "The Financial Express",
+      "url": "https://www.financialexpress.com/money/8th-pay-commission-30-40-salary-hike-for-central-govt-employees-what-estimates-say-4415746/",
+      "date": "2026-12-21T06:31:46.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1vlgemc",
+      "title": "8th Pay Commission: Will your salary rise 10%, 20% or 33%? What Morgan Stanley and JP Morgan estimates mean",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-will-your-salary-rise-10-20-or-33-what-morgan-stanley-and-jp-morgan-estimates-mean/8th-pay-commission-salary-hike-will-central-government-employees-get-a-10-20-or-33-raise/slideshow/136911855.cms",
+      "date": "2026-12-21T06:30:20.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "1k6914",
       "title": "8th Pay Commission Salary Hike: When Will New Pay Begin and How Much Arrears Could Employees Receive?",
@@ -165,18 +290,6 @@
       "tags": [
         "8th CPC",
         "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1myicny",
-      "title": "8th Pay Commission: How much more could central government employees earn? JPMorgan and Morgan Stanley estimate",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-much-more-could-central-government-employees-earn-jpmorgan-and-morgan-stanley-estimate-11797614136968.html",
-      "date": "2026-12-18T18:12:53.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
       ],
       "speculative": true
     },
@@ -546,18 +659,6 @@
       "speculative": false
     },
     {
-      "id": "agvo8d",
-      "title": "CGHS Ahmedabad: Empanelment of Omega JMX Hospitals, Surat, from 09.12.2026",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/cghs-ahmedabad-omega-jmx-hospitals-surat.html",
-      "date": "2026-12-17T07:38:20.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
       "id": "48u3jp",
       "title": "8th Pay Commission effective date: January 1, 2026 or later? What 1st to 7th CPC history suggests",
       "source": "Upstox",
@@ -635,18 +736,6 @@
       "speculative": true
     },
     {
-      "id": "zjn44w",
-      "title": "8th Pay Commission: Only 10-20% Hike? Morgan Stanley's Estimate May Surprise Govt Employees",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-only-10-20-hike-morgan-stanleys-estimate-may-surprise-govt-employees-12472913",
-      "date": "2026-12-16T12:01:09.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
       "id": "152o2f3",
       "title": "8th Pay Commission: Morgan Stanley sees 10-20% higher salary, pension bill; arrears from January 2026",
       "source": "Upstox",
@@ -671,95 +760,6 @@
         "8th CPC"
       ],
       "speculative": true
-    },
-    {
-      "id": "qfibhr",
-      "title": "8th Pay Commission: Morgan Stanley explains how salary, pension revisions could impact govt finances",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-morgan-stanley-how-salary-pension-revisions-may-impact-finances-20055638.htm",
-      "date": "2026-12-16T09:36:24.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "wynnn5",
-      "title": "Railway Pension Adalat Held in Thiruvananthapuram",
-      "source": "Press Information Bureau",
-      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2350257&lang=1&reg=48",
-      "date": "2026-12-16T08:22:00.000Z",
-      "official": true,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "3ad9wa",
-      "title": "RRB NTPC Salary 2026: Post-Wise In-Hand Salary Per Month, Pay Scale & Allowances (Graduate & 12th Pass)",
-      "source": "PW",
-      "url": "https://www.pw.live/railway/exams/rrb-ntpc-salary",
-      "date": "2026-12-16T08:00:00.000Z",
-      "official": false,
-      "tags": [
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1v5jz5y",
-      "title": "8th Pay Commission: Salary Review May Stall Fiscal Repair, Says Morgan Stanley",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-salary-review-may-stall-fiscal-repair-says-morgan-stanley-12471373",
-      "date": "2026-12-16T07:05:23.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "n9grhs",
-      "title": "8th Pay Commission: Pay Hike Delay Could Bring A Surprise Salary Boost",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/8th-pay-commission-pay-hike-delay-could-bring-a-surprise-salary-boost-12470649",
-      "date": "2026-12-16T04:22:08.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "al6jlv",
-      "title": "8th Pay Commission: 18 months of arrears projected by ICRA, but the wait could be longer. Here's why",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-18-months-arrears-projected-by-icra-but-the-wait-could-be-longer-here-is-why/article-205019/",
-      "date": "2026-12-16T01:53:58.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1026sq3",
-      "title": "76 pension grievances resolved at Pension Adalat",
-      "source": "The Hans India",
-      "url": "https://www.thehansindia.com/andhra-pradesh/76-pension-grievances-resolved-at-pension-adalat-1152217",
-      "date": "2026-12-16T00:15:24.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
     }
   ]
 }
