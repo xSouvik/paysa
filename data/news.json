@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T15:19:57.225Z",
+  "updated": "2026-12-22T00:35:24.897Z",
   "items": [
+    {
+      "id": "vt3lua",
+      "title": "MoS Health and Family Welfare Prataprao Jadhav inaugurates New CGHS Wellness Centre in Thane",
+      "source": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349415",
+      "date": "2026-12-21T17:42:19.000Z",
+      "official": true,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
     {
       "id": "1jvgsn9",
       "title": "पेंशन और पेंशनभोगी कल्याण विभाग की 2026 की वर्षांत उपलब्धियाँ",
@@ -14,6 +26,32 @@
         "Pension"
       ],
       "speculative": false
+    },
+    {
+      "id": "1br179m",
+      "title": "8th Pay Commission may raise government salaries and pensions bill by 10%-20%, and the fiscal cost could",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-may-raise-government-salaries-and-pensions-bill-by-10-20-and-the-fiscal-cost-could-climb-to-1-of-gdp-morgan-stanley-expects-a-consumption-boost-saying-hikes-could-benefit-4-85-million-central-government-employees-and-6-87-million-pensioners/articleshow/136913783.cms",
+      "date": "2026-12-21T15:18:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "evcmfw",
+      "title": "What will change in the CGHS with the 8th Pay Commission? Essential information for employees",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/what+will+change+in+the+cghs+with+the+8th+pay+commission+essential+information+for+employees-newsid-n737405826",
+      "date": "2026-12-21T14:31:38.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "CGHS"
+      ],
+      "speculative": true
     },
     {
       "id": "a11agg",
@@ -50,6 +88,18 @@
         "8th CPC"
       ],
       "speculative": false
+    },
+    {
+      "id": "1bzop6u",
+      "title": "Budget 2027: Pension Income Under Pressure? What Retirees Want From Finance Minister",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-pension-income-under-pressure-what-retirees-want-from-the-finance-minister-12494195",
+      "date": "2026-12-21T12:04:09.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
     },
     {
       "id": "p7n0eu",
@@ -671,18 +721,6 @@
       "speculative": true
     },
     {
-      "id": "2qt88l",
-      "title": "Hyundai Motor Stock: 8th Pay Commission, New Models, Exports Could Fuel Growth, Says Motilal Oswal; Check Target Price",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/markets/hyundai-motor-stock-8th-pay-commission-new-models-exports-could-support-growth-says-motilal-oswal-check-target-price-12476019",
-      "date": "2026-12-17T04:25:38.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
       "id": "op9kvj",
       "title": "8th Pay Commission Update, December 2026: How Much Could Minimum Salary Increase? Check Salary Hike, Fitment Factor, DA and Arrears",
       "source": "Jagran Josh",
@@ -720,44 +758,6 @@
         "8th CPC",
         "Pension",
         "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "lr0fm1",
-      "title": "How large could 8th Pay Commission arrears be? Insights from past commissions",
-      "source": "FlipItMoney",
-      "url": "https://flipit.money/flips/how-large-could-8th-pay-commission-arrears-be-insights-from-past-commissions",
-      "date": "2026-12-16T16:28:16.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "152o2f3",
-      "title": "8th Pay Commission: Morgan Stanley sees 10-20% higher salary, pension bill; arrears from January 2026",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-morgan-stanley-sees-10-20-higher-salary-pension-bill-arrears-from-january-2026/article-205158/",
-      "date": "2026-12-16T10:58:08.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "3qixeu",
-      "title": "8th Pay Commission: How Much Will It Cost The Government?",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/8th-pay-commission-how-much-will-it-cost-the-government-12472507",
-      "date": "2026-12-16T10:52:07.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
       ],
       "speculative": true
     }
