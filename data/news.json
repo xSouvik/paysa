@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:48:15.577Z",
+  "updated": "2026-12-23T22:55:58.159Z",
   "items": [
+    {
+      "id": "e465dl",
+      "title": "DA Jan 2027: Index Needed for 68%, Risk of 67% Explained",
+      "source": "PSU Connect",
+      "url": "https://www.psuconnect.in/news/da-jan-2027-index-needed-for-68-risk-of-67-explained",
+      "date": "2026-12-23T19:57:00.000Z",
+      "official": false,
+      "tags": [
+        "DA"
+      ],
+      "speculative": false
+    },
     {
       "id": "18evim5",
       "title": "8th CPC Allowance Arrears: What Axis Bank’s ₹44,000 Crore Scenario Assumes",
@@ -101,6 +113,20 @@
       "speculative": true
     },
     {
+      "id": "1lbvs57",
+      "title": "8th Pay Commission: Will 69 Lakh Pensioners Get A Salary Hike-Like Benefit? Big Demand Before Centre",
+      "source": "News18",
+      "url": "https://www.news18.com/photogallery/business/savings-and-investments/8th-pay-commission-will-69-lakh-pensioners-get-a-salary-hike-like-benefit-big-demand-before-centre-shil-ws-l-10479730.html",
+      "date": "2026-12-23T06:34:18.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
       "id": "hv5s9b",
       "title": "8th Pay Commission: Salary hike, arrears may lift demand for autos, housing and consumer durables till...",
       "source": "Moneycontrol.com",
@@ -164,6 +190,18 @@
         "Pay"
       ],
       "speculative": true
+    },
+    {
+      "id": "1h7r27u",
+      "title": "MP Sharma raises Himachals CGHS centre issue in Rajya Sabha",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/himachal/mp-sharma-raises-himachals-cghs-centre-issue-in-rajya-sabha/amp/?utm=relatedarticles",
+      "date": "2026-12-22T19:32:23.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
     },
     {
       "id": "1veb326",
@@ -723,43 +761,6 @@
         "Pay"
       ],
       "speculative": true
-    },
-    {
-      "id": "dfycf",
-      "title": "8th Pay Commission arrears: Will employees get 18 months' dues?",
-      "source": "Mathrubhumi English",
-      "url": "https://english.mathrubhumi.com/news/money/8th-pay-commission-will-central-government-employees-get-18-months-arrears-in-one-go-lgd6gjx1",
-      "date": "2026-12-18T13:56:31.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "18sf5a5",
-      "title": "Railway pension update: Govt sets 15-day deadline for pending NPS-to-OPS switch requests",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/railway-employees-nps-to-ops-pension-switch-government-gives-15-day-deadline-to-decide-pending-applications/articleshow/136842123.cms",
-      "date": "2026-12-18T12:46:45.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "mzzynh",
-      "title": "Union Minister Dr Jitendra Singh calls for making governance more citizen-centric",
-      "source": "News On AIR",
-      "url": "https://newsonair.gov.in/union-minister-dr-jitendra-singh-calls-for-making-governance-more-citizen-centric/",
-      "date": "2026-12-18T09:59:02.000Z",
-      "official": true,
-      "tags": [
-        "DA"
-      ],
-      "speculative": false
     }
   ]
 }
