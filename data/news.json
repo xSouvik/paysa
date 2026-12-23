@@ -1,13 +1,124 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T05:59:51.065Z",
+  "updated": "2026-12-23T13:48:15.577Z",
   "items": [
+    {
+      "id": "18evim5",
+      "title": "8th CPC Allowance Arrears: What Axis Bank’s ₹44,000 Crore Scenario Assumes",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/8th-cpc-allowance-arrears-axis-bank.html",
+      "date": "2026-12-23T13:01:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "12em1vb",
+      "title": "8th Pay Commission: Will Level 8 employees get up to ₹30,000 in HRA? Check expected rates",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-level-8-employees-get-up-to-30-000-in-hra-check-expected-rates-11798028580326.html",
+      "date": "2026-12-23T12:59:37.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1ik5gz3",
+      "title": "Central government employees can now apply for CGHS cards through e-HRMS 2.0 portal - CNBC TV18",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/cnbc-tv18_central-government-employees-can-now-apply-activity-7541478910996307968-5JRl",
+      "date": "2026-12-23T12:24:46.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1kg7sku",
+      "title": "CGHS card new rules: 5-year validity, easier online application for central govt employees",
+      "source": "The Financial Express",
+      "url": "https://www.financialexpress.com/money/cghs-card-new-rules-5-year-validity-easier-online-application-for-central-govt-employees-4417792/",
+      "date": "2026-12-23T12:04:58.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "ijbu4u",
+      "title": "Central government employees can now apply for CGHS cards through e-HRMS 2.0 portal",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/cghs-card-through-e-hrms-2-0-new-online-application-facility-for-central-government-employees-explained-20059698.htm",
+      "date": "2026-12-23T11:42:15.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "13iunxv",
+      "title": "8th Pay Commission: Will Employees Get Full Arrears? Here's What We Know",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/8th-pay-commission-will-employees-get-full-arrears-heres-what-we-know-12503629",
+      "date": "2026-12-23T09:43:22.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "fpq4mw",
+      "title": "New CGHS card application facility: Central government employees can now also apply through e-HRMS 2.0 por",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/new-cghs-card-application-facility-central-government-employees-can-now-also-apply-through-e-hrms-2-0-portal/articleshow/136976227.cms",
+      "date": "2026-12-23T09:02:39.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "15v2ag",
+      "title": "8th Pay Commission: What salary hike can central government employees expect?",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-salary-hike-central-govt-employees-14-to-37-percent-axis-bank-estimate-3067324-2026-12-23",
+      "date": "2026-12-23T08:45:10.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "hv5s9b",
       "title": "8th Pay Commission: Salary hike, arrears may lift demand for autos, housing and consumer durables till...",
       "source": "Moneycontrol.com",
       "url": "https://www.moneycontrol.com/news/business/personal-finance/8th-pay-commission-salary-hike-arrears-may-lift-demand-for-autos-housing-and-consumer-durables-till-2028-says-mirae-asset-14109953.html",
       "date": "2026-12-23T05:38:41.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "y7qh1u",
+      "title": "8th Pay Commission: Salary Hike Up to 37.5%? Axis Bank Reveals 3 Fitment Factor Estimates",
+      "source": "Dynamite News",
+      "url": "https://www.dynamitenews.com/business/8th-pay-commission-salary-hike-fitment-factor-axis-bank-estimates-2027",
+      "date": "2026-12-23T05:29:22.000Z",
       "official": false,
       "tags": [
         "8th CPC",
@@ -34,6 +145,19 @@
       "source": "Livemint",
       "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-impact-may-be-delayed-why-indias-consumption-revival-could-gather-pace-only-in-2028-11797991788602.html",
       "date": "2026-12-23T03:13:50.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1e8256s",
+      "title": "8th Pay Commission: Salary hikes may begin from October 2027; Axis Bank estimates 14.3% real pay increase",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-salary-hikes-may-begin-from-october-2027-axis-bank-estimates-14-3-real-pay-increase/article-205483/",
+      "date": "2026-12-23T01:53:40.000Z",
       "official": false,
       "tags": [
         "8th CPC",
@@ -102,6 +226,30 @@
       "official": false,
       "tags": [
         "Pension",
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "it3qvp",
+      "title": "Centre Mulls Policy Changes To Improve CGHS Benefits",
+      "source": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/nation/centre-mulls-policy-changes-to-improve-cghs-benefits-2016444",
+      "date": "2026-12-22T12:39:32.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "nx1o0v",
+      "title": "CGHS Policy Changes Under Review, Says JP Nadda",
+      "source": "TechnoSports Media Group",
+      "url": "https://technosports.co.in/cghs-policy-changes-nadda-rajya-sabha-december-22-2026/",
+      "date": "2026-12-22T11:07:41.000Z",
+      "official": false,
+      "tags": [
         "CGHS"
       ],
       "speculative": false
@@ -285,20 +433,6 @@
         "Pension"
       ],
       "speculative": false
-    },
-    {
-      "id": "u66nt5",
-      "title": "8th Pay Commission: Railway pensioners' society urges Nirmala Sitharaman to amend ToR to include pre-2026 retirees",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-railway-pensioners-society-urges-nirmala-sitharaman-to-amend-tor-to-include-pre-2026-retirees-11797900089163.html",
-      "date": "2026-12-22T02:12:55.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Railways"
-      ],
-      "speculative": true
     },
     {
       "id": "1h9uq8n",
@@ -501,6 +635,18 @@
       "speculative": true
     },
     {
+      "id": "1r7sq7l",
+      "title": "8th Pay Commission: From Level 1 to 18, how much can basic pay rise under 5 fitment factor scenarios?",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-from-level-1-to-18-how-much-can-basic-pay-rise-under-5-fitment-factor-scenarios/article-205322/",
+      "date": "2026-12-20T05:30:43.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
       "id": "1lfjwwu",
       "title": "8th Pay Commission: 10% vs 20% salary and pension hike — how much could it cost the Centre?",
       "source": "Business Today",
@@ -604,19 +750,6 @@
       "speculative": false
     },
     {
-      "id": "9ufu81",
-      "title": "Railway employees' NPS to OPS switch: Government gives 15-day deadline to decide pending applications",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/railway-employees-nps-to-ops-pension-switch-government-gives-15-day-deadline-to-decide-pending-applications/articleshow/136842123.cms",
-      "date": "2026-12-18T12:46:45.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
-    },
-    {
       "id": "mzzynh",
       "title": "Union Minister Dr Jitendra Singh calls for making governance more citizen-centric",
       "source": "News On AIR",
@@ -627,148 +760,6 @@
         "DA"
       ],
       "speculative": false
-    },
-    {
-      "id": "v44rph",
-      "title": "NPS To OPS: Railway Board Grants Final 15-Day Extension For Deciding Pending Old Pension Scheme Applications",
-      "source": "Outlook Money",
-      "url": "https://www.outlookmoney.com/retirement/nps-to-ops-railway-board-grants-final-15-day-extension-for-deciding-pending-old-pension-scheme-applications",
-      "date": "2026-12-18T09:36:38.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "14t3zrg",
-      "title": "Supreme Court Allows Transfer Case on Pension Calculation for Railway Employees — Clarifies Treatment of Running Allowance. The court upheld the Railway Board's clarification that running allowance should not be included in the notional pa…",
-      "source": "Lawtext",
-      "url": "https://lawtext.in/judgement.php?bid=24381",
-      "date": "2026-12-18T08:00:00.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "e4w0fj",
-      "title": "8th Pay Commission: Will housing inflation rise after salary hike? What ICRA, Morgan Stanley, MOFSL say",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-salary-hike-impact-will-housing-inflation-rise-what-icra-morgan-stanley-mofsl-predict/article-205278/",
-      "date": "2026-12-18T07:29:56.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "ygw84a",
-      "title": "8th Pay Commission salary hike impact: Will housing inflation rise? What ICRA, Morgan Stanley, MOFSL predict",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-salary-hike-impact-will-housing-inflation-rise-what-icra-morgan-stanley-mofsl-predict/article-205278/",
-      "date": "2026-12-18T07:29:56.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "93w7r9",
-      "title": "Supreme Court Allows Appeal in Gratuity Dispute — Clarifies Applicability of Payment of Gratuity Act, 1972.",
-      "source": "Lawtext",
-      "url": "https://lawtext.in/judgement.php?bid=27919&ref=LT000005",
-      "date": "2026-12-18T07:24:06.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1fzaokt",
-      "title": "8th Pay Commission: What Axis Bank estimates on fitment factor, salary hikes and arrears",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-what-axis-bank-estimates-fitment-factor-salary-hikes-arrears-20056811.htm",
-      "date": "2026-12-18T03:14:24.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1o027fb",
-      "title": "Union Budget 2027: Could the 8th Pay Commission leave less room for government infrastructure spending?",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/union-budget/story/union-budget-2027-could-the-8th-pay-commission-leave-less-room-for-government-infrastructure-spending-574129-2026-12-18",
-      "date": "2026-12-17T22:45:02.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "uuygs6",
-      "title": "NPS to OPS for Railway Employees: Final Extension",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/nps-to-ops-for-railway-employees-extention.html",
-      "date": "2026-12-17T18:39:09.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1xa8i9n",
-      "title": "8th CPC could lift salary, pension bill by up to 1% of GDP, boost auto and durables demand: Morgan Stanley",
-      "source": "Moneycontrol.com",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/8th-cpc-could-lift-salary-pension-bill-by-up-to-1-of-gdp-boost-auto-and-durables-demand-morgan-stanley-14106525.html",
-      "date": "2026-12-17T18:17:28.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1c4bxio",
-      "title": "‘MLAs, MPs get rising pensions, why not us?’: Dhubri retirees demand 8th pay commission benefits",
-      "source": "India Today NE",
-      "url": "https://www.indiatodayne.in/assam/story/mlas-mps-get-rising-pensions-why-not-us-dhubri-retirees-demand-8th-pay-commission-benefits-1489024-2026-12-17",
-      "date": "2026-12-17T15:20:02.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "dva8lc",
-      "title": "8th Pay Commission: What happened to India's consumption after the 7th Pay Commission?",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/latest/economy/story/8th-pay-commission-what-happened-to-indias-consumption-after-the-7th-pay-commission-574134-2026-12-17",
-      "date": "2026-12-17T14:30:15.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
     }
   ]
 }
