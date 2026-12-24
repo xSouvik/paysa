@@ -1,7 +1,55 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T06:03:17.892Z",
+  "updated": "2026-12-24T13:52:36.103Z",
   "items": [
+    {
+      "id": "jpu7hj",
+      "title": "Foreign Investment in India’s Pension Sector: Aligning India’s Legal Framework",
+      "source": "Lexology",
+      "url": "https://www.lexology.com/library/detail.aspx?g=8bee2a08-d23d-4c69-8a8c-af2027b7524d",
+      "date": "2026-12-24T12:55:16.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1fsbsvh",
+      "title": "8th Pay Commission: Government Employees May Receive Arrears in Two Instalments, Axis Bank Report Estimates",
+      "source": "DNP India",
+      "url": "https://www.dnpindia.in/nation/8th-pay-commission-government-employees-may-receive-arrears-in-two-instalments-axis-bank-report-estimates/625634/",
+      "date": "2026-12-24T10:33:43.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "153qhsu",
+      "title": "8th Pay Commission Could Push Housing Demand Up 20%. Here's How",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/business-news/8th-pay-commission-could-push-housing-demand-up-20-heres-how-12508169",
+      "date": "2026-12-24T10:08:22.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "c3or93",
+      "title": "8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4L Cr cost",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factor-analysis-axis-bank-estimates-3-8-lakh-crore-payout-motilal-oswal-sees-2-4l-cr-cost-11798087935859.html",
+      "date": "2026-12-24T06:05:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
     {
       "id": "1pkolbd",
       "title": "8th Pay Commission: Just 5% Of Government Staff Buying Homes May Lift Demand 20%, Says Jefferies | Exclusive",
@@ -141,6 +189,19 @@
       "source": "India Today",
       "url": "https://www.indiatoday.in/business/story/8th-pay-commission-salary-hike-central-govt-employees-14-to-37-percent-axis-bank-estimate-3067324-2026-12-23",
       "date": "2026-12-23T08:45:10.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1az8ykp",
+      "title": "8th Pay Commission: When will salary hikes be implemented? Axis Bank Research explains",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-when-will-salary-hikes-be-implemented-axis-bank-tells-20059474.htm",
+      "date": "2026-12-23T07:24:29.000Z",
       "official": false,
       "tags": [
         "8th CPC",
@@ -432,19 +493,6 @@
       "speculative": true
     },
     {
-      "id": "miockm",
-      "title": "Retiring a day before your annual increment? Government clarifies notional increment benefit for pension calculation",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/retiring-a-day-before-your-annual-increment-government-clarifies-notional-increment-benefit-for-pension-calculation-11797909776098.html",
-      "date": "2026-12-22T05:17:54.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
       "id": "1u4lp61",
       "title": "8th Pay Commission: No Salary Hike Before October 2027? What Axis Bank Estimates",
       "source": "NDTV",
@@ -706,58 +754,6 @@
       "tags": [
         "8th CPC",
         "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1r7sq7l",
-      "title": "8th Pay Commission: From Level 1 to 18, how much can basic pay rise under 5 fitment factor scenarios?",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-from-level-1-to-18-how-much-can-basic-pay-rise-under-5-fitment-factor-scenarios/article-205322/",
-      "date": "2026-12-20T05:30:43.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1lfjwwu",
-      "title": "8th Pay Commission: 10% vs 20% salary and pension hike — how much could it cost the Centre?",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/personal-finance/story/8th-pay-commission-10-vs-20-salary-and-pension-hike-how-much-could-it-cost-the-centre-574509-2026-12-19",
-      "date": "2026-12-19T09:02:10.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1tsiff7",
-      "title": "Railway employees may get good news on OPS in 15 days, Railway Board gives last extension",
-      "source": "Dailyhunt",
-      "url": "https://m.dailyhunt.in/news/india/english/news+crab-epaper-newcrb/railway+employees+may+get+good+news+on+ops+in+15+days+railway+board+gives+last+extension-newsid-n2000753507",
-      "date": "2026-12-19T06:37:30.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Railways"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1abzfsm",
-      "title": "8th Pay Commission could raise wage, pension costs by 1% of GDP",
-      "source": "Awaz The Voice",
-      "url": "https://www.awazthevoice.in/business-news/th-pay-commission-could-raise-wage-pension-costs-by-of-gdp-72832.html",
-      "date": "2026-12-19T06:14:22.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
       ],
       "speculative": true
     }
