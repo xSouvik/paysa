@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T13:52:36.103Z",
+  "updated": "2026-12-24T22:54:28.849Z",
   "items": [
+    {
+      "id": "1kzjwh4",
+      "title": "Pr CCA Delhi Celebrates National Senior Citizens Day, Felicitates Super-Senior Pensioners",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/pr-cca-delhi-celebrates-national-senior-citizens-day-felicitates-super-senior-pensioners/",
+      "date": "2026-12-24T19:08:03.000Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1uo2ml1",
+      "title": "CGHS Beneficiaries in Prayagraj Can Now Access Cashless Eye Treatment at Centre For Sight",
+      "source": "Morning Kashmir",
+      "url": "https://www.morningkashmir.com/cghs-beneficiaries-in-prayagraj-can-now-access-cashless-eye-treatment-at-centre-for-sight/",
+      "date": "2026-12-24T16:15:28.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
     {
       "id": "jpu7hj",
       "title": "Foreign Investment in India’s Pension Sector: Aligning India’s Legal Framework",
@@ -287,6 +311,18 @@
         "Pay"
       ],
       "speculative": true
+    },
+    {
+      "id": "g60i6f",
+      "title": "MP Anurag Sharma raises Himachals CGHS centre issue in Rajya Sabha",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/himachal/mp-sharma-raises-himachals-cghs-centre-issue-in-rajya-sabha/",
+      "date": "2026-12-22T19:32:23.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
     },
     {
       "id": "1h7r27u",
@@ -712,44 +748,6 @@
       "source": "The Financial Express",
       "url": "https://www.financialexpress.com/money/8th-pay-commission-30-40-salary-hike-for-central-govt-employees-what-estimates-say-4415746/",
       "date": "2026-12-21T06:31:46.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1vlgemc",
-      "title": "8th Pay Commission: Will your salary rise 10%, 20% or 33%? What Morgan Stanley and JP Morgan estimates mean",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-will-your-salary-rise-10-20-or-33-what-morgan-stanley-and-jp-morgan-estimates-mean/8th-pay-commission-salary-hike-will-central-government-employees-get-a-10-20-or-33-raise/slideshow/136911855.cms",
-      "date": "2026-12-21T06:30:20.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1tugprl",
-      "title": "NPS retirement income plan offers inflation-adjusted payouts",
-      "source": "The Financial Express",
-      "url": "https://www.financialexpress.com/money/nps-retirement-income-plan-offers-inflation-adjusted-payouts-4415156/",
-      "date": "2026-12-20T20:25:54.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1k6914",
-      "title": "8th Pay Commission Salary Hike: When Will New Pay Begin and How Much Arrears Could Employees Receive?",
-      "source": "Dynamite News",
-      "url": "https://www.dynamitenews.com/national/8th-pay-commission-salary-hike-when-will-new-pay-begin-and-how-much-arrears-could-employees-receive",
-      "date": "2026-12-20T13:42:14.000Z",
       "official": false,
       "tags": [
         "8th CPC",
