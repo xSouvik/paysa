@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T22:55:58.159Z",
+  "updated": "2026-12-24T06:03:17.892Z",
   "items": [
+    {
+      "id": "1pkolbd",
+      "title": "8th Pay Commission: Just 5% Of Government Staff Buying Homes May Lift Demand 20%, Says Jefferies | Exclusive",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-just-5-of-government-staff-buying-homes-may-lift-demand-20-says-jefferies-exclusive-employees-real-estate-stocks-realty-sector-12506649",
+      "date": "2026-12-24T04:01:37.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1pe63h1",
+      "title": "CGHS Emergency Treatment: Credit Rules & OM 22.12.2026",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/cghs-emergency-treatment-2026.html",
+      "date": "2026-12-24T01:50:10.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
     {
       "id": "e465dl",
       "title": "DA Jan 2027: Index Needed for 68%, Risk of 67% Explained",
@@ -48,6 +72,18 @@
       "official": false,
       "tags": [
         "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "16exxm8",
+      "title": "2,306 long-pending pension grievances redressed under Special Campaign 3",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/2306-long-pending-pension-grievances-redressed-under-special-campaign-3/",
+      "date": "2026-12-23T12:23:19.000Z",
+      "official": true,
+      "tags": [
+        "Pension"
       ],
       "speculative": false
     },
@@ -382,6 +418,20 @@
       "speculative": false
     },
     {
+      "id": "5r45n4",
+      "title": "8th Pay Commission: Railway body seeks pension revision for pre-2026 retirees",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-indian-railway-body-seeks-pension-revision-pre-2026-retirees-20058712.htm",
+      "date": "2026-12-22T06:08:25.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Railways"
+      ],
+      "speculative": true
+    },
+    {
       "id": "miockm",
       "title": "Retiring a day before your annual increment? Government clarifies notional increment benefit for pension calculation",
       "source": "Livemint",
@@ -584,19 +634,6 @@
       "speculative": true
     },
     {
-      "id": "p7n0eu",
-      "title": "Budget 2027: 8th Pay Commission Pension Calculator — What Could Rs 30,000 Pension Become?",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-8th-pay-commission-pension-calculator-what-could-a-rs-30-000-pension-become-12493746",
-      "date": "2026-12-21T11:11:20.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
       "id": "13gcrsw",
       "title": "Will the 8th Pay Commission have a major impact on CGHS? Essential information for central government employees..",
       "source": "Dailyhunt",
@@ -721,44 +758,6 @@
       "tags": [
         "8th CPC",
         "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "60t6i3",
-      "title": "Dearness Allowance (DA) Explained | 2026",
-      "source": "SunCrypto",
-      "url": "https://suncrypto.in/blog/money-market/dearness-allowance/",
-      "date": "2026-12-19T05:19:15.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1ymmo39",
-      "title": "Army Cadre restructuring proposal to be placed before 8th Pay Commission",
-      "source": "Whispers in the Corridors",
-      "url": "https://whispersinthecorridors.com/news/army-cadre-restructuring-proposal-to-be-placed-before-8th-pay-commission",
-      "date": "2026-12-19T04:30:11.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "pjooff",
-      "title": "8th Pay Commission salary: 10%-20% gross pay hike estimated by Morgan Stanley, but what does such a raise",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/jpmorgan-8th-pay-commission-salary-estimate-what-does-10-20-gross-salary-hike-mean-for-central-government-employees/articleshow/136819886.cms",
-      "date": "2026-12-19T02:12:57.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
       ],
       "speculative": true
     }
