@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T22:54:28.849Z",
+  "updated": "2026-12-25T05:59:08.751Z",
   "items": [
     {
       "id": "1kzjwh4",
@@ -83,6 +83,20 @@
       "official": false,
       "tags": [
         "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "6v30te",
+      "title": "8th Pay Commission: Will central govt employees and pensioners get salary arrears in two instalments? What Axis Bank estimates",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-will-central-govt-employees-and-pensioners-get-salary-arrears-in-two-instalments-what-axis-bank-estimates/article-205564/",
+      "date": "2026-12-24T02:24:29.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
       ],
       "speculative": true
     },
@@ -739,19 +753,6 @@
       "official": false,
       "tags": [
         "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "xxvp4g",
-      "title": "8th Pay Commission: 30-40% salary hike for central govt employees? What estimates say",
-      "source": "The Financial Express",
-      "url": "https://www.financialexpress.com/money/8th-pay-commission-30-40-salary-hike-for-central-govt-employees-what-estimates-say-4415746/",
-      "date": "2026-12-21T06:31:46.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
       ],
       "speculative": true
     }
