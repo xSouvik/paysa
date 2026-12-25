@@ -1,7 +1,106 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T05:59:08.751Z",
+  "updated": "2026-12-25T13:46:18.750Z",
   "items": [
+    {
+      "id": "nqz12p",
+      "title": "भारत ने पेंशन सुधारों में बड़ी छलांग लगाई; 'एक पेंशनर, एक पोर्टल' से कई पेंशन सेवाएं एक डिजिटल प्लेटफॉर्म के अंतर्गत आएंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
+      "summary": "केंद्रीय विज्ञान एवं प्रौद्योगिकी, पृथ्वी विज्ञान और प्रधानमंत्री कार्यालय, कार्मिक, लोक शिकायत एवं पेंशन, परमाणु ऊर्जा और अंतरिक्ष राज्य मंत्री डॉ. जितेंद्र सिंह ने आज &lsquo;एक पेंशनभोगी, एक पोर्टल&rsquo; पहल की घोषणा…",
+      "source": "PIB",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355347",
+      "date": "2026-12-25T13:46:15.975Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "egcv66",
+      "title": "‘One Pensioner, One Portal’ integrates pension | Akashvani News",
+      "source": "News On AIR",
+      "url": "https://newsonair.gov.in/one-pensioner-one-portal-integrates-pension-related-services-on-unified-digital-platform-says-union-minister-jitendra-singh/",
+      "date": "2026-12-25T12:52:24.000Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1bn4713",
+      "title": "Centre announces ‘One Pensioner, One Portal’ scheme to integrate pension services across departments",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/centre-announces-one-pensioner-one-portal-scheme-to-integrate-pension-services-across-departments/",
+      "date": "2026-12-25T12:49:11.000Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "plkj9t",
+      "title": "Rajan Eye Care Hospital Empanelled Under CGHS Chennai",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/rajan-eye-care-cghs-chennai.html",
+      "date": "2026-12-25T12:14:14.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "9mdnnw",
+      "title": "8th Pay Commission fitment factor explained: An employee drawing Rs 35,000 basic pay could see it rise to",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-fitment-factor-explained-an-employee-drawing-rs-35000-basic-pay-could-see-it-rise-to-rs-79800-at-2-28-times-or-rs-1-34-lakh-at-3-83-times-motilal-oswal-estimates-the-salary-and-pension-revision-could-deliver-a-stimulus-comparable-to-7th-pay-commission/articleshow/137034857.cms",
+      "date": "2026-12-25T09:35:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1rfpgnz",
+      "title": "8th Pay Commission salary hike: From ₹750 basic pay in 1983 to ₹18,000 in 2016 - Timeline of CPCs decisions",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-from-rs-750-basic-pay-in-1983-to-rs-18-000-in-2016-timeline-of-cpcs-decisions-11798187005398.html",
+      "date": "2026-12-25T08:45:59.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "bq7k8x",
+      "title": "Cabinet Approves 78 Days’ Productivity Linked Bonus for Railway Employees",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/cabinet-approves-78-days-productivity-linked-bonus-for-railway-employees/",
+      "date": "2026-12-25T05:09:32.000Z",
+      "official": true,
+      "tags": [
+        "Railways",
+        "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "2asoy6",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "source": "Adda247",
+      "url": "https://www.adda247.com/teaching-jobs-exam/super-tet-salary/",
+      "date": "2026-12-24T21:09:44.000Z",
+      "official": false,
+      "tags": [
+        "Pay"
+      ],
+      "speculative": false
+    },
     {
       "id": "1kzjwh4",
       "title": "Pr CCA Delhi Celebrates National Senior Citizens Day, Felicitates Super-Senior Pensioners",
@@ -235,6 +334,18 @@
       "speculative": true
     },
     {
+      "id": "1r7sq7l",
+      "title": "8th Pay Commission: From Level 1 to 18, how much can basic pay rise under 5 fitment factor scenarios?",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-from-level-1-to-18-how-much-can-basic-pay-rise-under-5-fitment-factor-scenarios/article-205322/",
+      "date": "2026-12-23T08:00:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
       "id": "1az8ykp",
       "title": "8th Pay Commission: When will salary hikes be implemented? Axis Bank Research explains",
       "source": "CNBC TV18",
@@ -284,6 +395,18 @@
       "tags": [
         "8th CPC",
         "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1i1g953",
+      "title": "8th Pay Commission Big Updates: Will Employees Get 21 Months Of Arrears Together? Check Axis Bank, Morgan Stanley And JPMorgan Estimates",
+      "source": "Jagran Josh",
+      "url": "https://www.jagranjosh.com/general-knowledge/8th-pay-commission-latest-updates-will-employees-get-21-months-of-arrears-together-check-axis-bank-morgan-stanley-and-jpmorgan-estimates-1820015150-1",
+      "date": "2026-12-23T05:27:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
       ],
       "speculative": true
     },
@@ -516,19 +639,6 @@
       "speculative": true
     },
     {
-      "id": "ywn45x",
-      "title": "8th Pay Commission: Axis Bank says 1.83 fitment factor to increase salary by 14.3%; implementation by October 2027",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-says-1-83-fitment-factor-to-increase-salary-by-14-3-implementation-by-october-2027-11797920674134.html",
-      "date": "2026-12-22T06:44:36.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
       "id": "5r45n4",
       "title": "8th Pay Commission: Railway body seeks pension revision for pre-2026 retirees",
       "source": "CNBC TV18",
@@ -643,118 +753,6 @@
         "CGHS"
       ],
       "speculative": false
-    },
-    {
-      "id": "1jvgsn9",
-      "title": "पेंशन और पेंशनभोगी कल्याण विभाग की 2026 की वर्षांत उपलब्धियाँ",
-      "summary": "पेंशन और पेंशनभोगी कल्याण विभाग ने 2026 में कई पहलें लागू की हैं, जिनका उद्देश्य पेंशनभोगियों के कल्याण को बेहतर बनाना, शिकायतों के निवारण की प्रक्रिया को सुव्यवस्थित करना और पेंशन प्रक्रियाओं में डिजिटलीकरण को बढ़ावा द…",
-      "source": "PIB",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352671",
-      "date": "2026-12-21T15:19:54.289Z",
-      "official": true,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1br179m",
-      "title": "8th Pay Commission may raise government salaries and pensions bill by 10%-20%, and the fiscal cost could",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-may-raise-government-salaries-and-pensions-bill-by-10-20-and-the-fiscal-cost-could-climb-to-1-of-gdp-morgan-stanley-expects-a-consumption-boost-saying-hikes-could-benefit-4-85-million-central-government-employees-and-6-87-million-pensioners/articleshow/136913783.cms",
-      "date": "2026-12-21T15:18:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "evcmfw",
-      "title": "What will change in the CGHS with the 8th Pay Commission? Essential information for employees",
-      "source": "Dailyhunt",
-      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/what+will+change+in+the+cghs+with+the+8th+pay+commission+essential+information+for+employees-newsid-n737405826",
-      "date": "2026-12-21T14:31:38.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "CGHS"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "a11agg",
-      "title": "Notional Increment: Six-Month Increment and VRS Cases Not Covered Under Existing Instructions, Clarifies DoPT",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/notional-increment-eligibility-six-months-increment.html",
-      "date": "2026-12-21T14:03:32.000Z",
-      "official": false,
-      "tags": [
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1fi4cda",
-      "title": "Notional Increment: Important DoPT Clarification Dec 2026",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/notional-increment-dopt-clarification-7-december-2026.html",
-      "date": "2026-12-21T13:27:52.000Z",
-      "official": false,
-      "tags": [
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "16gmpb5",
-      "title": "8th Pay Commission: Axis Bank Sees Fitment Factor Of 1.83, Payout Not Before Oct 2027",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670",
-      "date": "2026-12-21T12:20:51.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1bzop6u",
-      "title": "Budget 2027: Pension Income Under Pressure? What Retirees Want From Finance Minister",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-pension-income-under-pressure-what-retirees-want-from-the-finance-minister-12494195",
-      "date": "2026-12-21T12:04:09.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "13gcrsw",
-      "title": "Will the 8th Pay Commission have a major impact on CGHS? Essential information for central government employees..",
-      "source": "Dailyhunt",
-      "url": "https://m.dailyhunt.in/news/india/english/fashionnewsera-epaper-fasnewra/will+the+8th+pay+commission+have+a+major+impact+on+cghs+essential+information+for+central+government+employees-newsid-n737354101",
-      "date": "2026-12-21T07:39:49.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "CGHS"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "kmis9g",
-      "title": "8th Pay Commission news: Level 8 employees may get ₹30,000 HRA; check 4 fitment factor calculations",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-news-level-8-employees-may-get-30000-hra-check-4-fitment-factor-calculations/8th-pay-commission-can-level-8-employees-get-up-to-30000-in-hra/slideshow/136912434.cms",
-      "date": "2026-12-21T06:34:17.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
     }
   ]
 }
