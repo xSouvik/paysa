@@ -1,7 +1,21 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T13:46:18.750Z",
+  "updated": "2026-12-25T22:54:54.103Z",
   "items": [
+    {
+      "id": "1puzy3i",
+      "title": "BSNL and DoT Pensioners: OPS, CGHS, DA/DR & 15-Yr Rule",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/bsnl-and-dot-pensioners-no-2020-da.html",
+      "date": "2026-12-25T14:34:17.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pension",
+        "CGHS"
+      ],
+      "speculative": false
+    },
     {
       "id": "nqz12p",
       "title": "भारत ने पेंशन सुधारों में बड़ी छलांग लगाई; 'एक पेंशनर, एक पोर्टल' से कई पेंशन सेवाएं एक डिजिटल प्लेटफॉर्म के अंतर्गत आएंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
@@ -45,6 +59,18 @@
       "source": "Staff News",
       "url": "https://www.staffnews.in/2026/12/rajan-eye-care-cghs-chennai.html",
       "date": "2026-12-25T12:14:14.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "ftu9uk",
+      "title": "Relief for government employees: Treatment at CGHS-empanelled hospitals will now be available without any advance payment..",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/relief+for+government+employees+treatment+at+cghsempanelled+hospitals+will+now+be+available+without+any+advance+payment-newsid-n737743966",
+      "date": "2026-12-25T11:20:20.000Z",
       "official": false,
       "tags": [
         "CGHS"
@@ -727,30 +753,6 @@
       "tags": [
         "8th CPC",
         "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1h9uq8n",
-      "title": "Jitendra Singh calls for review of pension rules to reduce litigation, strengthen pensioners’ welfare",
-      "source": "DD News",
-      "url": "https://ddnews.gov.in/en/jitendra-singh-calls-for-review-of-pension-rules-to-reduce-litigation-strengthen-pensioners-welfare/",
-      "date": "2026-12-21T18:34:52.000Z",
-      "official": true,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "vt3lua",
-      "title": "MoS Health and Family Welfare Prataprao Jadhav inaugurates New CGHS Wellness Centre in Thane",
-      "source": "Press Information Bureau",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349415",
-      "date": "2026-12-21T17:42:19.000Z",
-      "official": true,
-      "tags": [
-        "CGHS"
       ],
       "speculative": false
     }
