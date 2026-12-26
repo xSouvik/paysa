@@ -1,7 +1,70 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T22:54:54.103Z",
+  "updated": "2026-12-26T05:52:38.289Z",
   "items": [
+    {
+      "id": "176k2fl",
+      "title": "BSNL, DoT pensioners: No DA arrears or shorter commutation period; check Centre's reply to 5 Lok Sabha questions",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/bsnl-dot-pensioners-no-da-arrears-or-shorter-commutation-period-check-centres-reply-to-5-lok-sabha-questions-11798260522937.html",
+      "date": "2026-12-26T05:38:21.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1vrk3b7",
+      "title": "Budget 2027: Five WhatsApp Myths About The 8th Pay Commission, Busted",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-five-whatsapp-myths-about-the-8th-pay-commission-busted-12508600",
+      "date": "2026-12-26T04:22:11.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1x7g8bv",
+      "title": "8th Pay Commission: DA merger vs separate payment? How two methods could change monthly salaries across pay levels 1-10",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-da-merger-vs-separate-payment-how-two-methods-could-change-monthly-salaries-across-pay-levels-110-11798254691994.html",
+      "date": "2026-12-26T04:18:15.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "r0fwqd",
+      "title": "One Pensioner, One Portal: 5 things pensioners should know about benefits and rollout",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/one-pensioner-one-portal-5-things-pensioners-should-know-about-benefits-and-rollout/article-205638/",
+      "date": "2026-12-26T04:01:17.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "cs06i1",
+      "title": "8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html",
+      "date": "2026-12-26T04:01:14.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
     {
       "id": "1puzy3i",
       "title": "BSNL and DoT Pensioners: OPS, CGHS, DA/DR & 15-Yr Rule",
@@ -437,32 +500,6 @@
       "speculative": true
     },
     {
-      "id": "5ymlal",
-      "title": "8th Pay Commission salary hike: Employees may get arrears in two parts, but not on allowances, says Axis Bank report",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-employees-may-get-arrears-in-two-parts-but-not-on-allowances-says-axis-bank-report-11798002229817.html",
-      "date": "2026-12-23T05:15:02.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1eudvt7",
-      "title": "8th Pay Commission salary hike impact may be delayed: Why India's consumption revival could gather pace only in 2028",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-impact-may-be-delayed-why-indias-consumption-revival-could-gather-pace-only-in-2028-11797991788602.html",
-      "date": "2026-12-23T03:13:50.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
       "id": "1e8256s",
       "title": "8th Pay Commission: Salary hikes may begin from October 2027; Axis Bank estimates 14.3% real pay increase",
       "source": "Upstox",
@@ -536,20 +573,6 @@
         "CGHS"
       ],
       "speculative": false
-    },
-    {
-      "id": "1n8rk7z",
-      "title": "8th Pay Commission may push Centre's salary and pension bill up 10-20%, costing up to 1% of GDP: Morgan Stanley",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-may-push-centres-salary-and-pension-bill-up-10-20-costing-up-to-1-of-gdp-morgan-stanley-11797949529647.html",
-      "date": "2026-12-22T15:18:48.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
     },
     {
       "id": "1kloj24",
@@ -718,19 +741,6 @@
       "speculative": false
     },
     {
-      "id": "gul4v",
-      "title": "8th Central Pay Commission: 18-month deadline, previous CPC timelines and 7 key things employees and pensioners should know",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-18-month-deadline-previous-cpc-timelines-and-7-key-things-employees-and-pensioners-should-know/article-205421/",
-      "date": "2026-12-22T03:34:54.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
       "id": "yxe1mt",
       "title": "8th Pay Commission: Will Employees Get Arrears On Allowances? Axis Bank Sees Rs 44,000-Crore Swing",
       "source": "NDTV Profit",
@@ -742,19 +752,6 @@
         "Pay"
       ],
       "speculative": true
-    },
-    {
-      "id": "1thpndl",
-      "title": "8th Pay Commission: Vikas Khemani Expects 20-30% Pay, Pension Hike To Fuel India's Consumption Cycle | Exclusive",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-vikas-khemani-expects-20-30-pay-pension-hike-to-fuel-indias-consumption-cycle-exclusive-government-centre-policy-economy-12496942",
-      "date": "2026-12-22T02:13:21.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
     }
   ]
 }
