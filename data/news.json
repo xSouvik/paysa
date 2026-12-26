@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T05:52:38.289Z",
+  "updated": "2026-12-26T13:01:43.091Z",
   "items": [
+    {
+      "id": "1acl518",
+      "title": "8th Pay Commission: How Much Will Your Salary Increase? Check Fitment Factor Calculations",
+      "source": "Dynamite News",
+      "url": "https://www.dynamitenews.com/national/8th-pay-commission-how-much-will-your-salary-increase-check-fitment-factor-calculations",
+      "date": "2026-12-26T10:32:52.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "urt3ca",
+      "title": "8th Pay Commission: Motilal Oswal estimates ₹2.8 lakh crore fiscal cost; Budget 2027 may offer clarity on pay revision",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-motilal-oswal-estimates-2-8-lakh-crore-fiscal-cost-budget-2027-may-offer-clarity-on-pay-revision-11798270513965.html",
+      "date": "2026-12-26T08:42:58.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1lwppa5",
+      "title": "Pension Reforms In India: What Should Retirees Do, And Are They Ready For A New Pension System?",
+      "source": "Odisha Bytes",
+      "url": "https://odishabytes.com/pension-reforms-in-india-what-should-retirees-do-and-are-they-ready-for-a-new-pension-system/",
+      "date": "2026-12-26T07:38:04.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
     {
       "id": "176k2fl",
       "title": "BSNL, DoT pensioners: No DA arrears or shorter commutation period; check Centre's reply to 5 Lok Sabha questions",
@@ -324,18 +361,6 @@
         "Pay"
       ],
       "speculative": false
-    },
-    {
-      "id": "12em1vb",
-      "title": "8th Pay Commission: Will Level 8 employees get up to ₹30,000 in HRA? Check expected rates",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-level-8-employees-get-up-to-30-000-in-hra-check-expected-rates-11798028580326.html",
-      "date": "2026-12-23T12:59:37.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
     },
     {
       "id": "1ik5gz3",
@@ -727,31 +752,6 @@
         "Railways"
       ],
       "speculative": false
-    },
-    {
-      "id": "1wtoup",
-      "title": "Aditya Birla Sun Life launches NPS Swasthya, offering health cover of up to ₹30 lakh for families",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/insurance/aditya-birla-sun-life-launches-nps-swasthya-offering-health-cover-of-up-to-30-lakh-for-families/article-205416/",
-      "date": "2026-12-22T04:39:01.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "yxe1mt",
-      "title": "8th Pay Commission: Will Employees Get Arrears On Allowances? Axis Bank Sees Rs 44,000-Crore Swing",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-will-employees-get-arrears-on-allowances-axis-bank-sees-rs-44-000-crore-swing-12496985",
-      "date": "2026-12-22T02:33:02.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
     }
   ]
 }
