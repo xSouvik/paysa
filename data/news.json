@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T13:01:43.091Z",
+  "updated": "2026-12-27T05:44:38.843Z",
   "items": [
+    {
+      "id": "pn9ppo",
+      "title": "Lok Sabha Question 924: Clear, Complete 8th CPC Guide",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/lok-sabha-question-924-8th-cpc.html",
+      "date": "2026-12-27T04:55:45.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1gea1e2",
+      "title": "Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/markets/8th-pay-commission-indian-real-estates-7-year-boom-has-more-room-to-run-jefferies-abhinav-sinha-opportunity-exclusive-real-estate-stocks-realty-sector-12516643",
+      "date": "2026-12-27T04:30:08.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "6dizb0",
+      "title": "8th Pay Commission: Check projected basic salary across Levels 1-18 under 5 fitment factor scenarios for govt staff",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-check-projected-basic-salary-across-levels-1-18-under-5-fitment-factor-scenarios-for-govt-staff-11798341965541.html",
+      "date": "2026-12-27T03:53:08.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "1acl518",
       "title": "8th Pay Commission: How Much Will Your Salary Increase? Check Fitment Factor Calculations",
@@ -281,18 +318,6 @@
       "source": "NDTV",
       "url": "https://www.ndtv.com/business-news/8th-pay-commission-could-push-housing-demand-up-20-heres-how-12508169",
       "date": "2026-12-24T10:08:22.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "c3or93",
-      "title": "8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4L Cr cost",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factor-analysis-axis-bank-estimates-3-8-lakh-crore-payout-motilal-oswal-sees-2-4l-cr-cost-11798087935859.html",
-      "date": "2026-12-24T06:05:11.000Z",
       "official": false,
       "tags": [
         "8th CPC"
@@ -725,33 +750,6 @@
         "Railways"
       ],
       "speculative": true
-    },
-    {
-      "id": "1u4lp61",
-      "title": "8th Pay Commission: No Salary Hike Before October 2027? What Axis Bank Estimates",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/8th-pay-commission-no-salary-hike-before-october-2027-what-axis-bank-estimates-12497451",
-      "date": "2026-12-22T05:17:22.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "p38u6t",
-      "title": "8th Pay Commission: Why Railway Pensioners Want Pre-2026 Retirees Included In Terms Of Reference",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-why-railway-pensioners-want-pre-2026-retirees-included-in-terms-of-reference-12497443",
-      "date": "2026-12-22T05:14:14.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Railways"
-      ],
-      "speculative": false
     }
   ]
 }
