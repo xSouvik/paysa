@@ -1,7 +1,33 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T05:44:38.843Z",
+  "updated": "2026-12-27T13:15:56.303Z",
   "items": [
+    {
+      "id": "813pyr",
+      "title": "8th Pay Commission expected salary hike: Vikas Khemani sees 20-30% increase in packages of Central government employees",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-expected-salary-hike-vikas-khemani-sees-20-30-increase-in-packages-of-central-government-employees-11798367332530.html",
+      "date": "2026-12-27T10:37:04.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "krafz4",
+      "title": "8th Pay Commission salary: How ₹35,000 basic pay could rise to ₹1.34 lakh under different fitment factor scenarios",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-how-35-000-basic-pay-could-rise-to-1-34-lakh-under-different-fitment-factor-scenarios-11798360784458.html",
+      "date": "2026-12-27T09:26:09.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "pn9ppo",
       "title": "Lok Sabha Question 924: Clear, Complete 8th CPC Guide",
@@ -127,19 +153,6 @@
       "speculative": false
     },
     {
-      "id": "cs06i1",
-      "title": "8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html",
-      "date": "2026-12-26T04:01:14.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
       "id": "1puzy3i",
       "title": "BSNL and DoT Pensioners: OPS, CGHS, DA/DR & 15-Yr Rule",
       "source": "Staff News",
@@ -225,19 +238,6 @@
         "8th CPC"
       ],
       "speculative": true
-    },
-    {
-      "id": "1rfpgnz",
-      "title": "8th Pay Commission salary hike: From ₹750 basic pay in 1983 to ₹18,000 in 2016 - Timeline of CPCs decisions",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-from-rs-750-basic-pay-in-1983-to-rs-18-000-in-2016-timeline-of-cpcs-decisions-11798187005398.html",
-      "date": "2026-12-25T08:45:59.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
     },
     {
       "id": "bq7k8x",
@@ -600,6 +600,18 @@
       "speculative": false
     },
     {
+      "id": "1vzliky",
+      "title": "Satya Kumar Seeks AYUSH Units at CGHS Centres in Vijayawada, Guntur",
+      "source": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/satya-kumar-seeks-ayush-units-at-cghs-centres-in-vijayawada-guntur-2016531",
+      "date": "2026-12-22T17:15:01.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": true
+    },
+    {
       "id": "ujyppw",
       "title": "Central Government Employees News: DA Rises to 63% as 8th Pay Commission Wait Deepens — What Has Still Not Been Announced",
       "source": "The Union Star",
@@ -729,20 +741,6 @@
       "source": "Upstox",
       "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-69-lakh-pensioners-in-focus-as-railway-body-seeks-clarity-on-pre-2026-pension-revision/article-205441/",
       "date": "2026-12-22T07:01:25.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Railways"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "5r45n4",
-      "title": "8th Pay Commission: Railway body seeks pension revision for pre-2026 retirees",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-indian-railway-body-seeks-pension-revision-pre-2026-retirees-20058712.htm",
-      "date": "2026-12-22T06:08:25.000Z",
       "official": false,
       "tags": [
         "8th CPC",
