@@ -1,7 +1,417 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T06:32:01.528Z",
+  "updated": "2026-12-28T22:27:47.244Z",
   "items": [
+    {
+      "id": "rf3qqr",
+      "title": "8th Pay Commission Pension: Government Reply in Lok Sabha",
+      "source": "theopenpress.in",
+      "url": "https://theopenpress.in/article/8th-pay-commission-pension",
+      "date": "2026-12-28T21:05:39.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1es65et",
+      "title": "No proposal to restore Old Pension Scheme for central government employees, Centre tells Parliament",
+      "source": "ET Now",
+      "url": "https://www.etnownews.com/news/no-proposal-to-restore-old-pension-scheme-for-central-government-employees-centre-tells-parliament-article-156735216",
+      "date": "2026-12-28T18:28:59.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "oxvs0k",
+      "title": "8th Pay Commission: Centre clarifies whether pensioners will get revised pension; here's what retirees should know",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-centre-clarifies-whether-pensioners-will-get-revised-pension-heres-what-retirees-should-know-11798479512640.html",
+      "date": "2026-12-28T18:10:20.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "vtmrjb",
+      "title": "Retail inflation may push central government DA to 68% by January 2027",
+      "source": "FlipItMoney",
+      "url": "https://flipit.money/flips/retail-inflation-may-push-central-government-da-to-68-by-january-2027",
+      "date": "2026-12-28T16:24:43.000Z",
+      "official": false,
+      "tags": [
+        "DA"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "ptheur",
+      "title": "Old Pension Scheme: Will Centre restore OPS for government employees? Govt replies in Lok Sabha",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/upstox-epaper-upstox/old+pension+scheme+will+centre+restore+ops+for+government+employees+govt+replies+in+lok+sabha-newsid-n737978060",
+      "date": "2026-12-28T16:09:51.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "15imdho",
+      "title": "Budget 2027 Won't Settle It, This Number Will: How Much Rs 50,000 Basic Could Rise Under 8th Pay Commission",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-rs-50-000-basic-today-rs-91-500-or-rs-1-25-lakh-tomorrow-the-one-number-that-decides-your-8th-pay-commission-salary-12521898",
+      "date": "2026-12-28T15:51:08.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "7i0gjw",
+      "title": "Government Rules Out Restoration of Old Pension Scheme for Central Government Employees",
+      "source": "Thekanal",
+      "url": "https://thekanal.in/en-IN/details/government-rules-out-restoration-of-old-pension-scheme-for-central-government-employees-17518",
+      "date": "2026-12-28T14:25:07.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1f48wx4",
+      "title": "RBI Digital Rupee, Insurance FDI, & Pension Scheme Updates",
+      "source": "Rediff Money",
+      "url": "https://money.rediff.com/news/market/rbi-digital-rupee-insurance-fdi-pension-scheme-updates/60969820261228",
+      "date": "2026-12-28T13:55:24.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1ee3goq",
+      "title": "68% DA from January 2027? How retail inflation numbers drive salary hikes for central government staff",
+      "source": "Moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/68-da-from-january-2027-how-retail-inflation-numbers-drive-salary-hikes-for-central-government-staff-14112620.html",
+      "date": "2026-12-28T13:55:00.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "18ew96f",
+      "title": "No OPS Revival Plan for Central Employees, Govt Clarifies",
+      "source": "India Business Trade",
+      "url": "https://indiabusinesstrade.in/no-ops-revival-plan-for-central-employees-govt-clarifies.htm",
+      "date": "2026-12-28T13:53:52.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "15tawy8",
+      "title": "8th Pay Commission salary hike impact: EY says 50 bps rise in revenue expenditure may derail 4% fiscal deficit target",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-impact-ey-says-50-bps-rise-in-revenue-expenditure-may-derail-4-fiscal-deficit-target-11798464155651.html",
+      "date": "2026-12-28T13:33:08.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "k1ior5",
+      "title": "Has 8th Pay Commission excluded pensioners from its ambit? Finance Ministry discloses this in Parliament",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/has-8th-pay-commission-excluded-pensioners-from-its-ambit-finance-ministry-discloses-this-in-parliament/articleshow/137111264.cms",
+      "date": "2026-12-28T13:04:16.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "rx011s",
+      "title": "‘One Pensioner, One Portal’: How govt wants to bring pension services under one digital platform; who will",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/one-pensioner-one-portal-how-govt-wants-to-bring-pension-services-under-one-digital-platform-who-will-benefit/articleshow/137110337.cms",
+      "date": "2026-12-28T12:43:38.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1sgnki2",
+      "title": "Railway employees to observe nationwide protest week from January 4",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/railway-employees-to-observe-nationwide-protest-week-from-january-4/article71864801.ece",
+      "date": "2026-12-28T12:25:00.000Z",
+      "official": false,
+      "tags": [
+        "Railways"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "3gn8wz",
+      "title": "No Proposal To Restore Old Pension Scheme For Central Govt Employees: Centre",
+      "source": "Times Now",
+      "url": "https://www.timesnownews.com/business-economy/economy/no-proposal-to-restore-old-pension-scheme-for-central-govt-employees-centre-article-156734000",
+      "date": "2026-12-28T11:37:30.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1s7ws1h",
+      "title": "Centre Rules Out Restoration of Old Pension Scheme",
+      "source": "Legend Officers",
+      "url": "https://legendofficers.com/centre-no-proposal-restore-old-pension-scheme/",
+      "date": "2026-12-28T11:31:37.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "ixk0d1",
+      "title": "Government rules out Old Pension Scheme comeback for central employees",
+      "source": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/india/government-rules-out-old-pension-scheme-comeback-for-central-employees/tldr",
+      "date": "2026-12-28T11:29:31.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "19wjqoo",
+      "title": "No proposal to restore Old Pension Scheme for central government employees, govt informs Parliament",
+      "source": "Moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/economy/no-proposal-to-restore-old-pension-scheme-for-central-government-employees-govt-informs-parliament-14112553.html",
+      "date": "2026-12-28T11:16:37.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "kisvr8",
+      "title": "8th CPC Pensioners: Govt Reply in LS Q.924 & NPS Data",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/8th-cpc-pensioners-ls-q924-reply.html",
+      "date": "2026-12-28T11:12:37.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1eard8t",
+      "title": "8th Pay Commission: Pension included in panel's mandate; Govt replies in Lok Sabha",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-pension-included-in-panel-s-mandate-govt-replies-in-lok-sabha/article-205701/",
+      "date": "2026-12-28T10:10:42.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "q05vmu",
+      "title": "OPS Restoration: Centre says no proposal to bring back old pension for central employees",
+      "source": "Zee Business",
+      "url": "https://www.zeebiz.com/personal-finance/news-ops-restoration-centre-says-no-proposal-to-bring-back-old-pension-for-central-employees-407752",
+      "date": "2026-12-28T10:06:09.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "o049vc",
+      "title": "8th Pay Commission: How 25% payout hike for 3.1 crore employees and pensioners can impact government expen",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-latest-news-how-25-payout-hike-for-3-1-crore-employees-and-pensioners-can-impact-government-expenditure-360-one-report-reveals/articleshow/137105818.cms",
+      "date": "2026-12-28T10:02:59.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "13ja1ab",
+      "title": "OPS comeback: Will govt restore the Old Pension Scheme? Here's its reply",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/amp/business/story/old-pension-scheme-restoration-ruled-out-nps-corpus-transfer-states-govt-reply-3070058-2026-12-28",
+      "date": "2026-12-28T09:59:42.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "n38y8o",
+      "title": "8th Pay Commission: Are pensioners excluded? Centre clarifies position in Lok Sabha",
+      "source": "The Financial Express",
+      "url": "https://www.financialexpress.com/money/8th-pay-commission-are-pensioners-excluded-centre-clarifies-position-in-lok-sabha-4420762/",
+      "date": "2026-12-28T09:58:26.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "17ua0ds",
+      "title": "Will OPS return? Centre's Lok Sabha reply deals blow to pension hopes",
+      "source": "Mathrubhumi English",
+      "url": "https://english.mathrubhumi.com/news/india/old-pension-scheme-centre-says-no-plan-to-restore-ops-for-government-employees-uwoy45uj",
+      "date": "2026-12-28T09:56:49.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1u60hg1",
+      "title": "OPS: Will the Old Pension Scheme be restored? Government clarifies in Parliament.",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/ops+will+the+old+pension+scheme+be+restored+government+clarifies+in+parliament-newsid-n737965313?listname=topicsList&topic=for%20you&index=0&topicIndex=0&mode=pwa&action=click",
+      "date": "2026-12-28T09:09:20.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "ptwc36",
+      "title": "Centre Rules Out Restoration of Old Pension Scheme for Government Staff",
+      "source": "Asianet Newsable",
+      "url": "https://newsable.asianetnews.com/business/centre-rules-out-restoration-of-old-pension-scheme-for-government-staff-articleshow-78qq2hw",
+      "date": "2026-12-28T09:00:06.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "myf94b",
+      "title": "OPS for central staff: why the Centre has ruled out a return",
+      "source": "DNP India",
+      "url": "https://www.dnpindia.in/business/centre-ops-central-government-employees/626127/",
+      "date": "2026-12-28T08:52:05.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1g50z38",
+      "title": "No proposal to restore Old Pension Scheme for central govt employees: MoS Finance Pankaj Chaudhary",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/business/no-proposal-to-restore-old-pension-scheme-for-central-govt-employees-mos-finance-pankaj-chaudhary/",
+      "date": "2026-12-28T08:37:44.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1o2acx0",
+      "title": "Retiring Just A Day Before Your Salary Hike? You May Still Get A Higher Pension",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/personal-finance/retiring-a-day-before-your-annual-increment-government-clarifies-notional-increment-benefit-for-pension-calculation-12519859",
+      "date": "2026-12-28T06:52:50.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1dbmf8e",
+      "title": "8th Pay Commission: 31 million beneficiaries, ₹4.5 trillion impact, what 360 ONE's estimate reveals",
+      "source": "Business Upturn",
+      "url": "https://www.businessupturn.com/nation/8th-pay-commission-31-million-beneficiaries-rs4-5-trillion-impact-what-360-ones-estimate-reveals/",
+      "date": "2026-12-28T06:05:19.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "14vfknh",
+      "title": "8th Pay Commission: 360 ONE Asset estimates how much salary and pension payouts could rise",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-360-one-asset-how-much-salary-pension-payouts-could-rise-20061368.htm",
+      "date": "2026-12-28T05:37:40.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "xmo3jg",
+      "title": "8th Pay Commission: What is the latest update on salary and pension hikes? Understand it in these 5 points..",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/8th+pay+commission+what+is+the+latest+update+on+salary+and+pension+hikes+understand+it+in+these+5+points-newsid-n737938221",
+      "date": "2026-12-28T05:14:49.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "1xdr242",
       "title": "8th Pay Commission: Will pensioners get same benefits as previous Pay Commissions? Govt to reply in Lok Sabha today",
@@ -14,6 +424,30 @@
         "Pension"
       ],
       "speculative": true
+    },
+    {
+      "id": "1mknuvf",
+      "title": "8th Pay Commission: 8th CPC can be meaningful boost for consumption in India, claims Mirae Asset Sharekhan",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-latest-news-8th-cpc-can-be-meaningful-boost-for-consumption-in-india-claims-mirae-asset-sharekhan-report/articleshow/137076787.cms",
+      "date": "2026-12-28T02:30:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "2ost5z",
+      "title": "CGHS Ahmedabad: Clear Complete HCG Hospitals Order 1941",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/cghs-ahmedabad-hcg-hospitals.html",
+      "date": "2026-12-28T00:05:58.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
     },
     {
       "id": "813pyr",
@@ -116,19 +550,6 @@
       "speculative": true
     },
     {
-      "id": "176k2fl",
-      "title": "BSNL, DoT pensioners: No DA arrears or shorter commutation period; check Centre's reply to 5 Lok Sabha questions",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/bsnl-dot-pensioners-no-da-arrears-or-shorter-commutation-period-check-centres-reply-to-5-lok-sabha-questions-11798260522937.html",
-      "date": "2026-12-26T05:38:21.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
       "id": "1vrk3b7",
       "title": "Budget 2027: Five WhatsApp Myths About The 8th Pay Commission, Busted",
       "source": "NDTV Profit",
@@ -139,19 +560,6 @@
         "8th CPC"
       ],
       "speculative": false
-    },
-    {
-      "id": "1x7g8bv",
-      "title": "8th Pay Commission: DA merger vs separate payment? How two methods could change monthly salaries across pay levels 1-10",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-da-merger-vs-separate-payment-how-two-methods-could-change-monthly-salaries-across-pay-levels-110-11798254691994.html",
-      "date": "2026-12-26T04:18:15.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC"
-      ],
-      "speculative": true
     },
     {
       "id": "r0fwqd",
@@ -335,416 +743,6 @@
       "official": false,
       "tags": [
         "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "153qhsu",
-      "title": "8th Pay Commission Could Push Housing Demand Up 20%. Here's How",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/8th-pay-commission-could-push-housing-demand-up-20-heres-how-12508169",
-      "date": "2026-12-24T10:08:22.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1pkolbd",
-      "title": "8th Pay Commission: Just 5% Of Government Staff Buying Homes May Lift Demand 20%, Says Jefferies | Exclusive",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-just-5-of-government-staff-buying-homes-may-lift-demand-20-says-jefferies-exclusive-employees-real-estate-stocks-realty-sector-12506649",
-      "date": "2026-12-24T04:01:37.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "6v30te",
-      "title": "8th Pay Commission: Will central govt employees and pensioners get salary arrears in two instalments? What Axis Bank estimates",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-will-central-govt-employees-and-pensioners-get-salary-arrears-in-two-instalments-what-axis-bank-estimates/article-205564/",
-      "date": "2026-12-24T02:24:29.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1pe63h1",
-      "title": "CGHS Emergency Treatment: Credit Rules & OM 22.12.2026",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/cghs-emergency-treatment-2026.html",
-      "date": "2026-12-24T01:50:10.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "e465dl",
-      "title": "DA Jan 2027: Index Needed for 68%, Risk of 67% Explained",
-      "source": "PSU Connect",
-      "url": "https://www.psuconnect.in/news/da-jan-2027-index-needed-for-68-risk-of-67-explained",
-      "date": "2026-12-23T19:57:00.000Z",
-      "official": false,
-      "tags": [
-        "DA"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "18evim5",
-      "title": "8th CPC Allowance Arrears: What Axis Bank’s ₹44,000 Crore Scenario Assumes",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/8th-cpc-allowance-arrears-axis-bank.html",
-      "date": "2026-12-23T13:01:11.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1ik5gz3",
-      "title": "Central government employees can now apply for CGHS cards through e-HRMS 2.0 portal - CNBC TV18",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/posts/cnbc-tv18_central-government-employees-can-now-apply-activity-7541478910996307968-5JRl",
-      "date": "2026-12-23T12:24:46.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "16exxm8",
-      "title": "2,306 long-pending pension grievances redressed under Special Campaign 3",
-      "source": "DD News",
-      "url": "https://ddnews.gov.in/en/2306-long-pending-pension-grievances-redressed-under-special-campaign-3/",
-      "date": "2026-12-23T12:23:19.000Z",
-      "official": true,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1kg7sku",
-      "title": "CGHS card new rules: 5-year validity, easier online application for central govt employees",
-      "source": "The Financial Express",
-      "url": "https://www.financialexpress.com/money/cghs-card-new-rules-5-year-validity-easier-online-application-for-central-govt-employees-4417792/",
-      "date": "2026-12-23T12:04:58.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "ijbu4u",
-      "title": "Central government employees can now apply for CGHS cards through e-HRMS 2.0 portal",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/cghs-card-through-e-hrms-2-0-new-online-application-facility-for-central-government-employees-explained-20059698.htm",
-      "date": "2026-12-23T11:42:15.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "13iunxv",
-      "title": "8th Pay Commission: Will Employees Get Full Arrears? Here's What We Know",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/8th-pay-commission-will-employees-get-full-arrears-heres-what-we-know-12503629",
-      "date": "2026-12-23T09:43:22.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "fpq4mw",
-      "title": "New CGHS card application facility: Central government employees can now also apply through e-HRMS 2.0 por",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/new-cghs-card-application-facility-central-government-employees-can-now-also-apply-through-e-hrms-2-0-portal/articleshow/136976227.cms",
-      "date": "2026-12-23T09:02:39.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "15v2ag",
-      "title": "8th Pay Commission: What salary hike can central government employees expect?",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/8th-pay-commission-salary-hike-central-govt-employees-14-to-37-percent-axis-bank-estimate-3067324-2026-12-23",
-      "date": "2026-12-23T08:45:10.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1r7sq7l",
-      "title": "8th Pay Commission: From Level 1 to 18, how much can basic pay rise under 5 fitment factor scenarios?",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-from-level-1-to-18-how-much-can-basic-pay-rise-under-5-fitment-factor-scenarios/article-205322/",
-      "date": "2026-12-23T08:00:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1az8ykp",
-      "title": "8th Pay Commission: When will salary hikes be implemented? Axis Bank Research explains",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-when-will-salary-hikes-be-implemented-axis-bank-tells-20059474.htm",
-      "date": "2026-12-23T07:24:29.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1lbvs57",
-      "title": "8th Pay Commission: Will 69 Lakh Pensioners Get A Salary Hike-Like Benefit? Big Demand Before Centre",
-      "source": "News18",
-      "url": "https://www.news18.com/photogallery/business/savings-and-investments/8th-pay-commission-will-69-lakh-pensioners-get-a-salary-hike-like-benefit-big-demand-before-centre-shil-ws-l-10479730.html",
-      "date": "2026-12-23T06:34:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "hv5s9b",
-      "title": "8th Pay Commission: Salary hike, arrears may lift demand for autos, housing and consumer durables till...",
-      "source": "Moneycontrol.com",
-      "url": "https://www.moneycontrol.com/news/business/personal-finance/8th-pay-commission-salary-hike-arrears-may-lift-demand-for-autos-housing-and-consumer-durables-till-2028-says-mirae-asset-14109953.html",
-      "date": "2026-12-23T05:38:41.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "y7qh1u",
-      "title": "8th Pay Commission: Salary Hike Up to 37.5%? Axis Bank Reveals 3 Fitment Factor Estimates",
-      "source": "Dynamite News",
-      "url": "https://www.dynamitenews.com/business/8th-pay-commission-salary-hike-fitment-factor-axis-bank-estimates-2027",
-      "date": "2026-12-23T05:29:22.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1i1g953",
-      "title": "8th Pay Commission Big Updates: Will Employees Get 21 Months Of Arrears Together? Check Axis Bank, Morgan Stanley And JPMorgan Estimates",
-      "source": "Jagran Josh",
-      "url": "https://www.jagranjosh.com/general-knowledge/8th-pay-commission-latest-updates-will-employees-get-21-months-of-arrears-together-check-axis-bank-morgan-stanley-and-jpmorgan-estimates-1820015150-1",
-      "date": "2026-12-23T05:27:11.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1e8256s",
-      "title": "8th Pay Commission: Salary hikes may begin from October 2027; Axis Bank estimates 14.3% real pay increase",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-salary-hikes-may-begin-from-october-2027-axis-bank-estimates-14-3-real-pay-increase/article-205483/",
-      "date": "2026-12-23T01:53:40.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "g60i6f",
-      "title": "MP Anurag Sharma raises Himachals CGHS centre issue in Rajya Sabha",
-      "source": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/himachal/mp-sharma-raises-himachals-cghs-centre-issue-in-rajya-sabha/",
-      "date": "2026-12-22T19:32:23.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1h7r27u",
-      "title": "MP Sharma raises Himachals CGHS centre issue in Rajya Sabha",
-      "source": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/himachal/mp-sharma-raises-himachals-cghs-centre-issue-in-rajya-sabha/amp/?utm=relatedarticles",
-      "date": "2026-12-22T19:32:23.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1veb326",
-      "title": "Big news for central government employees and pensioners: Centre considering CGHS changes",
-      "source": "India.com",
-      "url": "https://www.india.com/business/big-news-for-central-government-employees-and-pensioners-centre-considering-cghs-changes-8555881/",
-      "date": "2026-12-22T17:46:52.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1vzliky",
-      "title": "Satya Kumar Seeks AYUSH Units at CGHS Centres in Vijayawada, Guntur",
-      "source": "Deccan Chronicle",
-      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/satya-kumar-seeks-ayush-units-at-cghs-centres-in-vijayawada-guntur-2016531",
-      "date": "2026-12-22T17:15:01.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "ujyppw",
-      "title": "Central Government Employees News: DA Rises to 63% as 8th Pay Commission Wait Deepens — What Has Still Not Been Announced",
-      "source": "The Union Star",
-      "url": "https://www.theunionstar.com/central-government-employees-news-da-rises-to-63-as-8th-pay-commission-wait-deepens-what-has-still-not-been-announced/",
-      "date": "2026-12-22T16:44:22.000Z",
-      "official": false,
-      "tags": [
-        "DA",
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "vv9crf",
-      "title": "CGHS Card through e-HRMS 2.0: New Paperless Facility",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/cghs-card-through-e-hrms-2-0.html",
-      "date": "2026-12-22T15:23:40.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1kloj24",
-      "title": "Changes Coming to CGHS for Central Employees and Pensioners",
-      "source": "Udaipur Kiran",
-      "url": "https://udaipurkiran.com/changes-coming-to-cghs-for-central-employees-and-pensioners/",
-      "date": "2026-12-22T14:51:57.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "it3qvp",
-      "title": "Centre Mulls Policy Changes To Improve CGHS Benefits",
-      "source": "Deccan Chronicle",
-      "url": "https://www.deccanchronicle.com/nation/centre-mulls-policy-changes-to-improve-cghs-benefits-2016444",
-      "date": "2026-12-22T12:39:32.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "nx1o0v",
-      "title": "CGHS Policy Changes Under Review, Says JP Nadda",
-      "source": "TechnoSports Media Group",
-      "url": "https://technosports.co.in/cghs-policy-changes-nadda-rajya-sabha-december-22-2026/",
-      "date": "2026-12-22T11:07:41.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "flgmob",
-      "title": "Govt mulling policy changes in CGHS: Nadda",
-      "source": "ET HealthWorld",
-      "url": "https://health.economictimes.indiatimes.com/news/policy/govt-mulling-policy-changes-in-cghs-nadda/136948594",
-      "date": "2026-12-22T10:49:51.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "11no3s1",
-      "title": "Centre mulling policy changes in CGHS to improve benefits, facilities: Health Minister JP Nadda",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/centre-mulling-policy-changes-in-cghs-to-improve-benefits-facilities-health-minister-jp-nadda/articleshow/136946983.cms",
-      "date": "2026-12-22T09:58:56.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "qvxr99",
-      "title": "Govt mulling policy changes in CGHS: Union Health Minister J P Nadda",
-      "source": "The Hans India",
-      "url": "https://www.thehansindia.com/news/cities/new-delhi/govt-mulling-policy-changes-in-cghs-union-health-minister-j-p-nadda-1154453",
-      "date": "2026-12-22T09:40:25.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "re3bwy",
-      "title": "8th Pay Commission salary hike not before this date? Check what Axis Bank says on fitment factor, arrears...",
-      "source": "Moneycontrol.com",
-      "url": "https://www.moneycontrol.com/news/business/8th-pay-commission-salary-hike-not-before-this-date-check-what-axis-bank-says-on-fitment-factor-arrears-and-more-14109330.html",
-      "date": "2026-12-22T08:46:14.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
       ],
       "speculative": true
     }
