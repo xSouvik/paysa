@@ -1,7 +1,20 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T13:15:56.303Z",
+  "updated": "2026-12-28T06:32:01.528Z",
   "items": [
+    {
+      "id": "1xdr242",
+      "title": "8th Pay Commission: Will pensioners get same benefits as previous Pay Commissions? Govt to reply in Lok Sabha today",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-will-pensioners-get-same-benefits-as-previous-pay-commissions-govt-to-reply-in-lok-sabha-today/article-205663/",
+      "date": "2026-12-28T04:12:17.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
     {
       "id": "813pyr",
       "title": "8th Pay Commission expected salary hike: Vikas Khemani sees 20-30% increase in packages of Central government employees",
@@ -238,6 +251,19 @@
         "8th CPC"
       ],
       "speculative": true
+    },
+    {
+      "id": "1mbex5",
+      "title": "10 financial changes in December 2026: New bank charges, SEBI Rules, NPS and income tax deadlines",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/10-financial-changes-in-december-2026-new-bank-charges-sebi-rules-nps-and-income-tax-deadlines/article-204154/",
+      "date": "2026-12-25T08:00:00.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Tax"
+      ],
+      "speculative": false
     },
     {
       "id": "bq7k8x",
@@ -719,33 +745,6 @@
       "tags": [
         "8th CPC",
         "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "xm3vl0",
-      "title": "8th Pay Commission: Pensioners Seek Clarity On Benefits For Employees Retired Before January 2026",
-      "source": "Outlook Money",
-      "url": "https://www.outlookmoney.com/news/8th-pay-commission-pensioners-seek-clarity-on-benefits-for-employees-retired-before-january-2026",
-      "date": "2026-12-22T07:06:14.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "5kdn4s",
-      "title": "8th Pay Commission: 69 lakh pensioners in focus as Railway Body seeks clarity on pre-2026 pension revision",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-69-lakh-pensioners-in-focus-as-railway-body-seeks-clarity-on-pre-2026-pension-revision/article-205441/",
-      "date": "2026-12-22T07:01:25.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Railways"
       ],
       "speculative": true
     }
