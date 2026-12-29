@@ -1,7 +1,144 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T07:06:13.274Z",
+  "updated": "2026-12-29T19:57:23.524Z",
   "items": [
+    {
+      "id": "3oi4nw",
+      "title": "अटल पेंशन योजना ने 10 करोड़ से अधिक कुल नामांकन के साथ एक ऐतिहासिक मील का पत्थर हासिल किया",
+      "summary": "भारत सरकार की एक प्रमुख सामाजिक सुरक्षा योजना, 'अटल पेंशन योजना' (एपीवाई) - जिसका संचालन पेंशन निधि विनियामक और विकास प्राधिकरण (पीएफआरडीए) की ओर से किया जाता है - ने 16 दिसंबर 2026 तक कुल 10 करोड़ से अधिक नामांकन हासिल…",
+      "source": "PIB",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356779",
+      "date": "2026-12-29T19:57:20.658Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1bn4713",
+      "title": "Centre announces ‘One Pensioner, One Portal’ scheme to integrate pension services across departments",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/centre-announces-one-pensioner-one-portal-scheme-to-integrate-pension-services-across-departments/",
+      "date": "2026-12-29T15:29:03.000Z",
+      "official": true,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1cz9e85",
+      "title": "Dearness allowance and dearness relief every 3 months instead of 6? What Government told Rajya Sabha on DA, DR",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/upstox-epaper-upstox/dearness+allowance+and+dearness+relief+every+3+months+instead+of+6+what+government+told+rajya+sabha+on+da+dr-newsid-n738070770",
+      "date": "2026-12-29T14:11:07.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "15s9hp6",
+      "title": "Budget 2027: 8th Pay Commission And Your Home Loan. Should Central Employees Wait Before Buying?",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/budget-2027-8th-pay-commission-and-your-home-loan-should-central-employees-wait-before-buying-12526262",
+      "date": "2026-12-29T12:27:13.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "f5n4zu",
+      "title": "Old Pension Scheme comeback? Centre clears stand on OPS restoration and NPS money",
+      "source": "The Financial Express",
+      "url": "https://www.financialexpress.com/money/old-pension-scheme-comeback-centre-clears-stand-on-ops-restoration-and-nps-money-4421443/",
+      "date": "2026-12-29T12:00:59.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "16ordn8",
+      "title": "DA, DR hike every 3 months? Centre rules out change for employees, pensioners",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/amp/business/personal-finance/story/da-dr-hike-every-3-months-centre-rules-out-change-for-employees-pensioners-dearness-allowance-dearness-relief-3070846-2026-12-29",
+      "date": "2026-12-29T11:25:06.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "n34ej7",
+      "title": "DA Hike Every Three Months For Employees? Govt Says No, Cites Pay Commission Recommendations",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/personal-finance/da-hike-every-three-months-for-employees-govt-says-no-cites-pay-commission-recommendations-12526138",
+      "date": "2026-12-29T11:12:59.000Z",
+      "official": false,
+      "tags": [
+        "DA"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1q04fg",
+      "title": "5 bank KYC facilities senior citizens and pensioners should know: What Government told Parliament",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/5-bank-kyc-facilities-senior-citizens-and-pensioners-should-know-what-government-told-parliament/article-205764/",
+      "date": "2026-12-29T10:13:30.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1twl1dd",
+      "title": "8th Pay Commission: Will 63% DA be merged into basic pay and reset to zero, or continue separately? Motil",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-will-63-da-be-merged-into-basic-pay-and-reset-to-zero-or-continue-separately-motilal-oswal-estimates-show-how-the-choice-could-change-the-governments-annual-salary-bill-and-the-consumption-boost-for-government-employees/articleshow/137131085.cms",
+      "date": "2026-12-29T08:40:00.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "adle2w",
+      "title": "No return of Old Pension Scheme for central govt staff, Centre confirms",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/no-return-of-old-pension-scheme-for-central-govt-staff-centre-confirms-126122900496_1.html",
+      "date": "2026-12-29T08:32:32.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "i2upt8",
+      "title": "DA Hike: DA could reach 68 percent by January 2027; find out how much your salary will increase..",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/da+hike+da+could+reach+68+percent+by+january+2027+find+out+how+much+your+salary+will+increase-newsid-n738040352",
+      "date": "2026-12-29T07:20:42.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "jt62mt",
       "title": "8th Pay Commission fitment factor: Level 10 employees may get ₹35,000 HRA; check calculations",
@@ -13,6 +150,18 @@
         "8th CPC"
       ],
       "speculative": true
+    },
+    {
+      "id": "1l3nggh",
+      "title": "Old Pension Scheme: Government Says No Proposal Under Consideration To Restore OPS",
+      "source": "Outlook Money",
+      "url": "https://www.outlookmoney.com/retirement/old-pension-scheme-government-says-no-proposal-under-consideration-to-restore-ops",
+      "date": "2026-12-29T06:58:37.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
     },
     {
       "id": "11wo4tg",
@@ -38,6 +187,20 @@
         "Pension"
       ],
       "speculative": false
+    },
+    {
+      "id": "1yunkhc",
+      "title": "8th Pay Commission: EY explains how salary and pension revisions could raise Centre’s spending",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-ey-how-salary-pension-revisions-could-raise-centre-spending-20062003.htm",
+      "date": "2026-12-29T06:08:57.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
     },
     {
       "id": "1py7ebt",
@@ -161,6 +324,18 @@
       "official": false,
       "tags": [
         "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "egcv66",
+      "title": "‘One Pensioner, One Portal’ integrates pension | Akashvani News",
+      "source": "News On AIR",
+      "url": "https://newsonair.gov.in/one-pensioner-one-portal-integrates-pension-related-services-on-unified-digital-platform-says-union-minister-jitendra-singh/",
+      "date": "2026-12-28T19:58:04.000Z",
+      "official": true,
+      "tags": [
         "Pension"
       ],
       "speculative": false
@@ -535,6 +710,19 @@
       "speculative": false
     },
     {
+      "id": "76d1cd",
+      "title": "8th Pay Commission: Pensions are in its remit, but will those who retired before 2026 get a hike?",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/personal-finance/story/8th-pay-commission-pensions-are-in-its-remit-but-will-those-who-retired-before-2026-get-a-hike-576268-2026-12-29",
+      "date": "2026-12-28T08:00:00.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": true
+    },
+    {
       "id": "1o2acx0",
       "title": "Retiring Just A Day Before Your Salary Hike? You May Still Get A Higher Pension",
       "source": "NDTV Profit",
@@ -558,195 +746,6 @@
         "8th CPC"
       ],
       "speculative": true
-    },
-    {
-      "id": "14vfknh",
-      "title": "8th Pay Commission: 360 ONE Asset estimates how much salary and pension payouts could rise",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-360-one-asset-how-much-salary-pension-payouts-could-rise-20061368.htm",
-      "date": "2026-12-28T05:37:40.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "xmo3jg",
-      "title": "8th Pay Commission: What is the latest update on salary and pension hikes? Understand it in these 5 points..",
-      "source": "Dailyhunt",
-      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/8th+pay+commission+what+is+the+latest+update+on+salary+and+pension+hikes+understand+it+in+these+5+points-newsid-n737938221",
-      "date": "2026-12-28T05:14:49.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1xdr242",
-      "title": "8th Pay Commission: Will pensioners get same benefits as previous Pay Commissions? Govt to reply in Lok Sabha today",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-will-pensioners-get-same-benefits-as-previous-pay-commissions-govt-to-reply-in-lok-sabha-today/article-205663/",
-      "date": "2026-12-28T04:12:17.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1mknuvf",
-      "title": "8th Pay Commission: 8th CPC can be meaningful boost for consumption in India, claims Mirae Asset Sharekhan",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-latest-news-8th-cpc-can-be-meaningful-boost-for-consumption-in-india-claims-mirae-asset-sharekhan-report/articleshow/137076787.cms",
-      "date": "2026-12-28T02:30:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "2ost5z",
-      "title": "CGHS Ahmedabad: Clear Complete HCG Hospitals Order 1941",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/cghs-ahmedabad-hcg-hospitals.html",
-      "date": "2026-12-28T00:05:58.000Z",
-      "official": false,
-      "tags": [
-        "CGHS"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "813pyr",
-      "title": "8th Pay Commission expected salary hike: Vikas Khemani sees 20-30% increase in packages of Central government employees",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-expected-salary-hike-vikas-khemani-sees-20-30-increase-in-packages-of-central-government-employees-11798367332530.html",
-      "date": "2026-12-27T10:37:04.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "krafz4",
-      "title": "8th Pay Commission salary: How ₹35,000 basic pay could rise to ₹1.34 lakh under different fitment factor scenarios",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-how-35-000-basic-pay-could-rise-to-1-34-lakh-under-different-fitment-factor-scenarios-11798360784458.html",
-      "date": "2026-12-27T09:26:09.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "pn9ppo",
-      "title": "Lok Sabha Question 924: Clear, Complete 8th CPC Guide",
-      "source": "Staff News",
-      "url": "https://www.staffnews.in/2026/12/lok-sabha-question-924-8th-cpc.html",
-      "date": "2026-12-27T04:55:45.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1gea1e2",
-      "title": "Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/markets/8th-pay-commission-indian-real-estates-7-year-boom-has-more-room-to-run-jefferies-abhinav-sinha-opportunity-exclusive-real-estate-stocks-realty-sector-12516643",
-      "date": "2026-12-27T04:30:08.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "6dizb0",
-      "title": "8th Pay Commission: Check projected basic salary across Levels 1-18 under 5 fitment factor scenarios for govt staff",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-check-projected-basic-salary-across-levels-1-18-under-5-fitment-factor-scenarios-for-govt-staff-11798341965541.html",
-      "date": "2026-12-27T03:53:08.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1acl518",
-      "title": "8th Pay Commission: How Much Will Your Salary Increase? Check Fitment Factor Calculations",
-      "source": "Dynamite News",
-      "url": "https://www.dynamitenews.com/national/8th-pay-commission-how-much-will-your-salary-increase-check-fitment-factor-calculations",
-      "date": "2026-12-26T10:32:52.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "urt3ca",
-      "title": "8th Pay Commission: Motilal Oswal estimates ₹2.8 lakh crore fiscal cost; Budget 2027 may offer clarity on pay revision",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-motilal-oswal-estimates-2-8-lakh-crore-fiscal-cost-budget-2027-may-offer-clarity-on-pay-revision-11798270513965.html",
-      "date": "2026-12-26T08:42:58.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1lwppa5",
-      "title": "Pension Reforms In India: What Should Retirees Do, And Are They Ready For A New Pension System?",
-      "source": "Odisha Bytes",
-      "url": "https://odishabytes.com/pension-reforms-in-india-what-should-retirees-do-and-are-they-ready-for-a-new-pension-system/",
-      "date": "2026-12-26T07:38:04.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1vrk3b7",
-      "title": "Budget 2027: Five WhatsApp Myths About The 8th Pay Commission, Busted",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-five-whatsapp-myths-about-the-8th-pay-commission-busted-12508600",
-      "date": "2026-12-26T04:22:11.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "r0fwqd",
-      "title": "One Pensioner, One Portal: 5 things pensioners should know about benefits and rollout",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/one-pensioner-one-portal-5-things-pensioners-should-know-about-benefits-and-rollout/article-205638/",
-      "date": "2026-12-26T04:01:17.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
     }
   ]
 }
