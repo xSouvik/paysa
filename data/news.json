@@ -1,7 +1,130 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T19:57:23.524Z",
+  "updated": "2026-12-30T06:25:49.936Z",
   "items": [
+    {
+      "id": "82aup4",
+      "title": "DA, DR hike every three months? Centre clarifies its stand in Rajya Sabha",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/da-dr-hike-every-three-months-centre-stand-rajya-sabha-7th-6th-pay-commission-20062637.htm",
+      "date": "2026-12-30T06:00:19.000Z",
+      "official": false,
+      "tags": [
+        "DA"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1cherk",
+      "title": "Pension revision 8th Pay Commission: What govt said in Lok Sabha on pension increase for employees | Full statement",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/pension-revision-8th-pay-commission-what-govt-said-in-lok-sabha-on-pension-increase-for-employees-full-statement-11798609367409.html",
+      "date": "2026-12-30T05:53:41.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "10s6bif",
+      "title": "8th Pay Commission announces Andaman visit on Feb 2: Last date to apply, other details",
+      "source": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-andaman-visit-feb-2-last-date-to-seek-appointment-details-20062615.htm",
+      "date": "2026-12-30T05:41:05.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "fcao7o",
+      "title": "Old Pension Scheme Vs New Pension System: Centre Rules Out OPS Revival; Check OPS And NPS And UPS Pension Benefits",
+      "source": "Jagran Josh",
+      "url": "https://www.jagranjosh.com/lite/general-knowledge/old-pension-scheme-vs-new-pension-system-centre-rules-out-ops-revival-check-ops-vs-nps-vs-ups-pension-benefits-1820015380-1",
+      "date": "2026-12-30T05:26:02.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "152p637",
+      "title": "Quarterly DA DR Revision: No + CPSE & 8th CPC 2027 Model",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/quarterly-da-dr-revision-8th-cpc-2027.html",
+      "date": "2026-12-30T04:02:12.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "jsyty5",
+      "title": "DA revision every 3 months instead of 6 for govt employees? Here’s what Centre said",
+      "source": "The Financial Express",
+      "url": "https://www.financialexpress.com/money/da-revision-every-3-months-instead-of-6-for-govt-employees-heres-what-centre-said-4421992/",
+      "date": "2026-12-30T03:28:51.000Z",
+      "official": false,
+      "tags": [
+        "DA"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "65t6uk",
+      "title": "DA DR Update 2027: Government Rules Out Quarterly Hikes; Check January Revision Date And Current Rate Before The Year Ends",
+      "source": "Jagran Josh",
+      "url": "https://www.jagranjosh.com/general-knowledge/dearness-allowance-da-and-dearness-relief-dr-update-2027-government-rules-out-quarterly-hikes-check-january-revision-date-and-current-rate-before-the-year-ends-1820015376-1",
+      "date": "2026-12-30T03:18:09.000Z",
+      "official": false,
+      "tags": [
+        "DA"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "lwt2p1",
+      "title": "8th Pay Commission meeting: Andaman visit set for February 2, 2027; 5 latest official updates employees must know today",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-meeting-andaman-visit-set-for-february-2-2027-5-latest-official-updates-employees-must-know-today-11798595181251.html",
+      "date": "2026-12-30T02:35:51.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "6wlebt",
+      "title": "Dearness Allowance: Will DA and DR be revised quarterly? Finance Ministry responds, cites 6th and 7th Pay Commissions",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/dearness-allowance-will-da-and-dr-be-revised-quarterly-finance-ministry-responds-cites-6th-and-7th-pay-commissions-11798592010665.html",
+      "date": "2026-12-30T01:39:24.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "sm0c9v",
+      "title": "MoS Health and Family Welfare Prataprao Jadhav inaugurates New CGHS Wellness Centre in Thane",
+      "source": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349415&lang=2&reg=48",
+      "date": "2026-12-29T20:33:21.000Z",
+      "official": true,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
     {
       "id": "3oi4nw",
       "title": "अटल पेंशन योजना ने 10 करोड़ से अधिक कुल नामांकन के साथ एक ऐतिहासिक मील का पत्थर हासिल किया",
@@ -53,6 +176,18 @@
       "speculative": true
     },
     {
+      "id": "pobo5v",
+      "title": "Union government confirms continuation of National Pension System, ruling out return to Old Pension Scheme",
+      "source": "Erithazhal News",
+      "url": "https://erithazhal.com/news/59155?lang=en",
+      "date": "2026-12-29T12:17:00.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
       "id": "f5n4zu",
       "title": "Old Pension Scheme comeback? Centre clears stand on OPS restoration and NPS money",
       "source": "The Financial Express",
@@ -63,6 +198,19 @@
         "Pension"
       ],
       "speculative": true
+    },
+    {
+      "id": "1z11bg5",
+      "title": "Jobs and pensions drive Indian Railways staff protest week",
+      "source": "Railway Supply",
+      "url": "https://www.railway.supply/nfir-old-pension-protest-week-india/",
+      "date": "2026-12-29T11:45:06.000Z",
+      "official": false,
+      "tags": [
+        "Pension",
+        "Railways"
+      ],
+      "speculative": false
     },
     {
       "id": "16ordn8",
@@ -598,154 +746,6 @@
         "Pension"
       ],
       "speculative": false
-    },
-    {
-      "id": "q05vmu",
-      "title": "OPS Restoration: Centre says no proposal to bring back old pension for central employees",
-      "source": "Zee Business",
-      "url": "https://www.zeebiz.com/personal-finance/news-ops-restoration-centre-says-no-proposal-to-bring-back-old-pension-for-central-employees-407752",
-      "date": "2026-12-28T10:06:09.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "o049vc",
-      "title": "8th Pay Commission: How 25% payout hike for 3.1 crore employees and pensioners can impact government expen",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-latest-news-how-25-payout-hike-for-3-1-crore-employees-and-pensioners-can-impact-government-expenditure-360-one-report-reveals/articleshow/137105818.cms",
-      "date": "2026-12-28T10:02:59.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "13ja1ab",
-      "title": "OPS comeback: Will govt restore the Old Pension Scheme? Here's its reply",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/amp/business/story/old-pension-scheme-restoration-ruled-out-nps-corpus-transfer-states-govt-reply-3070058-2026-12-28",
-      "date": "2026-12-28T09:59:42.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "n38y8o",
-      "title": "8th Pay Commission: Are pensioners excluded? Centre clarifies position in Lok Sabha",
-      "source": "The Financial Express",
-      "url": "https://www.financialexpress.com/money/8th-pay-commission-are-pensioners-excluded-centre-clarifies-position-in-lok-sabha-4420762/",
-      "date": "2026-12-28T09:58:26.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "17ua0ds",
-      "title": "Will OPS return? Centre's Lok Sabha reply deals blow to pension hopes",
-      "source": "Mathrubhumi English",
-      "url": "https://english.mathrubhumi.com/news/india/old-pension-scheme-centre-says-no-plan-to-restore-ops-for-government-employees-uwoy45uj",
-      "date": "2026-12-28T09:56:49.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1u60hg1",
-      "title": "OPS: Will the Old Pension Scheme be restored? Government clarifies in Parliament.",
-      "source": "Dailyhunt",
-      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/ops+will+the+old+pension+scheme+be+restored+government+clarifies+in+parliament-newsid-n737965313?listname=topicsList&topic=for%20you&index=0&topicIndex=0&mode=pwa&action=click",
-      "date": "2026-12-28T09:09:20.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "ptwc36",
-      "title": "Centre Rules Out Restoration of Old Pension Scheme for Government Staff",
-      "source": "Asianet Newsable",
-      "url": "https://newsable.asianetnews.com/business/centre-rules-out-restoration-of-old-pension-scheme-for-government-staff-articleshow-78qq2hw",
-      "date": "2026-12-28T09:00:06.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "myf94b",
-      "title": "OPS for central staff: why the Centre has ruled out a return",
-      "source": "DNP India",
-      "url": "https://www.dnpindia.in/business/centre-ops-central-government-employees/626127/",
-      "date": "2026-12-28T08:52:05.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1g50z38",
-      "title": "No proposal to restore Old Pension Scheme for central govt employees: MoS Finance Pankaj Chaudhary",
-      "source": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/business/no-proposal-to-restore-old-pension-scheme-for-central-govt-employees-mos-finance-pankaj-chaudhary/",
-      "date": "2026-12-28T08:37:44.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "76d1cd",
-      "title": "8th Pay Commission: Pensions are in its remit, but will those who retired before 2026 get a hike?",
-      "source": "Business Today",
-      "url": "https://www.businesstoday.in/personal-finance/story/8th-pay-commission-pensions-are-in-its-remit-but-will-those-who-retired-before-2026-get-a-hike-576268-2026-12-29",
-      "date": "2026-12-28T08:00:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1o2acx0",
-      "title": "Retiring Just A Day Before Your Salary Hike? You May Still Get A Higher Pension",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/personal-finance/retiring-a-day-before-your-annual-increment-government-clarifies-notional-increment-benefit-for-pension-calculation-12519859",
-      "date": "2026-12-28T06:52:50.000Z",
-      "official": false,
-      "tags": [
-        "Pension",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1dbmf8e",
-      "title": "8th Pay Commission: 31 million beneficiaries, ₹4.5 trillion impact, what 360 ONE's estimate reveals",
-      "source": "Business Upturn",
-      "url": "https://www.businessupturn.com/nation/8th-pay-commission-31-million-beneficiaries-rs4-5-trillion-impact-what-360-ones-estimate-reveals/",
-      "date": "2026-12-28T06:05:19.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
     }
   ]
 }
