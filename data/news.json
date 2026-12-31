@@ -1,7 +1,45 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T19:31:20.468Z",
+  "updated": "2026-12-31T06:20:45.537Z",
   "items": [
+    {
+      "id": "1c62u6l",
+      "title": "8th Pay Commission report delay likely: Mishra seeks January 2026 salary revision, 3.833 fitment factor and arrears",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-report-delay-likely-mishra-seeks-january-2026-salary-revision-3-833-fitment-factor-and-arrears-11798657015108.html",
+      "date": "2026-12-31T05:18:12.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "11gzff6",
+      "title": "CGHS Kolkata: Park View Super Specialty Empanelled (2026)",
+      "source": "Staff News",
+      "url": "https://www.staffnews.in/2026/12/cghs-kolkata-park-view-hospital.html",
+      "date": "2026-12-31T01:23:07.000Z",
+      "official": false,
+      "tags": [
+        "CGHS"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "1qeuvur",
+      "title": "Dearness allowance: AICPI-IW rises to 156.7 in October; 5% DA hike from January 2027 possible. Here's why",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/dearness-allowance-aicpi-iw-jumps-to-156-7-in-october-5-da-hike-from-january-1-2027-possible-if-this-trend-holds-here-s-why/article-204199/",
+      "date": "2026-12-30T20:14:34.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "1pqf6qt",
       "title": "DA, DR hike every three months? Centre rules out change for employees, pensioners",
@@ -14,6 +52,19 @@
         "Pension"
       ],
       "speculative": true
+    },
+    {
+      "id": "bq7k8x",
+      "title": "Cabinet Approves 78 Days’ Productivity Linked Bonus for Railway Employees",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/cabinet-approves-78-days-productivity-linked-bonus-for-railway-employees/",
+      "date": "2026-12-30T18:31:02.000Z",
+      "official": true,
+      "tags": [
+        "Railways",
+        "Pay"
+      ],
+      "speculative": false
     },
     {
       "id": "1w94030",
@@ -699,55 +750,6 @@
         "Pension"
       ],
       "speculative": true
-    },
-    {
-      "id": "15imdho",
-      "title": "Budget 2027 Won't Settle It, This Number Will: How Much Rs 50,000 Basic Could Rise Under 8th Pay Commission",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/business/budget-2027-rs-50-000-basic-today-rs-91-500-or-rs-1-25-lakh-tomorrow-the-one-number-that-decides-your-8th-pay-commission-salary-12521898",
-      "date": "2026-12-28T15:51:08.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1mxsjhv",
-      "title": "8th Pay Commission: Centre clears air over pensioners' inclusion",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/personal-finance/story/8th-pay-commission-centre-clears-air-over-pensioners-inclusion-in-lok-sabha-3070305-2026-12-28",
-      "date": "2026-12-28T14:27:40.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "7i0gjw",
-      "title": "Government Rules Out Restoration of Old Pension Scheme for Central Government Employees",
-      "source": "Thekanal",
-      "url": "https://thekanal.in/en-IN/details/government-rules-out-restoration-of-old-pension-scheme-for-central-government-employees-17518",
-      "date": "2026-12-28T14:25:07.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1f48wx4",
-      "title": "RBI Digital Rupee, Insurance FDI, & Pension Scheme Updates",
-      "source": "Rediff Money",
-      "url": "https://money.rediff.com/news/market/rbi-digital-rupee-insurance-fdi-pension-scheme-updates/60969820261228",
-      "date": "2026-12-28T13:55:24.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
     }
   ]
 }
