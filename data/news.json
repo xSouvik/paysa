@@ -1,7 +1,48 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T06:54:15.165Z",
+  "updated": "2027-01-01T19:52:02.836Z",
   "items": [
+    {
+      "id": "w9gh0r",
+      "title": "8th Pay Commission: Pension revision on agenda, but these five questions remain unanswered in 2027",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/personal-finance/story/8th-pay-commission-pension-revision-on-agenda-but-these-five-questions-remain-unanswered-in-2027-576759-2027-01-01",
+      "date": "2027-01-01T11:12:20.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "3vvgbf",
+      "title": "8th Pay Commission: Will HRA be linked to DA? Check basic salary calculator for Level 9, Level 10 government employees",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-hra-be-linked-to-da-check-basic-salary-calculator-for-level-9-level-10-government-employees-11798794389529.html",
+      "date": "2027-01-01T09:31:32.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "8th CPC",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "1eqkuv0",
+      "title": "8th Pay Commission 2027: From fitment factor to salary hike and arrears, here's what employees and pensioners can expect",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-2027-from-fitment-factor-to-salary-hike-and-arrears-heres-what-employees-and-pensioners-can-expect-11798790543286.html",
+      "date": "2027-01-01T08:32:16.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "1mv92zk",
       "title": "8th Pay Commission in 2027: High fitment factor, quick report submission, arrears and more; what employees",
@@ -24,6 +65,18 @@
       "tags": [
         "DA",
         "Pay"
+      ],
+      "speculative": true
+    },
+    {
+      "id": "ezvoym",
+      "title": "8th Pay Commission: Employees At These Basic Pay Levels Could See Biggest Hike; Know Calculations",
+      "source": "News18",
+      "url": "https://www.news18.com/business/economy/8th-pay-commission-employees-at-these-basic-pay-levels-could-see-biggest-hike-know-calculations-10491334.html",
+      "date": "2027-01-01T04:51:03.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
       ],
       "speculative": true
     },
@@ -156,19 +209,6 @@
       "speculative": true
     },
     {
-      "id": "1c62u6l",
-      "title": "8th Pay Commission report delay likely: Mishra seeks January 2026 salary revision, 3.833 fitment factor and arrears",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-report-delay-likely-mishra-seeks-january-2026-salary-revision-3-833-fitment-factor-and-arrears-11798657015108.html",
-      "date": "2026-12-31T05:18:12.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
-      ],
-      "speculative": true
-    },
-    {
       "id": "11gzff6",
       "title": "CGHS Kolkata: Park View Super Specialty Empanelled (2026)",
       "source": "Staff News",
@@ -228,19 +268,6 @@
       "official": false,
       "tags": [
         "8th CPC"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "vsvdrp",
-      "title": "8th Pay Commission salary hike: Level 10 employees may get ₹35,000 HRA; check fitment factor calculations and rates",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-level-10-employees-may-get-35-000-hra-check-fitment-factor-calculations-and-rates-11798649398260.html",
-      "date": "2026-12-30T16:54:16.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pay"
       ],
       "speculative": true
     },
@@ -726,31 +753,6 @@
         "Pension"
       ],
       "speculative": false
-    },
-    {
-      "id": "fc61gt",
-      "title": "8th Pay Commission: 31 million govt employees and pensioners may benefit; higher salaries and 15 months of arrears? What 360 ONE Asset says",
-      "source": "Upstox",
-      "url": "https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-31-million-govt-employees-and-pensioners-may-benefit-higher-salaries-and-15-months-of-arrears-what-360-one-asset-says/article-205722/",
-      "date": "2026-12-29T02:56:10.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "vuse08",
-      "title": "Centre restoring Old Pension Scheme for central govt employees? MoS Finance Pankaj Chaudhary clears the air",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/news/economy/policy/centre-restoring-old-pension-scheme-for-central-govt-employees-mos-finance-pankaj-chaudhary-clears-the-air/articleshow/137125781.cms",
-      "date": "2026-12-29T02:42:01.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
     }
   ]
 }
