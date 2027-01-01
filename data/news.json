@@ -1,7 +1,32 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T19:50:25.185Z",
+  "updated": "2027-01-01T06:54:15.165Z",
   "items": [
+    {
+      "id": "1mv92zk",
+      "title": "8th Pay Commission in 2027: High fitment factor, quick report submission, arrears and more; what employees",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-in-2027-latest-news-high-fitment-factor-quick-report-submission-arrears-and-more-what-employees-and-pensioners-want-in-new-year/articleshow/137215694.cms",
+      "date": "2027-01-01T06:27:53.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "11xqvol",
+      "title": "Dearness allowance: AICPI-IW rises 0.8 points to 157.5 in November; how much can DA increase from January 1, 2027?",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/dearness-allowance-aicpi-iw-rises-0-8-points-to-157-5-in-november-how-much-can-da-increase-from-january-1-2027/article-205931/",
+      "date": "2027-01-01T04:59:26.000Z",
+      "official": false,
+      "tags": [
+        "DA",
+        "Pay"
+      ],
+      "speculative": true
+    },
     {
       "id": "1s87vlc",
       "title": "8th Pay Commission in 2027: What central government employees and pensioners can expect on salary, pension and arrears",
@@ -91,6 +116,18 @@
         "8th CPC",
         "Pension",
         "Pay"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "50edul",
+      "title": "8th Pay Commission announces Andaman & Nicobar meeting for February 2, 2027: Can it submit its report befo",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-latest-news-announces-andaman-nicobar-meeting-schedule-announced-for-february-2-2027-wont-report-be-submitted-before-may-2027/articleshow/137190324.cms",
+      "date": "2026-12-31T09:34:35.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC"
       ],
       "speculative": false
     },
@@ -711,45 +748,6 @@
       "date": "2026-12-29T02:42:01.000Z",
       "official": false,
       "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1sfvbhv",
-      "title": "8th Pay Commission: Centre Ends Pensioners' Worry, But There's A Catch",
-      "source": "NDTV",
-      "url": "https://www.ndtv.com/business-news/8th-pay-commission-pension-hike-central-government-pensioners-revised-pension-finance-ministry-clarification-benefits-12524178",
-      "date": "2026-12-29T02:39:01.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "1m2h86e",
-      "title": "8th Pay Commission: Will pensioners get a hike? Centre clarifies in Lok Sabha",
-      "source": "CNBC TV18",
-      "url": "https://www.cnbctv18.com/personal-finance/8th-pay-commission-will-pensioners-get-hike-centre-clarifies-lok-sabha-20061816.htm",
-      "date": "2026-12-29T02:06:18.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "199n9fh",
-      "title": "8th Pay Commission: Are Pensioners Included? Here's What Government Told Lok Sabha",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-are-pensioners-included-heres-what-government-told-lok-sabha-12524098",
-      "date": "2026-12-29T01:40:11.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
         "Pension"
       ],
       "speculative": true
