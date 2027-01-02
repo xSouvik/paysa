@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T19:52:02.836Z",
+  "updated": "2027-01-02T06:13:48.574Z",
   "items": [
     {
       "id": "w9gh0r",
@@ -14,6 +14,30 @@
         "Pension"
       ],
       "speculative": false
+    },
+    {
+      "id": "13tytqk",
+      "title": "Study Reasons For Limited Response To Migration From NPS To UPS: Par Panel To Govt",
+      "source": "Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/study-reasons-for-limited-response-to-migration-from-nps-to-ups-par-panel-to-govt/",
+      "date": "2027-01-01T10:04:28.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": false
+    },
+    {
+      "id": "zz5weq",
+      "title": "Parliamentary panel seeks study into low uptake of Unified Pension Scheme",
+      "source": "National Herald",
+      "url": "https://www.nationalheraldindia.com/national/parliamentary-panel-seeks-study-into-low-uptake-of-unified-pension-scheme",
+      "date": "2027-01-01T09:36:13.000Z",
+      "official": false,
+      "tags": [
+        "Pension"
+      ],
+      "speculative": true
     },
     {
       "id": "3vvgbf",
@@ -42,6 +66,20 @@
         "Pay"
       ],
       "speculative": true
+    },
+    {
+      "id": "1gxmxfr",
+      "title": "8th Pay Commission in 2027: Faster implementation, higher salary and pension, early arrears; what employee",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/wealth/save/8th-pay-commission-in-2027-latest-news-high-fitment-factor-quick-report-submission-arrears-and-more-what-employees-and-pensioners-want-in-new-year/articleshow/137215694.cms",
+      "date": "2027-01-01T06:27:53.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": false
     },
     {
       "id": "1mv92zk",
@@ -494,6 +532,20 @@
       "speculative": false
     },
     {
+      "id": "xmo3jg",
+      "title": "8th Pay Commission: What is the latest update on salary and pension hikes? Understand it in these 5 points..",
+      "source": "Dailyhunt",
+      "url": "https://m.dailyhunt.in/news/india/english/india+employment+news-epaper-indemnew/8th+pay+commission+what+is+the+latest+update+on+salary+and+pension+hikes+understand+it+in+these+5+points-newsid-n737938221",
+      "date": "2026-12-29T16:14:17.000Z",
+      "official": false,
+      "tags": [
+        "8th CPC",
+        "Pension",
+        "Pay"
+      ],
+      "speculative": true
+    },
+    {
       "id": "1bn4713",
       "title": "Centre announces ‘One Pensioner, One Portal’ scheme to integrate pension services across departments",
       "source": "DD News",
@@ -704,55 +756,6 @@
         "Pay"
       ],
       "speculative": true
-    },
-    {
-      "id": "1py7ebt",
-      "title": "Pensioners Are Not a Burden: NPS Is Old-Age Tension, Not Social Security",
-      "source": "Indian PSU",
-      "url": "https://indianpsu.com/pensioners-not-a-burden-aidef-nps-old-pension-scheme/",
-      "date": "2026-12-29T05:59:54.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
-    },
-    {
-      "id": "iy8unc",
-      "title": "Will the old pension scheme be restored? Government clarifies, makes a significant statement regarding NPS funds..",
-      "source": "Dailyhunt",
-      "url": "https://m.dailyhunt.in/news/india/english/fashionnewsera-epaper-fasnewra/will+the+old+pension+scheme+be+restored+government+clarifies+makes+a+significant+statement+regarding+nps+funds-newsid-n738036467",
-      "date": "2026-12-29T05:40:50.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1bmt2rp",
-      "title": "8th Pay Commission: What 31 Million Government Employees, Pensioners Can Expect? Explained",
-      "source": "NDTV Profit",
-      "url": "https://www.ndtvprofit.com/personal-finance/8th-pay-commission-a-rs-3-6-lakh-crore-pay-boost-what-31-million-government-employees-pensioners-can-expect-12524471",
-      "date": "2026-12-29T04:31:00.000Z",
-      "official": false,
-      "tags": [
-        "8th CPC",
-        "Pension"
-      ],
-      "speculative": true
-    },
-    {
-      "id": "1u167km",
-      "title": "Centre Rules Out Restoring Old Pension Scheme For Central Government Employees",
-      "source": "BW Businessworld",
-      "url": "https://www.businessworld.in/article/centre-rules-out-restoring-old-pension-scheme-for-central-government-employees-640376",
-      "date": "2026-12-29T03:36:10.000Z",
-      "official": false,
-      "tags": [
-        "Pension"
-      ],
-      "speculative": false
     }
   ]
 }
